@@ -338,6 +338,13 @@ h3{font-size:22px;line-height:1.2}
 /* ---------- (05) Les tarifs ---------- */
 .beta-note{display:flex;align-items:flex-start;gap:12px;margin:0 0 20px;padding:16px 20px;border-radius:var(--r-l);background:var(--lime);font-size:16px;line-height:1.45}
 .beta-note .dot{flex:none;margin-top:7px}
+
+/* ---------- La bêta (POP-175) : une carte citron, Gari qui fête l'ouverture ---------- */
+.beta{padding-bottom:0}
+.beta-card{display:grid;gap:20px;align-items:center;padding:28px 24px;border-radius:var(--r-xl);background:var(--lime-100)}
+.beta-gari{justify-self:center;width:min(180px,55%);height:auto}
+.beta-card .lead{margin:12px 0 24px}
+@media (min-width:800px){.beta-card{grid-template-columns:auto minmax(0,1fr);gap:48px;padding:40px 56px}.beta-gari{width:210px}}
 .plans{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 @media (min-width:800px){.plans{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
 .plan{display:flex;flex-direction:column;gap:14px;padding:28px;border-radius:var(--r-xl);background:var(--blanc);box-shadow:var(--ombre-carte)}

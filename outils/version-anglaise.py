@@ -178,7 +178,10 @@ TEXT = [
     # Sans bêta (20 novembre 2026) : boutons vers l’appli, fiche « Je commence »
     ('content="Fini l’enfant qui attend pendant que vous cuisinez : il casse l’œuf, pèse et mélange, vous gérez le feu. Recettes guidées à voix haute, dès 4 ans."', 'content="No more kids waiting while you cook: they crack the egg, weigh and mix, you handle the stove. Recipes guided out loud, from age 4."'),
     ('aria-label="Commencer"><span>Commencer</span>', 'aria-label="Get started"><span>Get started</span>'),
-    ('Gratuit · dans le navigateur', 'Free · in your browser'),
+    ('Bêta ouverte · gratuit, dans le navigateur', 'Open beta · free, in your browser'),
+    ('<p class="num">(07) La bêta</p>', '<p class="num">(07) The beta</p>'),
+    ('<h2 class="h2" id="beta-titre">La bêta est ouverte&nbsp;!</h2>', '<h2 class="h2" id="beta-titre">The beta is open!</h2>'),
+    ('<p class="lead">Depuis le 20&nbsp;novembre, les familles cuisinent avec Popote Duo. Pendant la bêta, tout est gratuit, et vos retours décident de la suite&nbsp;: un bug, une idée, dites-le-nous depuis l’onglet «&nbsp;Signaler&nbsp;» de l’appli.</p>', '<p class="lead">Since 20 November, families have been cooking with Popote Duo. During the beta, everything is free, and your feedback shapes what comes next: a bug, an idea? Tell us from the “Signaler” (Report) tab in the app.</p>'),
     ('/compte">Tester avec mon enfant', '/compte">Try it with my child'),
     ('<b>Pour l’instant, tout est gratuit, Premium compris.</b> Ces tarifs s’appliqueront plus tard.', '<b>For now, everything is free, Premium included.</b> These prices will apply later.'),
     ('<p class="plan-fine">Aujourd’hui compris gratuitement, sans carte bancaire.</p>', '<p class="plan-fine">Included for free for now, no card needed.</p>'),
