@@ -35,7 +35,7 @@ PAGE = [
 
 TEXT = [
     # En-tête
-    ('<title>Popote Duo · L’appli pour cuisiner à deux, parent et enfant</title>', '<title>Popote Duo · The app for cooking together, parent and child</title>'),
+    ('<title>Recettes à cuisiner avec son enfant dès 4 ans · Popote Duo</title>', '<title>Recipes to cook with your child from age 4 · Popote Duo</title>'),
     ('content="Popote Duo · Cuisiner ensemble, chacun sa mission"', 'content="Popote Duo · Cook together, one mission each"'),
     ('content="Gari, la fraise mascotte, devant un soleil jaune : Cuisiner ensemble, chacun sa mission."', 'content="Gari the strawberry mascot in front of a yellow sun: Cook together, one mission each."'),
     # Navigation et repères
@@ -59,8 +59,8 @@ TEXT = [
     # Haut de page
     ('Popote Duo // Carnet de cuisine', 'Popote Duo // Cooking notebook'),
     ('<h1 class="h1">Cuisiner ensemble, chacun sa mission</h1>', '<h1 class="h1">Cook together, one mission each</h1>'),
-    ('Une mission pour l’enfant, une pour le parent, sur le même écran. Vous gardez le feu et les couteaux. Dès 4&nbsp;ans.',
-     'One mission for the child, one for the parent, on the same screen. You keep the hob and the knives. From age 4.'),
+    ('Des recettes guidées à voix haute pour cuisiner avec votre enfant, de 4 à 10&nbsp;ans. Une mission pour l’enfant, une pour vous, sur le même écran. Vous gardez le feu et les couteaux.',
+     'Recipes read aloud, step by step, to cook with your child aged 4 to 10. One mission for the child, one for you, on the same screen. You keep the hob and the knives.'),
     ('title="Gari aime les câlins"', 'title="Gari loves cuddles"'),
     ('>Faites défiler<svg>', '>Scroll down<svg>'),
     # (01) Le principe
@@ -69,7 +69,7 @@ TEXT = [
      'In the evening, the child waits while we cook. With Popote Duo, they get <em>a real mission</em>: cracking the egg, weighing, mixing. And dinner gets made together.'),
     # (02) L'appli
     ('(02) L’appli', '(02) The app'),
-    ('<h2 class="h2">Trois étapes, une recette</h2>', '<h2 class="h2">Three steps, one recipe</h2>'),
+    ('<h2 class="h2">Cuisiner avec son enfant, en trois étapes</h2>', '<h2 class="h2">Cooking with your child, in three steps</h2>'),
     ('alt="L’écran d’accueil de l’appli : la mission du jour, Casse ton premier œuf, et trois recettes au choix"',
      'alt="The app’s home screen, in French: today’s mission, Crack your first egg, and three recipes to choose from"'),
     ('</span>Étape 0', '</span>Step 0'),
@@ -108,7 +108,7 @@ TEXT = [
     ('C’est fait&nbsp;!<span class="arr">', 'Done!<span class="arr">'),
     # (04) La sécurité
     ('(04) La sécurité', '(04) Safety'),
-    ('<h2 class="h2" id="trust-title">Pensé pour les parents prudents</h2>', '<h2 class="h2" id="trust-title">Built for careful parents</h2>'),
+    ('<h2 class="h2" id="trust-title">Sans lame ni flamme pour l’enfant</h2>', '<h2 class="h2" id="trust-title">No blades or flames for the child</h2>'),
     ('Vous gardez la main sur tout.', 'You stay in control of everything.'),
     ('alt="Une mère et sa fille découpent des biscuits ensemble dans la cuisine"', 'alt="A mother and her daughter cutting out biscuits together in the kitchen"'),
     ('<figcaption>À hauteur d’enfant, sans lame ni flamme</figcaption>', '<figcaption>At a child’s height, with no blades and no flames</figcaption>'),
@@ -146,13 +146,15 @@ TEXT = [
     ('<p class="soon"><i></i>Précommande au printemps 2027</p>', '<p class="soon"><i></i>Pre-orders in spring 2027</p>'),
     # (06) Les questions (aussi dans les données structurées en tête de page : même texte, remplacé aux deux endroits)
     ('(06) Vos questions', '(06) Your questions'),
-    ('<h2 class="h2">Avant de passer en cuisine</h2>', '<h2 class="h2">Before you head to the kitchen</h2>'),
+    ('<h2 class="h2">Cuisiner avec un enfant&nbsp;: vos questions</h2>', '<h2 class="h2">Cooking with a child: your questions</h2>'),
     ('Une autre question&nbsp;? Écrivez-nous à ', 'Another question? Email us at '),
-    ('Quand sort l’appli ?', 'When does the app come out?'),
     ('Combien coûte Popote Duo ?', 'How much does Popote Duo cost?'),
-    ('Dès quel âge ?', 'From what age?'),
-    ('De 4 à 10 ans. Les plus petits ont des missions sans lame ni flamme.',
-     'From 4 to 10. The youngest get missions with no blade and no flame.'),
+    ('À partir de quel âge cuisiner avec son enfant ?', 'What age can a child start cooking?'),
+    ('Dès 4 ans, avec un adulte à côté. À cet âge, l’enfant peut verser, mélanger, casser un œuf ou peser. Popote Duo propose des recettes de 4 à 10 ans, et les plus petits ont des missions sans lame ni flamme.',
+     'From age 4, with an adult nearby. At that age, a child can pour, stir, crack an egg or weigh. Popote Duo has recipes for ages 4 to 10, and the youngest get missions with no blades or flames.'),
+    ('Quelles recettes faire avec un enfant de 4 ans ?', 'What recipes can I make with a 4-year-old?'),
+    ('Des recettes courtes, avec beaucoup à verser, mélanger et étaler, comme le cookie géant de la démo. L’adulte s’occupe du four et du couteau, l’enfant fait le reste.',
+     'Short recipes with plenty to pour, stir and spread, like the giant cookie in the demo. The adult handles the oven and the knife, the child does the rest.'),
     ('Mon enfant touche-t-il au couteau ou au four ?', 'Will my child handle knives or the oven?'),
     ('Non. Tout ce qui coupe ou chauffe est réservé à l’adulte, et l’écran le rappelle à chaque étape.',
      'No. Anything sharp or hot is for the grown-up, and the screen says so at every step.'),
@@ -182,8 +184,6 @@ TEXT = [
     ('<b>Pour l’instant, tout est gratuit, Premium compris.</b> Ces tarifs s’appliqueront plus tard.', '<b>For now, everything is free, Premium included.</b> These prices will apply later.'),
     ('<p class="plan-fine">Aujourd’hui compris gratuitement, sans carte bancaire.</p>', '<p class="plan-fine">Included for free for now, no card needed.</p>'),
     ('>Nous écrire<svg>', '>Write to us<svg>'),
-    ('Elle est déjà ouverte, dans le navigateur : créez votre compte sur popoteduo.app.', 'It’s already open, in your browser: create your account on popoteduo.app.'),
-    ('Elle est déjà ouverte, dans le navigateur&nbsp;: <a href="https://popoteduo.app/compte">créez votre compte</a>.', 'It’s already open, in your browser: <a href="https://popoteduo.app/compte">create your account</a>.'),
     ('En gratuit, 1 recette par mois parmi 6. Le Premium coûte 4,99 € par mois ou 49,99 € par an, première semaine offerte. Pour l’instant, tout est gratuit.', 'Free: 1 recipe a month, out of 6. Premium costs €4.99 a month or €49.99 a year, first week free. For now, everything is free.'),
     ('Que faites-vous de mes données ?', 'What do you do with my data?'),
     ('Le strict nécessaire pour votre compte. Rien n’est revendu, et vous pouvez tout exporter ou supprimer depuis l’appli.', 'Only what your account needs. Nothing is ever sold, and you can export or delete everything from the app.'),
