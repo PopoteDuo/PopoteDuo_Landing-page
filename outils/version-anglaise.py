@@ -14,10 +14,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # Réglages de la page : langue, adresses, sélecteur de langue et données structurées (référencement).
 PAGE = [
     ('<html lang="fr">', '<html lang="en">'),
-    ("<script>/* Langue : celle du navigateur au premier passage, puis celle choisie avec le sélecteur FR / EN. Les robots restent sur la page demandée. */",
-     "<script>/* Language: the browser's on the first visit, then the one picked with the FR / EN switch. Bots stay on the page they asked for. */"),
-    ("if((c||(b.indexOf('fr')===0?'fr':'en'))==='en')location.replace('/bienvenue/en'+location.search+location.hash)",
-     "if((c||(b.indexOf('fr')===0?'fr':'en'))==='fr')location.replace('/bienvenue'+location.search+location.hash)"),
+    ('<div class="langbar" id="langbar" lang="en" hidden><p>Read in English?</p><a href="/bienvenue/en" hreflang="en" data-lang="en">English<span aria-hidden="true"> →</span></a><button type="button" class="langbar-close" aria-label="Close">✕</button></div>',
+     '<div class="langbar" id="langbar" lang="fr" hidden><p>Lire en français&nbsp;?</p><a href="/bienvenue" hreflang="fr" data-lang="fr">Français<span aria-hidden="true"> →</span></a><button type="button" class="langbar-close" aria-label="Fermer">✕</button></div>'),
     ('<!-- Partage et référencement : adresses complètes, à changer si le site passe sur un nom de domaine -->',
      '<!-- Partage et référencement : adresses complètes, à changer si le site passe sur un nom de domaine (page générée par outils/version-anglaise.py) -->'),
     ('<link rel="canonical" href="https://popoteduo.app/bienvenue">', '<link rel="canonical" href="https://popoteduo.app/bienvenue/en">'),
