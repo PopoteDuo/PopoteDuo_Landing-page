@@ -30,7 +30,7 @@ document.documentElement.className+=' js';(function(){var c=null;try{c=localStor
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/bienvenue/assets/fonts/fredoka-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/bienvenue/assets/fonts/nunito-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/bienvenue/assets/css/style.css?v=37">
+<link rel="stylesheet" href="/bienvenue/assets/css/style.css?v=38">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://popoteduo.app/#organisation","name":"Popote Duo","url":"https://popoteduo.app/bienvenue","logo":"https://popoteduo.app/bienvenue/assets/img/apple-touch-icon.png","email":"contact.popoteduo@gmail.com"},
@@ -196,28 +196,21 @@ document.documentElement.className+=' js';(function(){var c=null;try{c=localStor
       <div class="tab" aria-label="Cooking mode demo">
         <div class="tab-screen" id="tabScreen">
           <div class="ts-head">
-            <div class="ts-recipe">Giant cookie<small id="tsStep" aria-live="polite">Step 1 of 4</small></div>
-            <div class="ts-dots" id="tsDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+            <span class="btn-round ts-pause" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+            <div class="ts-recipe"><small>Giant chocolate cookie</small><span id="tsStep" aria-live="polite">Step 1 of 7</span>
+              <div class="ts-dots" id="tsDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <button class="ts-listen" id="tsVoice" type="button" aria-label="Listen to Gari"><svg><use href="#p-ecouter"/></svg></button>
           </div>
           <div class="ts-body">
-            <div class="ts-split">
-              <div class="ts-kid" id="tsKid">
-                <img class="ts-chef" src="/bienvenue/assets/img/gari/chef.svg" alt="" width="240" height="236">
-                <div class="ts-chips">
-                  <span class="role role-toi"><img src="/bienvenue/assets/img/copains/carotte.svg" alt="" width="96" height="96">Your turn, Léo</span>
-                  <span class="role role-geste" id="tsGeste"><svg><use href="#p-peser"/></svg><span>Skill: weighing</span></span>
-                </div>
-                <div class="ts-big">
-                  <svg class="ts-ring" viewBox="0 0 80 80" aria-hidden="true"><circle class="bg" cx="40" cy="40" r="32"/><circle class="fg" cx="40" cy="40" r="32"/></svg>
-                  <span class="ts-num" id="tsBig">180 g</span>
-                </div>
-                <p class="ts-kid-text" id="tsKidText">Help weigh the ingredients: 180 g of brown sugar, then 180 g of flour.</p>
-                <button class="btn-voice" id="tsVoice" type="button"><svg><use href="#p-ecouter"/></svg><span>Listen</span></button>
+            <div class="ts-step" id="tsStepBox" data-role="adult">
+              <div class="ts-scene" aria-hidden="true">
+                <span class="ts-art" id="tsArt"></span>
+                <img class="ts-gari" id="tsGari" src="/bienvenue/assets/img/gari/oups.svg" alt="" width="240" height="236">
               </div>
-              <div class="ts-parent">
-                <span class="role role-adulte"><svg><use href="#i-lock"/></svg>For the grown-up, meanwhile</span>
-                <p id="tsParent">Preheat the oven to 180 °C and line the tin with baking paper.</p>
-                <span class="role role-feu" id="tsFeu"><svg><use href="#i-flame"/></svg>Oven: grown-ups only</span>
+              <div class="ts-what">
+                <span class="ts-chip" id="tsChip"><i></i><span>Mum’s turn</span></span>
+                <p class="ts-title" id="tsTitle">The adult gets ready</p>
+                <div class="ts-cards" id="tsCards"></div>
               </div>
             </div>
             <div class="ts-done">
@@ -228,15 +221,14 @@ document.documentElement.className+=' js';(function(){var c=null;try{c=localStor
               <ul class="badges" id="badges">
                 <li><button type="button" aria-pressed="false"><span class="b"><svg><use href="#p-peser"/></svg></span>Weighing</button></li>
                 <li><button type="button" aria-pressed="false"><span class="b"><svg><use href="#p-melanger"/></svg></span>Mixing</button></li>
-                <li><button type="button" aria-pressed="false"><span class="b"><svg><use href="#p-etaler"/></svg></span>Folding in</button></li>
-                <li><button type="button" aria-pressed="false"><span class="b"><svg><use href="#p-accueil"/></svg></span>Setting the table</button></li>
+                <li><button type="button" aria-pressed="false"><span class="b"><svg><use href="#p-verser"/></svg></span>Pouring</button></li>
               </ul>
               <button class="btn btn-line" type="button" id="tsRestart">Start the recipe again</button>
             </div>
           </div>
           <div class="ts-foot">
             <button class="btn-round" type="button" id="tsPrev" aria-label="Previous step"><svg><use href="#i-left"/></svg></button>
-            <button class="btn btn-ink" type="button" id="tsNext">Next step<span class="arr"><svg><use href="#i-arrow"/></svg></span></button>
+            <button class="btn btn-ink" type="button" id="tsNext">Done!<span class="arr"><svg><use href="#i-arrow"/></svg></span></button>
           </div>
         </div>
       </div>
@@ -421,6 +413,6 @@ document.documentElement.className+=' js';(function(){var c=null;try{c=localStor
   </div>
 </section>
 
-<script src="/bienvenue/assets/js/main.js?v=33" defer></script>
+<script src="/bienvenue/assets/js/main.js?v=34" defer></script>
 </body>
 </html>

@@ -16,10 +16,14 @@ const BASE=document.currentScript?new URL('../../',document.currentScript.src).h
 /* ---------- Langue : la page française (/) ou anglaise (/en) ---------- */
 const LANG=document.documentElement.lang.indexOf('en')===0?'en':'fr';
 const T={
-  fr:{step:(i,n)=>`Étape ${i} sur ${n}`,geste:'Geste&nbsp;: ',next:'Étape suivante',finish:'Terminer',done:'Recette terminée',speaking:'Gari parle…',listen:'Écouter',listenGari:'Écouter Gari',
+  fr:{step:(i,n)=>`Étape ${i} sur ${n}`,done:'Recette terminée',speaking:'Gari parle…',listen:'Écouter Gari',listenGari:'Écouter Gari',
+    chip:{kid:'À toi, Léo',adult:'Au tour de Maman',together:'Ensemble'},forAdult:'Pour Maman',meanwhile:'Pendant ce temps, Léo : ',
+    stepDone:'C’est fait\u00a0!',adultDone:'Maman a fini',ready:'C’est prêt\u00a0!',timer:m=>`Minuteur de ${m} min`,timerHint:'Gari compte avec toi.',
     noVoice:'Voix indisponible ici',bravo:'Bravo ! Le cookie géant est prêt.',
     hello:'Coucou, moi c’est Gari !',hop:'Hop !',giggle:'Hihi, ça chatouille !',boing:'Boing !'},
-  en:{step:(i,n)=>`Step ${i} of ${n}`,geste:'Skill: ',next:'Next step',finish:'Finish',done:'Recipe complete',speaking:'Gari is talking…',listen:'Listen',listenGari:'Listen to Gari',
+  en:{step:(i,n)=>`Step ${i} of ${n}`,done:'Recipe complete',speaking:'Gari is talking…',listen:'Listen to Gari',listenGari:'Listen to Gari',
+    chip:{kid:'Your turn, Léo',adult:'Mum’s turn',together:'Together'},forAdult:'For Mum',meanwhile:'Meanwhile, Léo: ',
+    stepDone:'Done!',adultDone:'Mum’s done',ready:'It’s ready!',timer:m=>`${m}-minute timer`,timerHint:'Gari counts with you.',
     noVoice:'Voice not available here',bravo:'Well done! The giant cookie is ready.',
     hello:'Hi, I’m Gari!',hop:'Hop!',giggle:'Hee hee, that tickles!',boing:'Boing!'}
 }[LANG];
@@ -298,33 +302,55 @@ if(!RM&&'IntersectionObserver' in window){
 })();
 
 /* ---------- Démo du mode cuisine ---------- */
-// La recette du cookie géant, d'après la fiche de l'équipe (Notion > Landing page).
+// L'écran d'une étape, comme dans l'appli (POP-197) : les vraies étapes du « Cookie géant au chocolat »
+// publié dans Sanity, telles que l'app les montre à Léo (il sait peser, mélanger et verser) et à Maman.
+// Les dessins des étapes sont ceux de l'app (GestureIcon et StepIconArt de apps/web, rendus en SVG).
+const ART=["<svg width=\"130\" height=\"130\" viewBox=\"-4 -4 56 56\" overflow=\"visible\" aria-hidden=\"true\"><defs><filter id=\"art-sticker_R_0_\" x=\"-25%\" y=\"-25%\" width=\"150%\" height=\"150%\"><feMorphology in=\"SourceAlpha\" operator=\"dilate\" radius=\"4.2\" result=\"m\"></feMorphology><feGaussianBlur in=\"m\" stdDeviation=\".7\" result=\"b\"></feGaussianBlur><feComponentTransfer in=\"b\" result=\"s\"><feFuncA type=\"linear\" slope=\"6\" intercept=\"-2.2\"></feFuncA></feComponentTransfer><feFlood flood-color=\"#FFFCF6\"></feFlood><feComposite in2=\"s\" operator=\"in\" result=\"bord\"></feComposite><feDropShadow in=\"bord\" dx=\"0\" dy=\"3\" stdDeviation=\"1.6\" flood-color=\"#0F2A1F\" flood-opacity=\".45\" result=\"o\"></feDropShadow><feMerge><feMergeNode in=\"o\"></feMergeNode><feMergeNode in=\"SourceGraphic\"></feMergeNode></feMerge></filter></defs><g filter=\"url(#art-sticker_R_0_)\"><path d=\"M5 22 L43 22 Q42 42 24 42 Q6 42 5 22Z\" fill=\"#FFFCF6\"></path><path d=\"M24 22 L43 22 Q42 42 24 42 Q34 33 24 22Z\" fill=\"#DDCFB4\"></path><rect x=\"3\" y=\"19\" width=\"42\" height=\"6\" rx=\"3\" fill=\"#F2A65A\"></rect><path d=\"M18 14 Q16 10 18 6 M26 14 Q24 10 26 6\" fill=\"none\" stroke=\"#DDCFB4\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path></g></svg>", "<svg width=\"150\" height=\"150\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"6\" y=\"30\" width=\"36\" height=\"12\" rx=\"6\" fill=\"#7A4BFF\"></rect><path d=\"M12 30 L16 18 L32 18 L36 30Z\" fill=\"#5328E0\"></path><ellipse cx=\"24\" cy=\"24\" rx=\"5\" ry=\"5\" fill=\"#FFFFFF\"></ellipse><path d=\"M24 24 L27 21\" fill=\"none\" stroke=\"#FF2E54\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><ellipse cx=\"24\" cy=\"15\" rx=\"16\" ry=\"3.5\" fill=\"#FFC414\"></ellipse></svg>", "<svg width=\"150\" height=\"150\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M6 24 L42 24 Q41 40 24 40 Q7 40 6 24Z\" fill=\"#FF8317\"></path><path d=\"M24 24 L42 24 Q41 40 24 40Z\" fill=\"#E05A00\" opacity=\"0.6\"></path><ellipse cx=\"24\" cy=\"24\" rx=\"18\" ry=\"4\" fill=\"#FFC414\"></ellipse><g transform=\"translate(30 18) rotate(28)\"><rect x=\"-2.5\" y=\"0\" width=\"5\" height=\"18\" rx=\"2.5\" fill=\"#9A5B33\"></rect><path d=\"M-6 0 Q-8 -14 0 -18 Q8 -14 6 0 M-2 0 Q-3 -13 0 -18 Q3 -13 2 0\" fill=\"none\" stroke=\"#C8D2E6\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></g></svg>", "<svg width=\"150\" height=\"150\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><g transform=\"translate(17 17) rotate(-50)\"><rect x=\"-8\" y=\"-14\" width=\"16\" height=\"26\" rx=\"5\" fill=\"#2E7BFF\"></rect><rect x=\"-5\" y=\"-20\" width=\"10\" height=\"7\" rx=\"3\" fill=\"#1656D8\"></rect><rect x=\"-5\" y=\"-4\" width=\"4\" height=\"10\" rx=\"2\" fill=\"#FFFFFF\" opacity=\"0.6\"></rect></g><path d=\"M30 11 Q34 16 34 24\" fill=\"none\" stroke=\"#2E7BFF\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M24 26 L44 26 L41 43 L27 43Z\" fill=\"#BFE6FF\"></path><path d=\"M25.4 32 L42.6 32 L41 43 L27 43Z\" fill=\"#2E7BFF\"></path></svg>", "<svg width=\"130\" height=\"130\" viewBox=\"-4 -4 56 56\" overflow=\"visible\" aria-hidden=\"true\"><defs><filter id=\"art-sticker_R_0_\" x=\"-25%\" y=\"-25%\" width=\"150%\" height=\"150%\"><feMorphology in=\"SourceAlpha\" operator=\"dilate\" radius=\"4.2\" result=\"m\"></feMorphology><feGaussianBlur in=\"m\" stdDeviation=\".7\" result=\"b\"></feGaussianBlur><feComponentTransfer in=\"b\" result=\"s\"><feFuncA type=\"linear\" slope=\"6\" intercept=\"-2.2\"></feFuncA></feComponentTransfer><feFlood flood-color=\"#FFFCF6\"></feFlood><feComposite in2=\"s\" operator=\"in\" result=\"bord\"></feComposite><feDropShadow in=\"bord\" dx=\"0\" dy=\"3\" stdDeviation=\"1.6\" flood-color=\"#0F2A1F\" flood-opacity=\".45\" result=\"o\"></feDropShadow><feMerge><feMergeNode in=\"o\"></feMergeNode><feMergeNode in=\"SourceGraphic\"></feMergeNode></feMerge></filter></defs><rect x=\"6\" y=\"18\" width=\"36\" height=\"12\" rx=\"6\" fill=\"#E8B07A\"></rect><rect x=\"2\" y=\"21\" width=\"8\" height=\"6\" rx=\"3\" fill=\"#9A5B33\"></rect><rect x=\"38\" y=\"21\" width=\"8\" height=\"6\" rx=\"3\" fill=\"#9A5B33\"></rect><ellipse cx=\"24\" cy=\"40\" rx=\"18\" ry=\"3.5\" fill=\"#FFC414\" opacity=\"0.6\"></ellipse><rect x=\"14\" y=\"20\" width=\"20\" height=\"3\" rx=\"1.5\" fill=\"#FFFFFF\" opacity=\"0.4\"></rect></svg>", "<svg width=\"150\" height=\"150\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"6\" y=\"8\" width=\"36\" height=\"34\" rx=\"7\" fill=\"#FF8317\"></rect><rect x=\"6\" y=\"8\" width=\"36\" height=\"10\" rx=\"5\" fill=\"#E05A00\"></rect><ellipse cx=\"14\" cy=\"13\" rx=\"2.4\" ry=\"2.4\" fill=\"#FFC414\"></ellipse><ellipse cx=\"24\" cy=\"13\" rx=\"2.4\" ry=\"2.4\" fill=\"#FFC414\"></ellipse><ellipse cx=\"34\" cy=\"13\" rx=\"2.4\" ry=\"2.4\" fill=\"#FFC414\"></ellipse><rect x=\"11\" y=\"21\" width=\"26\" height=\"17\" rx=\"4\" fill=\"#FFE9D6\"></rect><rect x=\"16\" y=\"29\" width=\"16\" height=\"6\" rx=\"3\" fill=\"#F2A65A\"></rect><rect x=\"15\" y=\"22.5\" width=\"18\" height=\"2.6\" rx=\"1.3\" fill=\"#9A5B33\"></rect></svg>", "<svg width=\"130\" height=\"130\" viewBox=\"-4 -4 56 56\" overflow=\"visible\" aria-hidden=\"true\"><defs><filter id=\"art-sticker_R_0_\" x=\"-25%\" y=\"-25%\" width=\"150%\" height=\"150%\"><feMorphology in=\"SourceAlpha\" operator=\"dilate\" radius=\"4.2\" result=\"m\"></feMorphology><feGaussianBlur in=\"m\" stdDeviation=\".7\" result=\"b\"></feGaussianBlur><feComponentTransfer in=\"b\" result=\"s\"><feFuncA type=\"linear\" slope=\"6\" intercept=\"-2.2\"></feFuncA></feComponentTransfer><feFlood flood-color=\"#FFFCF6\"></feFlood><feComposite in2=\"s\" operator=\"in\" result=\"bord\"></feComposite><feDropShadow in=\"bord\" dx=\"0\" dy=\"3\" stdDeviation=\"1.6\" flood-color=\"#0F2A1F\" flood-opacity=\".45\" result=\"o\"></feDropShadow><feMerge><feMergeNode in=\"o\"></feMergeNode><feMergeNode in=\"SourceGraphic\"></feMergeNode></feMerge></filter></defs><g filter=\"url(#art-sticker_R_0_)\"><ellipse cx=\"14\" cy=\"32\" rx=\"12\" ry=\"7\" fill=\"#FFFCF6\"></ellipse><ellipse cx=\"34\" cy=\"32\" rx=\"12\" ry=\"7\" fill=\"#FFFCF6\"></ellipse><path d=\"M8 30 L14 20 L20 30Z\" fill=\"#F2A65A\"></path><path d=\"M28 30 L34 20 L40 30Z\" fill=\"#F2A65A\"></path><path d=\"M8 30 L20 30 L19 27 L9 27Z\" fill=\"#D08638\"></path><path d=\"M28 30 L40 30 L39 27 L29 27Z\" fill=\"#D08638\"></path><path d=\"M24 6 C21 2 15 5 18 10 L24 15 L30 10 C33 5 27 2 24 6Z\" fill=\"#FF5FAE\"></path></g></svg>"];
 const STEPS=LANG==='en'?[
-  {big:'180 g',kid:'Help weigh the ingredients: 180 g of brown sugar, then 180 g of flour.',geste:'weighing',ico:'peser',parent:'Preheat the oven to 180 °C and line the tin with baking paper.',feu:true},
-  {big:'Creamy',kid:'Mix the soft butter and the sugar until it’s nice and creamy.',geste:'mixing',ico:'melanger',parent:'Crack the egg into a bowl, then add it with the vanilla.',feu:false},
-  {big:'150 g',kid:'Add the flour and baking powder, then the chocolate chips. Spread the dough in the tin.',geste:'folding in',ico:'etaler',parent:'Help spread the dough out evenly.',feu:false},
-  {big:'25 min',kid:'The cookie is baking! Meanwhile, set out the little plates.',geste:'setting the table',ico:'accueil',parent:'Bake for 25 min at 180 °C, then let it cool before cutting.',feu:true,timer:true}
+  {role:"adult",title:"The adult gets ready",kid:"Get out the scales, the bowl and the spatula.",adult:"Take the butter out early so it softens. Crack and check the egg. Measure out the sugar, chocolate, baking powder and vanilla. Line the tin and preheat the oven to 180 °C."},
+  {role:"kid",title:"Weigh the flour",kid:"Put the bowl down, set the scales to zero, add flour up to 180 g.",adult:"Steady the scales and check the zero, then the 180 g."},
+  {role:"kid",title:"Make the dough",kid:"Mix the butter and the sugar, then keep going while Mum adds the rest.",adult:"Let the child work the butter and sugar; add the checked egg and the vanilla, then the flour and baking powder while they mix. Don’t overwork the dough."},
+  {role:"kid",title:"Pour in the chips",kid:"Gently pour the chocolate chips into the bowl of dough.",adult:"Prepare an amount that’s easy to hold and steady the bowl of dough."},
+  {role:"kid",title:"Spread it in the tin",kid:"Spread the dough with the back of the spoon.",adult:"Hold the tin steady and help get an even thickness."},
+  {role:"together",title:"Into the oven",kid:"Stay with Mum, away from the oven.",adult:"Bake at 180 °C using oven gloves and start the timer. 20 to 25 min: golden edges and a set centre. Add time if needed. Let it rest 20 min before cutting.",timer:20},
+  {role:"together",title:"It’s ready!",kid:"It’s ready! You can taste it if you like.",adult:"Serve at a suitable temperature. Confirm in the summary the skills your child really did. Cut it into 8 pieces yourself."}
 ]:[
-  {big:'180 g',kid:'Aide à peser les ingrédients&nbsp;: 180 g de sucre roux, puis 180 g de farine.',geste:'peser',ico:'peser',parent:'Préchauffer le four à 180 °C et tapisser le moule de papier cuisson.',feu:true},
-  {big:'Crémeux',kid:'Mélange le beurre mou et le sucre jusqu’à ce que ce soit bien crémeux.',geste:'mélanger',ico:'melanger',parent:'Casser l’œuf dans un bol, puis l’ajouter avec la vanille.',feu:false},
-  {big:'150 g',kid:'Ajoute la farine et la levure, puis les pépites de chocolat. Répartis la pâte dans le moule.',geste:'incorporer',ico:'etaler',parent:'Aider à étaler la pâte bien régulièrement.',feu:false},
-  {big:'25 min',kid:'Le cookie cuit&nbsp;! Pendant ce temps, prépare les petites assiettes.',geste:'mettre la table',ico:'accueil',parent:'Enfourner 25 min à 180 °C, puis laisser tiédir avant de découper.',feu:true,timer:true}
+  {role:"adult",title:"L’adulte prépare",kid:"Sors la balance, le saladier et la spatule.",adult:"Sortez le beurre à l’avance pour le ramollir. Cassez et vérifiez l’œuf. Prédosez sucre, chocolat, levure et vanille. Chemisez le moule et préchauffez le four à 180 °C."},
+  {role:"kid",title:"Pèse la farine",kid:"Pose le bol, mets la balance à zéro, ajoute la farine jusqu’à 180 g.",adult:"Stabilisez la balance et vérifiez la tare puis la mesure de 180 g."},
+  {role:"kid",title:"Prépare la pâte",kid:"Mélange le beurre et le sucre, puis continue pendant les ajouts de Maman.",adult:"Laissez l’enfant travailler beurre et sucre ; ajoutez l’œuf vérifié et la vanille, puis farine et levure pendant qu’il mélange. Évitez de trop travailler la pâte."},
+  {role:"kid",title:"Verse les pépites",kid:"Verse doucement les pépites de chocolat dans le saladier de pâte.",adult:"Préparez une quantité adaptée à la prise en main et stabilisez le saladier de pâte."},
+  {role:"kid",title:"Étale dans le moule",kid:"Étale la pâte avec le dos de la cuillère.",adult:"Stabilisez le moule et aidez à obtenir une épaisseur régulière."},
+  {role:"together",title:"Au four",kid:"Reste avec Maman, à distance du four.",adult:"Enfournez à 180 °C avec des maniques et lancez le minuteur. Entre 20 et 25 min : bords dorés et centre pris. Prolongez si besoin. Laissez reposer 20 min avant de découper.",timer:20},
+  {role:"together",title:"C’est prêt !",kid:"C’est prêt ! Tu peux goûter si tu veux.",adult:"Servez à une température adaptée. Confirmez dans le bilan les gestes effectivement réalisés par l’enfant. Découpez vous-même en 8 parts."}
 ];
+// Gari selon le rôle, comme dans l'app : « oups » quand l'adulte agit, « bien joué » pour l'enfant, « coucou » ensemble.
+const GARI={adult:'oups',kid:'bien-joue',together:'coucou'};
+const lowerFirst=t=>t.charAt(0).toLowerCase()+t.slice(1);
 let step=0;
-const tsScreen=$('#tabScreen'), tsKid=$('#tsKid'), voiceBtn=$('#tsVoice'), nextBtn=$('#tsNext');
+const tsScreen=$('#tabScreen'), tsBox=$('#tsStepBox'), voiceBtn=$('#tsVoice'), nextBtn=$('#tsNext');
+function cardsOf(s){
+  const tip=`<p class="ts-tip"><img src="${BASE}assets/img/gari/coucou.svg" alt="" width="240" height="236">${s.kid}</p>`;
+  const forAdult=`<p class="ts-for-adult"><b>${T.forAdult}</b>${s.adult}</p>`;
+  const timer=s.timer?`<div class="ts-timer"><span class="ts-timer-ring">${s.timer}:00</span><p><strong>${T.timer(s.timer)}</strong><small>${T.timerHint}</small></p></div>`:'';
+  if(s.role==='adult') return forAdult+`<p class="ts-meanwhile">${T.meanwhile}${lowerFirst(s.kid)}</p>`;
+  if(s.role==='together') return tip+timer+forAdult;
+  return tip+`<p class="ts-note"><b>${T.forAdult}&nbsp;:</b> ${s.adult}</p>`;
+}
+function spokenOf(s){return s.role==='adult'?`${s.title}. ${T.meanwhile}${s.kid}`:`${s.title}. ${s.kid}`}
 function renderStep(){
   const s=STEPS[step];
+  tsBox.dataset.role=s.role;
   $('#tsStep').textContent=T.step(step+1,STEPS.length);
-  $('#tsBig').textContent=s.big;
-  $('#tsKidText').innerHTML=s.kid;
-  $('#tsParent').textContent=s.parent;
-  $('#tsFeu').hidden=!s.feu;
-  const g=$('#tsGeste');g.querySelector('span').innerHTML=T.geste+s.geste;g.querySelector('use').setAttribute('href','#p-'+s.ico);
-  tsKid.classList.toggle('timer',!!s.timer);
+  $('#tsArt').innerHTML=ART[step];
+  $('#tsGari').src=BASE+'assets/img/gari/'+GARI[s.role]+'.svg';
+  $('#tsChip span').textContent=T.chip[s.role];
+  $('#tsTitle').textContent=s.title;
+  $('#tsCards').innerHTML=cardsOf(s);
   $$('#tsDots i').forEach((d,i)=>{d.classList.toggle('on',i===step);d.classList.toggle('fait',i<step)});
   $('#tsPrev').disabled=step===0;
-  nextBtn.firstChild.textContent=step===STEPS.length-1?T.finish:T.next;
-  if(!RM&&tsKid.animate) tsKid.animate([{transform:'translateY(8px)',opacity:.4},{transform:'none',opacity:1}],{duration:320,easing:'cubic-bezier(.2,0,0,1)'});
+  nextBtn.firstChild.textContent=s.role==='adult'?T.adultDone:step===STEPS.length-1?T.ready:T.stepDone;
+  nextBtn.classList.toggle('is-adult',s.role==='adult');
+  if(!RM&&tsBox.animate) tsBox.animate([{transform:'translateX(24px)',opacity:.4},{transform:'none',opacity:1}],{duration:320,easing:'cubic-bezier(.2,0,0,1)'});
   stopVoice();
 }
 nextBtn.addEventListener('click',()=>{if(step<STEPS.length-1){step++;renderStep()}else{tsScreen.classList.add('is-done');$('#tsStep').textContent=T.done;$$('#tsDots i').forEach(d=>d.classList.add('fait'));stopVoice();track('Démo : terminée')}});
@@ -335,7 +361,7 @@ $$('#badges button').forEach(b=>b.addEventListener('click',()=>b.setAttribute('a
 // chargées seulement au premier appui. Si un fichier ne se lit pas, on se rabat sur la plus naturelle des voix de l'appareil.
 const voice=new Audio();voice.preload='none';
 let voiceBtnCur=null;
-function setVoiceBtn(btn,on){if(!btn)return;btn.classList.toggle('speaking',on);btn.querySelector('span').textContent=on?T.speaking:btn.dataset.label}
+function setVoiceBtn(btn,on){if(!btn)return;btn.classList.toggle('speaking',on);const label=btn.querySelector('span');if(label)label.textContent=on?T.speaking:btn.dataset.label;else btn.setAttribute('aria-label',on?T.speaking:btn.dataset.label)}
 function stopVoice(){voice.pause();try{speechSynthesis.cancel()}catch(e){}setVoiceBtn(voiceBtnCur,false);voiceBtnCur=null}
 voice.addEventListener('ended',stopVoice);
 function bestVoice(){
@@ -344,7 +370,7 @@ function bestVoice(){
   return vs.sort((a,b)=>score(b)-score(a))[0]||null;
 }
 function speakFallback(text,btn){
-  if(!('speechSynthesis' in window)){btn.querySelector('span').textContent=T.noVoice;return}
+  if(!('speechSynthesis' in window)){setVoiceBtn(btn,false);btn.title=T.noVoice;return}
   const u=new SpeechSynthesisUtterance(text);u.lang=LANG==='en'?'en-US':'fr-FR';u.rate=.92;u.pitch=1.08;
   const v=bestVoice();if(v)u.voice=v;
   u.onend=u.onerror=stopVoice;speechSynthesis.speak(u);
@@ -353,11 +379,13 @@ function playVoice(btn,clip,text){
   btn.classList.remove('hint');
   if(voiceBtnCur===btn){stopVoice();return}
   stopVoice();voiceBtnCur=btn;setVoiceBtn(btn,true);
+  // Sans fichier enregistré (les étapes de la démo, POP-197) : la voix de l'appareil.
+  if(!clip){speakFallback(text,btn);track('Démo : écouter',{etape:'voix-appareil'});return}
   voice.src=BASE+'assets/audio/'+(LANG==='en'?'en/':'')+clip+'.mp3';
   voice.play().then(()=>track('Démo : écouter',{etape:clip})).catch(()=>{if(voiceBtnCur===btn)speakFallback(text,btn)});
 }
 voiceBtn.dataset.label=T.listen;voiceBtn.classList.add('hint');
-voiceBtn.addEventListener('click',()=>playVoice(voiceBtn,'etape-'+(step+1),$('#tsKidText').textContent));
+voiceBtn.addEventListener('click',()=>playVoice(voiceBtn,null,spokenOf(STEPS[step])));
 const bravoBtn=$('#tsBravo');bravoBtn.dataset.label=T.listenGari;
 bravoBtn.addEventListener('click',()=>playVoice(bravoBtn,'bravo',T.bravo));
 renderStep();

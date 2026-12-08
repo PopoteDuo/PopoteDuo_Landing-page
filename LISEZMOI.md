@@ -21,12 +21,12 @@ assets/
   css/style.css                    la mise en page, les couleurs et la typo
   js/main.js                       réglages (en haut), Gari animée, repères de défilement, la démo
                                    et la mesure d'audience
-  audio/                           la voix de Gari dans la démo (MP3), en anglais dans audio/en/
+  audio/                           le « bravo » de Gari à la fin de la démo (MP3), en anglais dans audio/en/ ;
+                                   les étapes sont lues par la voix de l'appareil
   fonts/                           Fredoka (titres) et Nunito (texte), les polices de l'appli, en WOFF2 (licence OFL)
   img/                             icône du site (favicon.svg, la tête de Gari, et apple-touch-icon.png), images de partage
   img/gari/                      les 8 attitudes de Gari, copiées de la DA de l'appli (coucou, hourra, chef…)
   img/appli/                       trois écrans de l'appli, tirés des maquettes (accueil, étape, bravo)
-  img/copains/                     la carotte, copain de Léo dans la démo
   img/photos/                      la photo d'illustration de la cuisine à deux (WebP)
 robots.txt, sitemap.xml            pour les moteurs de recherche (voir « Référencement »)
 outils/
@@ -119,7 +119,7 @@ puis http://localhost:8000/bienvenue (et http://localhost:8000/bienvenue/en). En
 
 Tous les textes sont dans `index.html`, sauf ceux qui changent pendant l'utilisation, qui sont dans `assets/js/main.js` :
 
-- `STEPS` : les 4 étapes de la démo du cookie géant (consigne enfant, consigne parent, geste appris) ;
+- `STEPS` : les 7 étapes de la démo, celles du « Cookie géant au chocolat » publié dans Sanity, telles que l'app les montre (POP-197) : le rôle (enfant, adulte, ensemble), le titre, la consigne de l'enfant, celle de l'adulte et le minuteur. `ART` : les dessins des étapes, ceux de l'app (rendus en SVG depuis `apps/web`). Si la recette change dans Sanity, reprendre ses textes ici ;
 - `T` : les bulles de Gari et les textes de la démo.
 
 ## Le site en deux langues
