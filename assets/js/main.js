@@ -79,7 +79,8 @@ addEventListener('load',()=>setTimeout(loadAnalytics,1200),{once:true});
 function initMesure(){
   const el=$('#mesure');if(!el)return;
   const show=focus=>{el.hidden=false;if(focus)el.querySelector('[data-mesure]').focus()};
-  const hide=()=>{const inside=el.contains(document.activeElement);el.hidden=true;if(inside)$('[data-mesure-ouvrir]')?.focus()};
+  // Le focus quitte le bandeau fermé pour le lien du pied de page, sans y faire défiler la page (POP-208).
+  const hide=()=>{const inside=el.contains(document.activeElement);el.hidden=true;if(inside)$('[data-mesure-ouvrir]')?.focus({preventScroll:true})};
   if(!mesureChoice())setTimeout(()=>show(false),RM?0:900);
   el.addEventListener('click',e=>{
     const b=e.target.closest('[data-mesure]');if(!b)return;
