@@ -24,21 +24,13 @@ import piper
 from piper import PiperVoice, SynthesisConfig
 
 # Ce que Gari dit à voix haute. Les nombres sont écrits en lettres pour être bien prononcés.
-# Recette de la démo : le cookie géant (fiche de l'équipe dans Notion).
+# La démo (POP-197) lit les vraies étapes du cookie géant avec la voix de l'appareil : seul « bravo » est enregistré.
 CLIPS = {
-    "etape-1": "À toi de jouer ! Aide à peser les ingrédients : cent quatre-vingts grammes de sucre roux, puis cent quatre-vingts grammes de farine.",
-    "etape-2": "Maintenant, mélange le beurre mou et le sucre, jusqu'à ce que ce soit tout crémeux. Tu te débrouilles super bien !",
-    "etape-3": "Ajoute la farine et la levure, puis les pépites de chocolat. Mélange sans trop insister, et répartis la pâte dans le moule.",
-    "etape-4": "Le cookie cuit pendant vingt-cinq minutes. Pendant ce temps, prépare les petites assiettes. Ça sent drôlement bon !",
     "bravo": "Bravo ! Le cookie géant est prêt. Attends un peu qu'il refroidisse avant de le découper. Je suis trop fière de toi !",
 }
 
 # La même chose en anglais, pour la page /en.
 CLIPS_EN = {
-    "etape-1": "Your turn! Help weigh the ingredients: one hundred and eighty grams of brown sugar, then one hundred and eighty grams of flour.",
-    "etape-2": "Now mix the soft butter and the sugar, until it's nice and creamy. You're doing a great job!",
-    "etape-3": "Add the flour and the baking powder, then the chocolate chips. Mix gently, and spread the dough in the tin.",
-    "etape-4": "The cookie bakes for twenty-five minutes. Meanwhile, set out the little plates. It smells so good!",
     "bravo": "Well done! The giant cookie is ready. Wait a little while for it to cool before cutting it. I'm so proud of you!",
 }
 

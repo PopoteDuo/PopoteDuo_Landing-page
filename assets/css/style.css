@@ -261,47 +261,67 @@ h3{font-size:22px;line-height:1.2}
 /* La tablette : un cadre vert foncé, l'écran au fond de l'appli */
 .tab{border-radius:40px;padding:10px;background:var(--herbe);box-shadow:var(--ombre-modale)}
 .tab-screen{border-radius:31px;background:var(--fond);overflow:hidden;display:flex;flex-direction:column;min-height:560px}
-.ts-head{display:flex;flex-direction:column;gap:10px;padding:20px 20px 4px}
-.ts-recipe{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-family:var(--titre);font-size:21px;font-weight:600}
-.ts-recipe small{font-family:var(--texte);font-size:13.5px;font-weight:800;color:var(--texte-2);font-variant-numeric:tabular-nums;white-space:nowrap}
-.ts-dots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.ts-dots i{height:7px;border-radius:7px;background:var(--trait-2);transition:background-color .3s}
-.ts-dots i.on,.ts-dots i.fait{background:var(--jaune)}
-.ts-body{flex:1;display:grid;grid-template-columns:minmax(0,1fr);padding:14px;gap:12px}
-.ts-split{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
-@media (min-width:640px){.ts-split{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
-.ts-kid{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:12px;padding:20px;border-radius:var(--r-l);background:var(--blanc);box-shadow:inset 0 0 0 2px var(--herbe)}
-.ts-chef{position:absolute;right:-10px;top:-6px;width:92px;height:auto;pointer-events:none}
-.ts-chips{display:flex;flex-wrap:wrap;gap:6px;padding-right:72px}
-/* Étiquettes de rôle, comme dans l'appli : « À toi », « L'adulte » */
-.role{display:inline-flex;align-items:center;gap:6px;padding:5px 12px 5px 6px;border-radius:999px;font-size:13.5px;font-weight:800;line-height:1.2;white-space:nowrap}
-.role svg{width:20px;height:20px}
-.role img{width:22px;height:22px;border-radius:50%;background:var(--blanc)}
-.role-toi{background:var(--abricot-100);color:var(--abricot-700)}
-.role-adulte{background:var(--ciel-100);color:var(--ciel-700);padding-left:10px}
-.role-adulte svg{width:15px;height:15px}
-.role-geste{background:var(--herbe);color:#fff}
-.role-feu{align-self:flex-start;background:var(--brique-100);color:var(--brique-700);padding-left:10px}
-.role-feu svg{width:15px;height:15px}
-.ts-big{display:flex;align-items:center;gap:14px;min-height:64px}
-.ts-num{font-family:var(--titre);font-size:clamp(40px,8vw,54px);font-weight:600;line-height:1;letter-spacing:-.02em}
-.ts-ring{width:60px;height:60px;flex:none;display:none}
-.ts-ring circle{fill:none;stroke-width:8}
-.ts-ring .bg{stroke:var(--trait)}
-.ts-ring .fg{stroke:var(--jaune);stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;stroke-dasharray:201;stroke-dashoffset:0}
-.ts-kid.timer .ts-ring{display:block}
-.ts-kid.timer .ts-ring .fg{animation:minuteur 8s linear infinite}
-@keyframes minuteur{to{stroke-dashoffset:201}}
-.ts-kid-text{margin:0;font-family:var(--titre);font-size:22px;font-weight:600;line-height:1.25;text-wrap:pretty}
 .btn-voice{position:relative;align-self:flex-start;margin-top:auto;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:6px 18px 6px 8px;border-radius:999px;border:0;background:var(--t-ciel);color:var(--herbe);font-family:var(--titre);font-size:16px;font-weight:600;cursor:pointer;transition:background-color .12s}
 .btn-voice svg{width:32px;height:32px}
 .btn-voice.speaking{background:var(--lime)}
 /* Anneau qui invite à toucher « Écouter » : animé en transform et opacité */
 .btn-voice.hint::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid rgba(46,123,255,.45);pointer-events:none;animation:anneau 2s ease-out infinite}
 @keyframes anneau{from{transform:scale(1);opacity:1}to{transform:scale(1.25,1.5);opacity:0}}
-.ts-parent{display:flex;flex-direction:column;gap:12px;padding:20px;border-radius:var(--r-l);background:var(--blanc);box-shadow:inset 0 0 0 1px var(--trait)}
-.ts-parent .role-adulte{align-self:flex-start}
-.ts-parent p{margin:0;font-size:17px;line-height:1.5}
+/* L'écran d'une étape, comme dans l'appli (POP-197) : en-tête pause / recette / écouter, la scène
+   (le dessin du geste et Gari), l'étiquette du rôle, le titre, puis les consignes. Couleurs des rôles :
+   orange pour l'enfant, bleu pour l'adulte, vert pour « Ensemble ». */
+.tab-screen{--orange:#FF8317;--orange-pale:#FFE9D6;--orange-fonce:#B34700;--bleu:#1656D8;--bleu-pale:#DDEAFF;--vert:#2BC85A;--vert-pale:#E4F7C4;--jaune-pale:#FFF4D1}
+.ts-head{display:flex;align-items:center;gap:12px;padding:16px 16px 6px}
+.ts-pause{cursor:default}
+.ts-recipe{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ts-recipe small{font-size:13px;font-weight:800;color:var(--texte-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ts-recipe span{font-family:var(--titre);font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+.ts-dots{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:4px}
+.ts-dots i{height:6px;border-radius:6px;background:var(--trait-2);transition:background-color .3s}
+.ts-dots i.fait{background:var(--vert)}
+.ts-dots i.on{background:var(--jaune)}
+.ts-listen{position:relative;width:58px;height:58px;flex:none;border-radius:50%;border:0;display:grid;place-items:center;background:var(--herbe);color:#fff;cursor:pointer}
+.ts-listen svg{width:30px;height:30px}
+.ts-listen.speaking{background:var(--herbe-700);box-shadow:0 0 0 4px var(--lime)}
+.ts-listen.hint::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid rgba(23,63,46,.4);pointer-events:none;animation:anneau 2s ease-out infinite}
+.ts-body{flex:1;display:flex;flex-direction:column;padding:8px 16px 12px}
+.ts-step{flex:1;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start}
+.ts-scene{position:relative;overflow:hidden;min-height:190px;border-radius:26px;background:var(--jaune-pale);display:flex;align-items:flex-end;justify-content:center;gap:4%;padding-bottom:6%}
+.ts-scene::before{content:"";position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;background:rgba(255,255,255,.55)}
+.ts-scene::after{content:"";position:absolute;left:0;right:0;bottom:0;height:28%;background:rgba(242,166,90,.35)}
+.ts-step[data-role="adult"] .ts-scene{background:var(--bleu-pale)}
+.ts-step[data-role="adult"] .ts-scene::after{background:rgba(22,86,216,.12)}
+.ts-step[data-role="together"] .ts-scene{background:var(--vert-pale)}
+.ts-step[data-role="together"] .ts-scene::after{background:rgba(43,200,90,.18)}
+.ts-art,.ts-gari{position:relative;z-index:1}
+.ts-art svg{display:block;width:min(118px,34vw);height:auto}
+.ts-gari{width:min(96px,28vw);height:auto}
+@media (min-width:640px){.ts-scene{flex-direction:column;align-items:center;justify-content:center;gap:10px}}
+.ts-what{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
+.ts-chip{display:inline-flex;align-items:center;gap:7px;padding:5px 12px 5px 9px;border-radius:999px;background:var(--orange-pale);box-shadow:inset 0 0 0 1.5px var(--orange);color:var(--orange-fonce);font-size:14px;font-weight:800}
+.ts-chip i{width:10px;height:10px;border-radius:50%;background:var(--orange)}
+.ts-step[data-role="adult"] .ts-chip{background:var(--bleu-pale);box-shadow:inset 0 0 0 1.5px var(--bleu);color:var(--bleu)}
+.ts-step[data-role="adult"] .ts-chip i{background:var(--bleu)}
+.ts-step[data-role="together"] .ts-chip{background:var(--vert-pale);box-shadow:inset 0 0 0 1.5px var(--vert);color:var(--herbe)}
+.ts-step[data-role="together"] .ts-chip i{background:var(--vert)}
+.ts-title{margin:0;font-family:var(--titre);font-size:clamp(23px,3.4vw,28px);font-weight:600;line-height:1.15}
+.ts-cards{display:flex;flex-direction:column;gap:10px;align-self:stretch}
+.ts-cards p{margin:0;text-wrap:pretty}
+.ts-tip{display:flex;align-items:center;gap:10px;padding:12px 16px 12px 10px;border-radius:22px;background:var(--blanc);box-shadow:var(--ombre-carte);font-family:var(--titre);font-size:19px;font-weight:600;line-height:1.3}
+.ts-tip img{width:40px;height:auto;flex:none}
+.ts-for-adult{padding:10px 14px;border-radius:18px;background:var(--bleu-pale);font-size:15px;font-weight:800;line-height:1.4}
+.ts-for-adult b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--bleu)}
+.ts-meanwhile{padding:12px 16px;border-radius:22px;background:var(--orange-pale);font-family:var(--titre);font-size:18px;font-weight:600;line-height:1.3}
+.ts-note{padding:0 4px;font-size:14px;font-weight:700;line-height:1.45;color:var(--texte-2)}
+.ts-note b{color:var(--bleu)}
+.ts-timer{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:22px;background:var(--blanc);box-shadow:var(--ombre-carte)}
+.ts-timer-ring{width:62px;height:62px;flex:none;border-radius:50%;display:grid;place-items:center;border:6px solid var(--orange);font-family:var(--titre);font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
+.ts-timer strong{display:block;font-size:15px}
+.ts-timer small{color:var(--texte-2);font-weight:700}
+.ts-foot .btn.is-adult{background:var(--blanc);color:var(--herbe);box-shadow:var(--ombre-carte)}
+.ts-foot .btn.is-adult .arr{display:none}
+/* Sur grand écran, la scène à gauche, à la hauteur de la colonne ; la tablette garde sa hauteur d'une étape à l'autre. */
+@media (min-width:640px){.ts-step{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:stretch}.ts-scene{min-height:300px}.tab-screen{min-height:620px}}
 .ts-foot{display:flex;align-items:center;gap:10px;padding:4px 14px 16px}
 .ts-foot .btn{flex:1}
 .btn-round{width:58px;height:58px;flex:none;border-radius:50%;border:0;display:grid;place-items:center;background:var(--blanc);color:var(--herbe);box-shadow:var(--ombre-carte);cursor:pointer}
@@ -319,9 +339,10 @@ h3{font-size:22px;line-height:1.2}
 .badges button[aria-pressed="true"]{background:var(--lime);box-shadow:none;transform:scale(1.04)}
 .badges button[aria-pressed="true"] .b{background:var(--blanc);filter:none;opacity:1}
 .ts-done .btn-line{min-height:50px;font-size:16px}
-.tab-screen.is-done .ts-split{display:none}
+.tab-screen.is-done .ts-step{display:none}
 .tab-screen.is-done .ts-done{display:flex}
 .tab-screen.is-done .ts-foot{display:none}
+.tab-screen.is-done .ts-head .ts-listen{visibility:hidden}
 
 /* ---------- (04) La sécurité ---------- */
 .trust-grid{display:grid;gap:16px}
