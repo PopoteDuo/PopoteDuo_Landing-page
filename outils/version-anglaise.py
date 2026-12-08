@@ -24,7 +24,7 @@ PAGE = [
     ('og-image.png', 'og-image-en.png'),
     ('"url":"https://popoteduo.app/bienvenue","name":"Popote Duo","inLanguage":"fr-FR"', '"url":"https://popoteduo.app/bienvenue/en","name":"Popote Duo","inLanguage":"en"'),
     ('"inLanguage":"fr-FR","description":"Fini l’enfant qui attend pendant que vous cuisinez : il casse l’œuf, pèse et mélange, vous gérez le feu. Recettes guidées à voix haute, dès 4 ans."',
-     '"inLanguage":"en","description":"No more kids waiting while you cook: they crack the egg, weigh and mix, you handle the stove. Recipes guided out loud, from age 4."'),
+     '"inLanguage":"en","description":"No more kids waiting while you cook: they crack the egg, weigh and mix while you handle the heat. Recipes read aloud, step by step, from age 4."'),
     ('<div class="lang" role="group" aria-label="Langue"><span class="on" aria-current="true">FR</span><a href="/bienvenue/en" hreflang="en" lang="en" data-lang="en" title="English version">EN</a></div>',
      '<div class="lang" role="group" aria-label="Language"><a href="/bienvenue" hreflang="fr" lang="fr" data-lang="fr" title="Version française">FR</a><span class="on" aria-current="true">EN</span></div>'),
     ('href="/bienvenue/politique-de-confidentialite"', 'href="/bienvenue/en/privacy"'),
@@ -172,7 +172,7 @@ TEXT = [
      '<p>© 2026 Popote Duo · Photo: Unsplash. Gari’s voice: Piper, “siwis” (CC&nbsp;BY&nbsp;4.0) and “LJ&nbsp;Speech” (public domain).</p>'),
     ('aria-label="Retour en haut"', 'aria-label="Back to top"'),
     # Sans bêta (20 novembre 2026) : boutons vers l’appli, fiche « Je commence »
-    ('content="Fini l’enfant qui attend pendant que vous cuisinez : il casse l’œuf, pèse et mélange, vous gérez le feu. Recettes guidées à voix haute, dès 4 ans."', 'content="No more kids waiting while you cook: they crack the egg, weigh and mix, you handle the stove. Recipes guided out loud, from age 4."'),
+    ('content="Fini l’enfant qui attend pendant que vous cuisinez : il casse l’œuf, pèse et mélange, vous gérez le feu. Recettes guidées à voix haute, dès 4 ans."', 'content="No more kids waiting while you cook: they crack the egg, weigh and mix while you handle the heat. Recipes read aloud, step by step, from age 4."'),
     ('aria-label="Commencer"><span>Commencer</span>', 'aria-label="Get started"><span>Get started</span>'),
     ('Bêta ouverte · gratuit, dans le navigateur', 'Open beta · free, in your browser'),
     ('<p class="num">(07) La bêta</p>', '<p class="num">(07) The beta</p>'),
