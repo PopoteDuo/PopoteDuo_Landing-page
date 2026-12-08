@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>/* Langue : celle du navigateur au premier passage, puis celle choisie avec le sélecteur FR / EN. Les robots restent sur la page demandée. */
-document.documentElement.className+=' js';(function(){var c=null;try{c=localStorage.getItem('popote-lang')}catch(e){}if(!c&&/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview/i.test(navigator.userAgent))return;var b=((navigator.languages&&navigator.languages[0])||navigator.language||'fr').toLowerCase();if((c||(b.indexOf('fr')===0?'fr':'en'))==='en')location.replace('/bienvenue/en'+location.search+location.hash)})();</script>
+<script>document.documentElement.className+=' js'</script>
 <title>Popote Duo · L’appli pour cuisiner à deux, parent et enfant</title>
 <meta name="description" content="Fini l’enfant qui attend pendant que vous cuisinez : il casse l’œuf, pèse et mélange, vous gérez le feu. Recettes guidées à voix haute, dès 4 ans.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -29,7 +28,7 @@ document.documentElement.className+=' js';(function(){var c=null;try{c=localStor
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/bienvenue/assets/fonts/fredoka-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/bienvenue/assets/fonts/nunito-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/bienvenue/assets/css/style.css?v=38">
+<link rel="stylesheet" href="/bienvenue/assets/css/style.css?v=39">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://popoteduo.app/#organisation","name":"Popote Duo","url":"https://popoteduo.app/bienvenue","logo":"https://popoteduo.app/bienvenue/assets/img/apple-touch-icon.png","email":"contact.popoteduo@gmail.com"},
@@ -78,6 +77,8 @@ document.documentElement.className+=' js';(function(){var c=null;try{c=localStor
   <symbol id="p-village" viewBox="0 0 48 48"><path d="M5 12 L17 7 L31 12 L43 7 L43 37 L31 42 L17 37 L5 42Z" fill="#12C9B2"/><path d="M17 7 L31 12 L31 42 L17 37Z" fill="#08A08D"/><path d="M10 34 Q16 26 22 28 Q30 30 32 22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 4.5"/><path d="M34 8 C28 8 26 14 28 18 L34 26 L40 18 C42 14 40 8 34 8Z" fill="#FF2E54"/><ellipse cx="34" cy="15" rx="2.8" ry="2.8" fill="#FFFFFF"/></symbol>
   <symbol id="p-accueil" viewBox="0 0 48 48"><path d="M6 22 L24 7 L42 22 Q43 25 40 25 L8 25 Q5 25 6 22Z" fill="#FF8317"/><rect x="10" y="23" width="28" height="19" rx="4" fill="#FFC414"/><rect x="20" y="30" width="9" height="12" rx="3" fill="#E05A00"/><rect x="30" y="10" width="5" height="9" rx="2" fill="#E05A00"/></symbol>
 </svg>
+
+<div class="langbar" id="langbar" lang="en" hidden><p>Read in English?</p><a href="/bienvenue/en" hreflang="en" data-lang="en">English<span aria-hidden="true"> →</span></a><button type="button" class="langbar-close" aria-label="Close">✕</button></div>
 
 <a class="skip" href="#principe">Aller au contenu</a>
 
@@ -412,6 +413,6 @@ document.documentElement.className+=' js';(function(){var c=null;try{c=localStor
   </div>
 </section>
 
-<script src="/bienvenue/assets/js/main.js?v=35" defer></script>
+<script src="/bienvenue/assets/js/main.js?v=36" defer></script>
 </body>
 </html>
