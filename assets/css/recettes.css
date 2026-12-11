@@ -21,16 +21,17 @@
 .r-photo{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r-l);background:var(--creme)}
 .sans-photo{display:grid;place-items:center;aspect-ratio:3/2;border-radius:var(--r-l);background:var(--t-ble)}
 .sans-photo img{width:38%;height:auto}
-.r-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:4px 0 0;width:100%}
-.r-meta div{padding:10px 14px;border-radius:var(--r-m);background:var(--blanc);box-shadow:inset 0 0 0 1.5px var(--trait)}
+.r-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:4px 0 0;width:100%;border-block:1.5px solid var(--herbe)}
+.r-meta div{padding:10px 14px 10px 0}
+.r-meta div:nth-child(n+3){border-top:1.5px solid var(--trait)}
 .r-meta dt{font-size:13.5px;font-weight:800;color:var(--texte-2)}
 .r-meta dd{margin:2px 0 0;font-size:15.5px;font-weight:700;line-height:1.35}
+.r-meta div:nth-child(2n){padding-left:16px;border-left:1.5px solid var(--trait)}
 /* Sur téléphone et tablette, la photo du plat passe juste sous le titre, avant les encadrés */
 @media (max-width:979px){
   .r-tete{gap:16px}
   .r-titre{display:contents}
-  .r-titre .tag{justify-self:start}
-  .r-tete>.r-photo{order:1;margin-top:4px}
+    .r-tete>.r-photo{order:1;margin-top:4px}
   /* Sans photo du plat, le bloc de Gari prendrait tout l'écran sans rien apprendre : on le garde pour l'ordinateur */
   .r-tete>.sans-photo{display:none}
   .r-meta{order:2;margin-top:0}
@@ -48,7 +49,7 @@
   /* Seule la carte de l’appli suit le défilement : la colonne entière dépasserait de l’écran */
   .r-cote .app-carte{position:sticky;top:120px}
 }
-.ingredients{padding:22px 22px 18px;border-radius:var(--r-l);background:var(--blanc);box-shadow:var(--ombre-carte)}
+.ingredients{padding-top:14px;border-top:3px solid var(--herbe)}
 .ingredients h2{font-size:24px;margin-bottom:12px}
 .ingredients ul{margin:0;padding:0;list-style:none}
 .ingredients li{padding:9px 0;border-top:1.5px dashed var(--trait);font-size:16.5px;line-height:1.4}
@@ -60,9 +61,7 @@
 .app-sur{margin:0;font-size:14px;font-weight:800;color:var(--herbe-700)}
 .app-titre{margin:0;padding-right:70px;font-family:var(--titre);font-size:24px;font-weight:600;line-height:1.15}
 .app-titre span{display:block;margin-top:2px;font-family:var(--texte);font-size:14.5px;font-weight:800;color:var(--texte-2)}
-.app-plus{display:grid;gap:8px;margin:4px 0 6px;padding:0;list-style:none;font-size:15px;font-weight:700;line-height:1.35}
-.app-plus li{display:flex;gap:10px;align-items:flex-start}
-.app-plus svg{width:20px;height:20px;flex:none;margin-top:1px;color:var(--herbe-700)}
+.app-plus{margin:2px 0 6px;font-size:15.5px;line-height:1.45}
 .app-carte .btn{width:100%}
 .app-fine{margin:0;font-size:13.5px;font-weight:700;color:var(--texte-2)}
 
@@ -74,18 +73,16 @@
 
 /* ---------- Les étapes en double consigne ---------- */
 .duo-regle{margin:0 0 18px;color:var(--texte-2);max-width:40em}
-.age{display:grid;gap:10px;margin-bottom:22px;padding:16px 18px;border-radius:var(--r-l);background:var(--blanc);box-shadow:inset 0 0 0 1.5px var(--trait)}
-html:not(.js) .age{display:none}
-.age-q{margin:0;font-family:var(--titre);font-size:19px;font-weight:600}
-.age-choix{display:flex;flex-wrap:wrap;gap:6px}
-.age-choix button{min-width:64px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:var(--fond);box-shadow:inset 0 0 0 1.5px var(--trait-2);font-weight:800;font-size:15.5px;cursor:pointer;transition:background-color .12s,box-shadow .12s,transform .08s ease-out}
-.age-choix button:active{transform:scale(.96)}
-.age-choix button:hover{box-shadow:inset 0 0 0 1.5px var(--herbe)}
-.age-choix button[aria-pressed="true"]{background:var(--herbe);color:#fff;box-shadow:none}
-.age-bilan{margin:0;font-size:15px;font-weight:700;line-height:1.45;color:var(--texte-2)}
+/* Ce que l'appli fait de plus : les étapes suivent l'âge, les ingrédients vont dans la liste de courses */
+.duo-regle{margin-bottom:8px}
+.duo-appli{margin:0 0 20px;color:var(--texte-2);max-width:40em}
+.ingr-appli{margin:12px 0 0;font-size:14.5px;font-weight:700;line-height:1.4;color:var(--texte-2)}
 
-.r-etapes{display:grid;gap:14px;margin:0;padding:0;list-style:none}
-.r-etape{--c:var(--orange);--pale:var(--orange-pale);--txt:var(--orange-fonce);padding:16px;border-radius:var(--r-l);background:var(--blanc);box-shadow:var(--ombre-carte);scroll-margin-top:110px}
+.r-etapes{margin:0;padding:0;list-style:none;border-bottom:1.5px solid var(--trait)}
+.r-etape{--c:var(--orange);--pale:var(--orange-pale);--txt:var(--orange-fonce);padding:22px 0;border-top:1.5px solid var(--trait);scroll-margin-top:110px}
+/* Sur la page des recettes, l'exemple reste une carte posée à côté du texte */
+.r-exemple{border-bottom:0}
+.r-exemple .r-etape{padding:16px;border-top:0;border-radius:var(--r-l);background:var(--blanc);box-shadow:var(--ombre-carte)}
 .r-etape[data-role="adult"]{--c:var(--bleu);--pale:var(--bleu-pale);--txt:var(--bleu)}
 .r-etape[data-role="together"]{--c:var(--vert);--pale:var(--vert-pale);--txt:var(--herbe)}
 .etape-tete{display:flex;align-items:center;gap:12px;margin-bottom:12px}
@@ -94,10 +91,10 @@ html:not(.js) .age{display:none}
 /* Blanc sur l’orange vif : 2,5:1, illisible. L’orange foncé du texte enfant passe à 5,5:1 */
 .r-etape[data-role="kid"] .etape-n{background:var(--orange-fonce)}
 .etape-tete h3{flex:1;min-width:0;font-size:21px}
-.role{flex:none;padding:5px 12px;border-radius:999px;background:var(--pale);box-shadow:inset 0 0 0 1.5px var(--c);color:var(--txt);font-size:13.5px;font-weight:800;white-space:nowrap}
+.role{flex:none;color:var(--txt);font-size:14px;font-weight:800;white-space:nowrap}
 .etape-duo{display:grid;gap:8px}
 @media (min-width:640px){.etape-duo{grid-template-columns:1fr 1fr}}
-.consigne{padding:12px 14px;border-radius:var(--r-m)}
+.consigne{padding:12px 14px;border-radius:10px}
 .consigne b{display:block;margin-bottom:2px;font-size:14px;font-weight:900}
 .consigne p{margin:0;font-size:16px;line-height:1.45;text-wrap:pretty}
 .c-enfant{background:var(--orange-pale)}
@@ -108,22 +105,22 @@ html:not(.js) .age{display:none}
 .etape-pied{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 2px 0;font-size:14px;font-weight:800;color:var(--texte-2)}
 .minuteur{display:inline-flex;align-items:center;gap:6px}
 .minuteur svg{width:20px;height:20px}
-/* « Tu regardes » : l'adulte fait le geste, l'enfant observe */
-.r-etape.is-regarde .c-enfant{background:var(--fond);box-shadow:inset 0 0 0 1.5px var(--trait-2)}
-.r-etape.is-regarde .c-enfant b{color:var(--texte-2)}
-.r-etape.is-regarde .c-enfant b::after{content:" · tu regardes"}
-.r-etape.is-regarde .geste{color:var(--brique-700)}
 
 /* Astuces, questions, badges */
-.astuces{display:grid;gap:10px;margin:0;padding:0;list-style:none}
-.astuces li{padding:14px 18px;border-radius:var(--r-m);background:var(--creme);box-shadow:inset 0 0 0 1.5px var(--trait);line-height:1.5}
+.astuces{margin:0;padding:0;list-style:none;max-width:44em}
+.astuces li{padding:12px 0;border-top:1.5px solid var(--trait);line-height:1.55}
+.astuces li:first-child{border-top:0;padding-top:0}
 .astuces b{font-weight:900}
-.r-corps .faq-list{display:grid;gap:10px}
-.r-corps .faq-list h2{margin-bottom:4px}
+.r-corps .faq-list{display:block}
+.r-corps .faq-list h2{margin-bottom:6px}
+.r-corps .faq-list details{border-radius:0;background:none;box-shadow:none;border-bottom:1.5px solid var(--trait)}
+.r-corps .faq-list summary{padding-inline:0;font-size:18px}
+.r-corps .faq-list details p{padding-inline:0}
 .badges-txt{margin:0 0 16px;color:var(--texte-2);max-width:40em}
-.r-badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:0;padding:0;list-style:none}
-.r-badges li{display:flex;align-items:center;gap:10px;padding:10px;border-radius:var(--r-m);background:var(--blanc);box-shadow:inset 0 0 0 1.5px var(--trait);font-size:13.5px;font-weight:700;color:var(--texte-2);line-height:1.25}
-.r-badges b{display:block;font-size:15px;color:var(--herbe)}
+.r-badges{display:flex;flex-wrap:wrap;gap:14px 22px;margin:0;padding:0;list-style:none}
+.r-badges li{display:flex;align-items:center;gap:10px;line-height:1.2}
+.r-badges b{font-size:15.5px;color:var(--herbe)}
+.r-badges span:not(.tuile){margin-right:-4px;font-size:15.5px;font-weight:700;color:var(--texte-2)}
 .r-badges .tuile{width:44px;height:44px;border-radius:14px}
 .r-badges .tuile svg{width:30px;height:30px}
 
@@ -185,3 +182,18 @@ body.avec-barre .mesure{bottom:calc(env(safe-area-inset-bottom,0px) + 84px)}
 
 /* Le lien « Recettes » de la barre de navigation, sur la page où l'on est */
 .nav-links a[aria-current="page"]{background:var(--lime-100)}
+
+/* ---------- Le mouvement ----------
+   Seulement ce qui renseigne : le numéro d'une étape se remplit quand on la lit (on voit où on en
+   est), la barre du bas glisse quand elle arrive. Pas d'apparition en fondu. Rien si le système
+   demande moins d'animations. */
+@media (prefers-reduced-motion:no-preference){
+  .barre-app:not([hidden]){animation:barre-in .28s var(--courbe)}
+}
+@keyframes barre-in{from{opacity:0;transform:translateY(calc(100% + 16px))}}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .r-etapes:not(.r-exemple) .etape-n{animation:numero linear both;animation-timeline:view();animation-range:cover 30% cover 48%}
+  }
+}
+@keyframes numero{from{background:var(--pale);color:var(--txt);box-shadow:inset 0 0 0 2px var(--c)}}
