@@ -122,6 +122,14 @@ h3{font-size:22px;line-height:1.2}
 .nav-links a:hover{background:var(--fond)}
 .nav-end{display:flex;align-items:center;gap:6px;flex:none}
 @media (min-width:920px){.nav-links{display:flex}}
+/* Le lien « Recettes » (POP-368) : dans le menu sur ordinateur, à côté des boutons sur téléphone et tablette */
+.nav-rec{display:none;align-items:center;min-height:44px;padding:0 10px;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none;color:var(--herbe)}
+.nav-rec:hover{background:var(--fond)}
+/* Sous 500 px, logo, langue et bouton prennent toute la barre : le lien passe sous les boutons du haut de page */
+@media (min-width:500px) and (max-width:919px){.nav-rec{display:inline-flex}}
+.hero-rec{display:none}
+@media (max-width:499px){.hero-rec{display:inline-flex}}
+.nav-links a[aria-current="page"]{background:var(--lime-100)}
 /* Sélecteur de langue FR / EN */
 .lang{display:flex;padding:3px;border-radius:999px;background:var(--fond);font-size:13px;font-weight:800}
 .lang a,.lang span{display:grid;place-items:center;min-width:34px;height:34px;padding:0 6px;border-radius:999px;text-decoration:none;color:var(--texte-2)}

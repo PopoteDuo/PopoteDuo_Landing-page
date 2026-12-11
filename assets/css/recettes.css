@@ -1,0 +1,187 @@
+/* Popote Duo · pages recettes (POP-368), chargées après style.css.
+   Les couleurs des rôles sont celles de l'appli : l'enfant en orange, l'adulte en bleu, ensemble en vert. */
+.page-recettes{
+  --orange:#FF8317;--orange-pale:#FFE9D6;--orange-fonce:#B34700;
+  --bleu:#1656D8;--bleu-pale:#DDEAFF;
+  --vert:#2BC85A;--vert-pale:#E4F7C4;
+}
+.page-recettes main{padding-top:calc(env(safe-area-inset-top,0px) + 96px)}
+@media (min-width:900px){.page-recettes main{padding-top:120px}}
+
+/* Fil d'Ariane */
+.fil ol{display:flex;flex-wrap:wrap;gap:4px 8px;margin:0 0 22px;padding:0;list-style:none;font-size:14.5px;font-weight:800;color:var(--texte-2)}
+.fil li+li::before{content:"›";margin-right:8px;color:var(--trait-2)}
+.fil a{color:var(--texte-2);text-decoration:none}
+.fil a:hover{color:var(--herbe);text-decoration:underline}
+
+/* ---------- Une recette : le haut ---------- */
+.r-tete{display:grid;gap:24px;margin-bottom:28px}
+.r-titre{display:flex;flex-direction:column;align-items:flex-start;gap:16px;min-width:0}
+.r-h1{font-size:clamp(32px,4.4vw,56px)}
+.r-photo{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r-l);background:var(--creme)}
+.sans-photo{display:grid;place-items:center;aspect-ratio:3/2;border-radius:var(--r-l);background:var(--t-ble)}
+.sans-photo img{width:38%;height:auto}
+.r-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:4px 0 0;width:100%}
+.r-meta div{padding:10px 14px;border-radius:var(--r-m);background:var(--blanc);box-shadow:inset 0 0 0 1.5px var(--trait)}
+.r-meta dt{font-size:13.5px;font-weight:800;color:var(--texte-2)}
+.r-meta dd{margin:2px 0 0;font-size:15.5px;font-weight:700;line-height:1.35}
+/* Sur téléphone et tablette, la photo du plat passe juste sous le titre, avant les encadrés */
+@media (max-width:979px){
+  .r-tete{gap:16px}
+  .r-titre{display:contents}
+  .r-titre .tag{justify-self:start}
+  .r-tete>.r-photo{order:1;margin-top:4px}
+  /* Sans photo du plat, le bloc de Gari prendrait tout l'écran sans rien apprendre : on le garde pour l'ordinateur */
+  .r-tete>.sans-photo{display:none}
+  .r-meta{order:2;margin-top:0}
+}
+@media (min-width:980px){
+  .r-tete{grid-template-columns:minmax(0,1fr) minmax(0,560px);align-items:center;gap:56px;margin-bottom:48px}
+}
+
+/* ---------- Le corps : ingrédients et appli sur le côté, étapes au milieu ---------- */
+.r-grille{display:grid;gap:28px}
+.r-cote{display:flex;flex-direction:column;gap:16px}
+@media (min-width:980px){
+  .r-grille{grid-template-columns:340px minmax(0,1fr);gap:56px;align-items:start}
+  .r-cote{align-self:stretch}
+  /* Seule la carte de l’appli suit le défilement : la colonne entière dépasserait de l’écran */
+  .r-cote .app-carte{position:sticky;top:120px}
+}
+.ingredients{padding:22px 22px 18px;border-radius:var(--r-l);background:var(--blanc);box-shadow:var(--ombre-carte)}
+.ingredients h2{font-size:24px;margin-bottom:12px}
+.ingredients ul{margin:0;padding:0;list-style:none}
+.ingredients li{padding:9px 0;border-top:1.5px dashed var(--trait);font-size:16.5px;line-height:1.4}
+.ingredients li:first-child{border-top:0}
+
+/* La carte de l'appli (hook « Cuisinez-la avec Gari ») */
+.app-carte{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:22px;border-radius:var(--r-l);background:var(--lime-100);box-shadow:inset 0 0 0 1.5px #CFE8A0}
+.app-gari{position:absolute;right:10px;top:-26px;width:78px;height:auto}
+.app-sur{margin:0;font-size:14px;font-weight:800;color:var(--herbe-700)}
+.app-titre{margin:0;padding-right:70px;font-family:var(--titre);font-size:24px;font-weight:600;line-height:1.15}
+.app-titre span{display:block;margin-top:2px;font-family:var(--texte);font-size:14.5px;font-weight:800;color:var(--texte-2)}
+.app-plus{display:grid;gap:8px;margin:4px 0 6px;padding:0;list-style:none;font-size:15px;font-weight:700;line-height:1.35}
+.app-plus li{display:flex;gap:10px;align-items:flex-start}
+.app-plus svg{width:20px;height:20px;flex:none;margin-top:1px;color:var(--herbe-700)}
+.app-carte .btn{width:100%}
+.app-fine{margin:0;font-size:13.5px;font-weight:700;color:var(--texte-2)}
+
+.r-intro{margin:0 0 28px;max-width:46em;font-size:18px;line-height:1.6;text-wrap:pretty}
+@media (min-width:980px){.r-intro{margin-bottom:44px;font-size:19px}}
+.r-corps>section{margin-top:44px}
+.r-corps>section:first-child{margin-top:0}
+.r-corps h2{font-size:clamp(26px,3vw,34px);margin-bottom:14px}
+
+/* ---------- Les étapes en double consigne ---------- */
+.duo-regle{margin:0 0 18px;color:var(--texte-2);max-width:40em}
+.age{display:grid;gap:10px;margin-bottom:22px;padding:16px 18px;border-radius:var(--r-l);background:var(--blanc);box-shadow:inset 0 0 0 1.5px var(--trait)}
+html:not(.js) .age{display:none}
+.age-q{margin:0;font-family:var(--titre);font-size:19px;font-weight:600}
+.age-choix{display:flex;flex-wrap:wrap;gap:6px}
+.age-choix button{min-width:64px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:var(--fond);box-shadow:inset 0 0 0 1.5px var(--trait-2);font-weight:800;font-size:15.5px;cursor:pointer;transition:background-color .12s,box-shadow .12s,transform .08s ease-out}
+.age-choix button:active{transform:scale(.96)}
+.age-choix button:hover{box-shadow:inset 0 0 0 1.5px var(--herbe)}
+.age-choix button[aria-pressed="true"]{background:var(--herbe);color:#fff;box-shadow:none}
+.age-bilan{margin:0;font-size:15px;font-weight:700;line-height:1.45;color:var(--texte-2)}
+
+.r-etapes{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.r-etape{--c:var(--orange);--pale:var(--orange-pale);--txt:var(--orange-fonce);padding:16px;border-radius:var(--r-l);background:var(--blanc);box-shadow:var(--ombre-carte);scroll-margin-top:110px}
+.r-etape[data-role="adult"]{--c:var(--bleu);--pale:var(--bleu-pale);--txt:var(--bleu)}
+.r-etape[data-role="together"]{--c:var(--vert);--pale:var(--vert-pale);--txt:var(--herbe)}
+.etape-tete{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.etape-n{width:36px;height:36px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;font-family:var(--titre);font-weight:600;font-size:18px}
+.r-etape[data-role="together"] .etape-n{color:var(--herbe)}
+/* Blanc sur l’orange vif : 2,5:1, illisible. L’orange foncé du texte enfant passe à 5,5:1 */
+.r-etape[data-role="kid"] .etape-n{background:var(--orange-fonce)}
+.etape-tete h3{flex:1;min-width:0;font-size:21px}
+.role{flex:none;padding:5px 12px;border-radius:999px;background:var(--pale);box-shadow:inset 0 0 0 1.5px var(--c);color:var(--txt);font-size:13.5px;font-weight:800;white-space:nowrap}
+.etape-duo{display:grid;gap:8px}
+@media (min-width:640px){.etape-duo{grid-template-columns:1fr 1fr}}
+.consigne{padding:12px 14px;border-radius:var(--r-m)}
+.consigne b{display:block;margin-bottom:2px;font-size:14px;font-weight:900}
+.consigne p{margin:0;font-size:16px;line-height:1.45;text-wrap:pretty}
+.c-enfant{background:var(--orange-pale)}
+.c-enfant b{color:var(--orange-fonce)}
+.c-enfant p{font-family:var(--titre);font-weight:500;font-size:17.5px;line-height:1.35}
+.c-adulte{background:var(--bleu-pale)}
+.c-adulte b{color:var(--bleu)}
+.etape-pied{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 2px 0;font-size:14px;font-weight:800;color:var(--texte-2)}
+.minuteur{display:inline-flex;align-items:center;gap:6px}
+.minuteur svg{width:20px;height:20px}
+/* « Tu regardes » : l'adulte fait le geste, l'enfant observe */
+.r-etape.is-regarde .c-enfant{background:var(--fond);box-shadow:inset 0 0 0 1.5px var(--trait-2)}
+.r-etape.is-regarde .c-enfant b{color:var(--texte-2)}
+.r-etape.is-regarde .c-enfant b::after{content:" · tu regardes"}
+.r-etape.is-regarde .geste{color:var(--brique-700)}
+
+/* Astuces, questions, badges */
+.astuces{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.astuces li{padding:14px 18px;border-radius:var(--r-m);background:var(--creme);box-shadow:inset 0 0 0 1.5px var(--trait);line-height:1.5}
+.astuces b{font-weight:900}
+.r-corps .faq-list{display:grid;gap:10px}
+.r-corps .faq-list h2{margin-bottom:4px}
+.badges-txt{margin:0 0 16px;color:var(--texte-2);max-width:40em}
+.r-badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.r-badges li{display:flex;align-items:center;gap:10px;padding:10px;border-radius:var(--r-m);background:var(--blanc);box-shadow:inset 0 0 0 1.5px var(--trait);font-size:13.5px;font-weight:700;color:var(--texte-2);line-height:1.25}
+.r-badges b{display:block;font-size:15px;color:var(--herbe)}
+.r-badges .tuile{width:44px;height:44px;border-radius:14px}
+.r-badges .tuile svg{width:30px;height:30px}
+
+/* ---------- La fin : l'appli, en grand ---------- */
+.r-fin{margin-top:var(--sec);padding-block:56px;background:var(--herbe);color:#fff}
+.r-fin-in{display:grid;gap:20px;align-items:center}
+.r-fin img{width:140px;height:auto}
+.r-fin .h2{color:#fff;margin-bottom:12px}
+.r-fin .lead{color:#DCE8E0;margin-bottom:22px;max-width:38em}
+.r-fin .app-fine{margin-top:12px;color:#B9CCC0}
+.r-fin :focus-visible{outline-color:var(--lime)}
+@media (min-width:900px){.r-fin{padding-block:80px}.r-fin-in{grid-template-columns:220px minmax(0,1fr);gap:48px}.r-fin img{width:220px}}
+
+/* D'autres recettes */
+.r-autres{padding-block:56px 8px}
+.r-autres h2{font-size:clamp(26px,3vw,34px);margin-bottom:18px}
+.minis{display:grid;gap:14px;margin:0 0 14px;padding:0;list-style:none}
+@media (min-width:700px){.minis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mini{display:flex;flex-direction:column;gap:4px;height:100%;padding:10px 10px 16px;border-radius:var(--r-l);background:var(--blanc);box-shadow:var(--ombre-carte);text-decoration:none}
+.mini-photo{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r-m);margin-bottom:8px}
+.mini .sans-photo{border-radius:var(--r-m);margin-bottom:8px}
+.mini-titre{padding:0 6px;font-family:var(--titre);font-size:20px;font-weight:600}
+.mini-meta{padding:0 6px;font-size:14px;font-weight:700;color:var(--texte-2)}
+.mini:hover .mini-titre{text-decoration:underline}
+
+/* ---------- La barre vers l'appli, en bas (téléphone et tablette) ---------- */
+.barre-app{position:fixed;z-index:45;left:calc(var(--frame) + 4px);right:calc(var(--frame) + 4px);bottom:calc(env(safe-area-inset-bottom,0px) + 10px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 18px;border-radius:999px;background:var(--blanc);box-shadow:var(--ombre-modale)}
+.barre-app p{margin:0;min-width:0;font-size:15px;line-height:1.25}
+.barre-app b{font-family:var(--titre);font-weight:600;font-size:16.5px}
+.barre-app span{display:block;font-size:12.5px;font-weight:700;color:var(--texte-2)}
+.barre-app .btn{flex:none}
+@media (min-width:980px){.barre-app{display:none!important}}
+body.avec-barre .mesure{bottom:calc(env(safe-area-inset-bottom,0px) + 84px)}
+
+/* ---------- La page des recettes ---------- */
+.l-tete{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:36px;max-width:820px}
+.cartes-r{display:grid;gap:16px;margin:0;padding:0;list-style:none}
+@media (min-width:640px){.cartes-r{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.cartes-r{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.carte-r a{display:flex;flex-direction:column;height:100%;border-radius:var(--r-l);background:var(--blanc);box-shadow:var(--ombre-carte);overflow:hidden;text-decoration:none;transition:box-shadow .15s}
+.carte-r a:hover{box-shadow:var(--ombre-flottante)}
+.carte-photo{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.carte-r .sans-photo{border-radius:0}
+.carte-corps{display:flex;flex-direction:column;gap:6px;padding:16px 18px 20px}
+.carte-cat{font-size:14px;font-weight:800;color:var(--texte-2)}
+.carte-titre{font-family:var(--titre);font-size:21px;font-weight:600;line-height:1.2;text-wrap:balance}
+.carte-meta{font-size:14px;font-weight:700;color:var(--texte-2)}
+/* La première carte prend deux colonnes sur grand écran, photo à gauche */
+@media (min-width:1000px){
+  .carte-une{grid-column:span 2}
+  .carte-une a{flex-direction:row}
+  .carte-une .carte-photo{width:58%;aspect-ratio:auto;min-height:100%}
+  .carte-une .carte-corps{justify-content:center;padding:28px}
+  .carte-une .carte-titre{font-size:28px}
+}
+.l-duo{display:grid;gap:28px;padding-block:var(--sec) 8px;align-items:center}
+.l-duo-txt{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+@media (min-width:980px){.l-duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+
+/* Le lien « Recettes » de la barre de navigation, sur la page où l'on est */
+.nav-links a[aria-current="page"]{background:var(--lime-100)}
