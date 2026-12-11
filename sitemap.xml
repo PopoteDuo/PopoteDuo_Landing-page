@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Les pages à référencer, en français et en anglais. À mettre à jour si le site change d'adresse. -->
+<!-- Fabriqué par outils/recettes.py : l'accueil (FR et EN), la page des recettes et une page par recette. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://popoteduo.app/bienvenue</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue"/>
@@ -14,5 +14,49 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes/pate-a-crepe-facile</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes/cookies-moelleux-chocolat</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes/pancakes-moelleux-faciles</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes/pate-a-pizza-maison</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes/gateau-au-chocolat-moelleux</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes/pate-a-gaufre-facile</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes/madeleines-moelleuses</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes/sables-de-noel-faciles</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes/gateau-au-yaourt-moelleux</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/recettes/banana-bread-facile</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>

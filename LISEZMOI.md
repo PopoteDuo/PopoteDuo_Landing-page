@@ -14,11 +14,16 @@ en/privacy.html, en/legal-notice.html  les traductions des deux pages légales
 politique-de-confidentialite.html  la politique de confidentialité du site (et de l'ancienne liste d'attente)
 mentions-legales.html              les mentions légales (éditeur, hébergeur, crédits)
 404.html                           la page affichée pour une adresse qui n'existe pas
+recettes/                          les pages recettes (POP-368), fabriquées par outils/recettes.py (ne pas les modifier à la main) :
+  index.html                       la page qui les réunit, sous /bienvenue/recettes
+  <slug>.html                      une page par recette, sous /bienvenue/recettes/<slug>
 package.json                       nom du projet et version de Node pour Vercel (aucune dépendance)
 vercel.json                        réglages Vercel : cache, sécurité, adresses sans .html, région Paris
 .vercelignore                      ce qui n'est pas publié (cette documentation, outils/)
 assets/
   css/style.css                    la mise en page, les couleurs et la typo
+  css/recettes.css                 la mise en page propre aux pages recettes
+  js/recettes.js                   le choix de l'âge et la barre « Cuisiner avec Gari » des pages recettes
   js/main.js                       réglages (en haut), Gari animée, repères de défilement, la démo
                                    et la mesure d'audience
   audio/                           le « bravo » de Gari à la fin de la démo (MP3), en anglais dans audio/en/ ;
@@ -28,11 +33,14 @@ assets/
   img/gari/                      les 8 attitudes de Gari, copiées de la DA de l'appli (coucou, hourra, chef…)
   img/appli/                       trois écrans de l'appli, tirés des maquettes (accueil, étape, bravo)
   img/photos/                      la photo d'illustration de la cuisine à deux (WebP)
+  img/recettes/                    les photos des recettes, tirées de Sanity (1200 et 600 px, WebP)
 robots.txt, sitemap.xml            pour les moteurs de recherche (voir « Référencement »)
 outils/
   dessiner-gari.py               redessine Gari (images SVG et version animée de index.html)
   generer-voix.py                  régénère la voix de Gari quand les textes changent
   version-anglaise.py              refait en/index.html à partir de index.html et des traductions
+  recettes.json                    le contenu des pages recettes (textes, étapes, gestes, questions)
+  recettes.py                      refait recettes/ et sitemap.xml à partir de recettes.json
 ```
 
 Tout est hébergé dans le dossier : la page n'appelle ni Google Fonts ni un CDN.
@@ -169,6 +177,16 @@ Pour l'appli, une voix encore plus expressive est possible avec un service payan
 - Les écrans de l'appli et la photo se chargent seulement en approchant (`loading="lazy"`), avec leur taille réservée pour que la page ne saute pas.
 - Avec le réglage « Réduire les animations » du téléphone, Gari ne bouge plus et change seulement d'expression, et les transitions sont coupées.
 - Pour mesurer la fluidité sur un téléphone, ajouter `?fps` à l'adresse du site : un compteur affiche les images par seconde.
+
+## Les pages recettes (POP-368)
+
+Dix recettes parmi les plus cherchées en France, réécrites en double consigne (l'enfant, l'adulte), pour amener des visiteurs depuis Google vers l'appli. Elles sont en français seulement : la version anglaise n'a pas de lien vers elles.
+
+- **Modifier une recette** : changer `outils/recettes.json`, puis lancer `python3 outils/recettes.py`. Le script refait toutes les pages, la page qui les réunit et `sitemap.xml`. Chaque étape a un geste (`geste`) pris dans le tableau `AGES` du script, le même que dans l'appli (POP-264) : c'est lui qui donne l'âge à partir duquel l'enfant le fait seul.
+- **Ce qui pousse vers l'appli** : le bouton « Cuisiner avec Gari » ouvre la recette correspondante dans l'appli (`popoteduo.app/recettes/<slug Sanity>`), qu'on peut commencer sans compte (POP-364) ; le choix de l'âge (4 à 10 ans) passe en « Tu regardes » les gestes trop tôt ; une barre en bas de l'écran reprend le bouton sur téléphone et tablette.
+- **Les recettes de l'appli ne sont pas les mêmes** : quantités et étapes diffèrent. Le bouton nomme donc la recette de l'appli. La pâte à gaufre n'existe pas dans l'appli : son bouton mène à la liste des recettes.
+- **Les photos** viennent de Sanity (projet `jx368h7k`) et sont copiées dans `assets/img/recettes/` ; celle des gaufres est un visuel fourni par l'équipe. Une recette sans photo n'a pas droit à l'aperçu enrichi de Google.
+- **Les versions** des fichiers CSS et JS (`?v=`) sont en haut de `outils/recettes.py` (`V_CSS`, `V_RCSS`, `V_JS`) : les monter en même temps que dans `index.html`.
 
 ## Référencement
 
