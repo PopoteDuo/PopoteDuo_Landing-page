@@ -23,7 +23,7 @@ vercel.json                        réglages Vercel : cache, sécurité, adresse
 assets/
   css/style.css                    la mise en page, les couleurs et la typo
   css/recettes.css                 la mise en page propre aux pages recettes
-  js/recettes.js                   le choix de l'âge et la barre « Cuisiner avec Gari » des pages recettes
+  js/recettes.js                   la barre « Cuisiner avec Gari » en bas des pages recettes
   js/main.js                       réglages (en haut), Gari animée, repères de défilement, la démo
                                    et la mesure d'audience
   audio/                           le « bravo » de Gari à la fin de la démo (MP3), en anglais dans audio/en/ ;
@@ -183,9 +183,11 @@ Pour l'appli, une voix encore plus expressive est possible avec un service payan
 Dix recettes parmi les plus cherchées en France, réécrites en double consigne (l'enfant, l'adulte), pour amener des visiteurs depuis Google vers l'appli. Elles sont en français seulement : la version anglaise n'a pas de lien vers elles.
 
 - **Modifier une recette** : changer `outils/recettes.json`, puis lancer `python3 outils/recettes.py`. Le script refait toutes les pages, la page qui les réunit et `sitemap.xml`. Chaque étape a un geste (`geste`) pris dans le tableau `AGES` du script, le même que dans l'appli (POP-264) : c'est lui qui donne l'âge à partir duquel l'enfant le fait seul.
-- **Ce qui pousse vers l'appli** : le bouton « Cuisiner avec Gari » ouvre la recette correspondante dans l'appli (`popoteduo.app/recettes/<slug Sanity>`), qu'on peut commencer sans compte (POP-364) ; le choix de l'âge (4 à 10 ans) passe en « Tu regardes » les gestes trop tôt ; une barre en bas de l'écran reprend le bouton sur téléphone et tablette.
+- **Ce qui pousse vers l'appli** : le bouton « Cuisiner avec Gari » ouvre la recette correspondante dans l'appli (`popoteduo.app/recettes/<slug Sanity>`), qu'on peut commencer sans compte (POP-364) ; deux encadrés disent ce que l'appli fait de plus que la page (les étapes suivent l'âge de l'enfant, les ingrédients s'ajoutent à la liste de courses) ; une barre en bas de l'écran reprend le bouton sur téléphone et tablette. La page n'a pas de choix de l'âge : chaque étape indique seulement l'âge de son geste.
 - **Les recettes de l'appli ne sont pas les mêmes** : quantités et étapes diffèrent. Le bouton nomme donc la recette de l'appli. La pâte à gaufre n'existe pas dans l'appli : son bouton mène à la liste des recettes.
 - **Les photos** viennent de Sanity (projet `jx368h7k`) et sont copiées dans `assets/img/recettes/` ; celle des gaufres est un visuel fourni par l'équipe. Une recette sans photo n'a pas droit à l'aperçu enrichi de Google.
+- **Le style** : une fiche de cuisine plutôt qu'une pile de cartes. Les étapes, les astuces et les questions sont séparées par des filets, les infos du haut tiennent entre deux traits, sans cases ni pastilles. Seules les consignes enfant (orange) et adulte (bleu) gardent un fond de couleur, comme dans l'appli.
+- **Le mouvement** (fin de `assets/css/recettes.css`) : seulement ce qui renseigne. Le numéro d'une étape se remplit quand on arrive à sa lecture (`animation-timeline`), et la barre du bas glisse quand elle apparaît. Pas d'apparition en fondu. Rien ne bouge si le système demande moins d'animations.
 - **Les versions** des fichiers CSS et JS (`?v=`) sont en haut de `outils/recettes.py` (`V_CSS`, `V_RCSS`, `V_JS`) : les monter en même temps que dans `index.html`.
 
 ## Référencement
