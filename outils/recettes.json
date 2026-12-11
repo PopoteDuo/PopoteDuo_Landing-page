@@ -1,0 +1,392 @@
+{
+  "_lisezmoi": "Les 10 recettes de la landing (POP-368), reprises des fiches PDF du ticket. Modifier ici, puis relancer : python3 outils/recettes.py. Rôles : kid (À toi), adult (Au tour de l'adulte), together (Ensemble). Pour une étape de l'adulte, « kid » est ce que fait l'enfant pendant ce temps. « app » : la recette la plus proche dans l'appli (son slug Sanity), ou null si elle n'y est pas.",
+  "recettes": [
+    {
+      "slug": "pate-a-crepe-facile",
+      "court": "Crêpes",
+      "h1": "Pâte à crêpe facile : la recette à faire avec son enfant",
+      "title": "Pâte à crêpe facile à faire avec son enfant | Popote Duo",
+      "description": "La recette de pâte à crêpe facile et inratable, à préparer avec votre enfant dès 4 ans : il casse les œufs et fouette, vous gérez la poêle.",
+      "chapo": "Parfaite pour un premier duo en cuisine.",
+      "intro": "Cette pâte à crêpe facile fait partie des recettes les plus cherchées en France, et c'est l'une des plus simples à faire avec un enfant. Il verse la farine, casse les œufs, mesure le lait et fouette la pâte ; vous gardez la poêle. En 20 minutes, vous avez une quinzaine de crêpes maison, sucrées ou salées, pour le goûter, la Chandeleur ou le dîner.",
+      "duree": "20 min + 30 min de repos (facultatif) + cuisson",
+      "quantite": "15 crêpes",
+      "categorie": "Sucré",
+      "allergenes": "gluten, œuf, lait",
+      "prep": "PT20M", "cook": "PT30M", "total": "PT50M",
+      "recipeCategory": "Dessert",
+      "keywords": ["pâte à crêpe facile", "recette crêpe", "crêpes maison", "recette crêpe 2 œufs", "crêpe jambon fromage", "Chandeleur avec les enfants", "cuisiner avec son enfant"],
+      "photo": "crepes", "alt": "Une pile de crêpes maison pliées dans une assiette",
+      "app": {"slug": "crepes-nature", "titre": "Crêpes nature", "minutes": 65},
+      "ingredients": ["250 g de farine", "4 œufs", "50 cl de lait", "2 cuillères à soupe de sucre", "1 pincée de sel", "50 g de beurre", "Pour garnir : confiture, pâte à tartiner ou sucre"],
+      "etapes": [
+        {"titre": "Préparer le saladier", "role": "together", "kid": "Verse la farine, le sucre et le sel dans le grand saladier.", "adult": "Pesez la farine et le sucre, puis tendez les bols à votre enfant.", "geste": "Verser"},
+        {"titre": "Casser les œufs", "role": "kid", "kid": "Casse les 4 œufs dans un bol, un par un.", "adult": "Tenez le bol et repêchez les morceaux de coquille s'il y en a.", "geste": "Casser un œuf"},
+        {"titre": "Mesurer le lait", "role": "kid", "kid": "Remplis le verre doseur de lait jusqu'au trait.", "adult": "Montrez-lui le trait des 50 cl, ou marquez-le au feutre.", "geste": "Mesurer"},
+        {"titre": "Fouetter la pâte", "role": "together", "kid": "Ajoute les œufs, puis le lait petit à petit, en fouettant.", "adult": "Faites fondre le beurre au micro-ondes et versez-le dans la pâte.", "geste": "Battre au fouet"},
+        {"titre": "Cuire les crêpes", "role": "adult", "kid": "Prépare les assiettes et la garniture sur la table.", "adult": "Cuisez chaque crêpe dans une poêle chaude et huilée, 1 minute par face.", "minuteur": "1 min"},
+        {"titre": "Garnir sa crêpe", "role": "kid", "kid": "Étale la confiture sur ta crêpe avec le dos de la cuillère.", "adult": "Vérifiez que la crêpe a tiédi avant de la lui donner.", "geste": "Étaler"}
+      ],
+      "astuces": [
+        ["Pâte à crêpe sans repos", "elle se cuit tout de suite ; 30 minutes de repos la rendent juste plus souple."],
+        ["Des grumeaux ?", "Versez le lait petit à petit en fouettant, ou passez la pâte au mixeur."],
+        ["Crêpe jambon fromage à la poêle", "garnissez la crêpe encore dans la poêle, pliez-la et laissez fondre 1 minute."],
+        ["Crêpes aux pommes", "faites dorer des lamelles de pomme au beurre et au sucre, puis garnissez."]
+      ],
+      "faq": [
+        ["Faut-il laisser reposer la pâte à crêpe ?", "Non, elle peut se cuire tout de suite. Un repos de 30 minutes à 1 heure la rend plus souple et plus facile à étaler."],
+        ["Combien de crêpes avec 250 g de farine ?", "Environ 15 crêpes moyennes, de quoi régaler 4 personnes."],
+        ["À partir de quel âge un enfant peut-il faire des crêpes ?", "Dès 4 ans, il peut verser, casser les œufs et étaler la garniture. La cuisson reste à l'adulte."]
+      ],
+      "gouts": ["Œuf"]
+    },
+    {
+      "slug": "cookies-moelleux-chocolat",
+      "court": "Cookies",
+      "h1": "Cookies moelleux aux pépites de chocolat, recette facile",
+      "title": "Cookies moelleux au chocolat : recette enfant | Popote Duo",
+      "description": "Des cookies moelleux aux pépites de chocolat, dorés dehors et fondants dedans. Une recette facile à faire avec votre enfant, prête en 30 minutes.",
+      "chapo": "Moelleux au centre, dorés sur les bords. Le goûter que les enfants réclament.",
+      "intro": "La recette de cookies moelleux aux pépites de chocolat, à préparer avec votre enfant. Il pèse le sucre, écrase le beurre, casse l'œuf et forme les boules ; vous vous occupez du four. Le secret de ces cookies faciles : les sortir quand le centre est encore mou. Ils durcissent en refroidissant et restent moelleux plusieurs jours.",
+      "duree": "15 min + 11 min de cuisson",
+      "quantite": "12 cookies",
+      "categorie": "Sucré",
+      "allergenes": "gluten, œuf, lait (et soja selon le chocolat)",
+      "prep": "PT15M", "cook": "PT11M", "total": "PT26M",
+      "recipeCategory": "Dessert",
+      "keywords": ["cookies moelleux", "recette cookies", "cookies chocolat", "cookies facile", "cookies moelleux et gonflés", "goûter enfant", "recette facile enfant"],
+      "photo": "cookie", "alt": "Un cookie géant aux pépites de chocolat, coupé en parts",
+      "app": {"slug": "cookie-geant-chocolat", "titre": "Cookie géant au chocolat", "minutes": 60},
+      "ingredients": ["110 g de beurre mou", "150 g de sucre (moitié roux, moitié blanc)", "1 œuf", "200 g de farine", "½ sachet de levure chimique", "1 pincée de sel", "150 g de pépites de chocolat"],
+      "etapes": [
+        {"titre": "Peser le sucre", "role": "together", "kid": "Pèse le sucre sur la balance jusqu'à 150 g.", "adult": "Sortez le beurre 1 heure avant et préchauffez le four à 180 °C.", "geste": "Peser"},
+        {"titre": "Écraser le beurre", "role": "kid", "kid": "Écrase le beurre mou avec le sucre, à la cuillère en bois.", "adult": "Tenez le saladier pour qu'il ne glisse pas.", "geste": "Mélanger"},
+        {"titre": "Casser l'œuf", "role": "kid", "kid": "Casse l'œuf dans le saladier et mélange bien.", "adult": "Repêchez les morceaux de coquille s'il y en a.", "geste": "Casser un œuf"},
+        {"titre": "Ajouter la farine et les pépites", "role": "kid", "kid": "Verse la farine, la levure, puis les pépites. Mélange avec tes mains propres.", "adult": "Mesurez la levure et le sel pour lui.", "geste": "Verser"},
+        {"titre": "Former les boules", "role": "together", "kid": "Fais 12 boules comme des balles de ping-pong sur la plaque.", "adult": "Posez du papier cuisson et espacez les boules : elles s'étalent."},
+        {"titre": "Enfourner", "role": "adult", "kid": "Regarde par la vitre : les cookies s'étalent dans le four !", "adult": "Enfournez 10 à 12 minutes : bords dorés, centre encore mou. Laissez durcir 10 minutes sur la plaque.", "geste": "Le four", "minuteur": "11 min"}
+      ],
+      "astuces": [
+        ["Cookies moelleux et gonflés", "mettez les boules 30 minutes au frais avant la cuisson, elles s'étalent moins."],
+        ["Trois chocolats", "remplacez la moitié des pépites par des morceaux de chocolat au lait ou blanc."],
+        ["Conservation", "4 jours dans une boîte en métal, avec une tranche de pain pour garder le moelleux."]
+      ],
+      "faq": [
+        ["Comment avoir des cookies moelleux ?", "Sortez-les du four quand les bords sont dorés mais le centre encore pâle et mou. Ils finissent de cuire sur la plaque."],
+        ["Pourquoi mes cookies s'étalent trop ?", "Le beurre était trop chaud ou fondu. Utilisez du beurre mou, pas fondu, et refroidissez la pâte avant de cuire."],
+        ["Peut-on faire des cookies sans œuf ?", "Oui : remplacez l'œuf par 50 g de compote de pomme. Les cookies seront un peu plus tendres."]
+      ],
+      "gouts": ["Œuf"]
+    },
+    {
+      "slug": "pancakes-moelleux-faciles",
+      "court": "Pancakes",
+      "h1": "Pancakes moelleux (fluffy) faciles, aux fraises ou à la banane",
+      "title": "Pancakes moelleux et fluffy : recette enfant | Popote Duo",
+      "description": "Des pancakes moelleux et épais comme des fluffy pancakes, faciles à faire avec votre enfant. Aux fraises ou à la banane, prêts en 25 minutes.",
+      "chapo": "Épais et moelleux, à empiler. Le petit-déjeuner du dimanche en duo.",
+      "intro": "Ces pancakes moelleux, épais comme des fluffy pancakes, se préparent en 25 minutes avec votre enfant. Il verse la farine, casse les œufs, mesure le lait, fouette la pâte et lave les fraises ; vous gérez la poêle. Une recette de pancakes facile et rapide pour le petit-déjeuner du dimanche ou un brunch en famille.",
+      "duree": "15 min + cuisson",
+      "quantite": "12 pancakes",
+      "categorie": "Sucré",
+      "allergenes": "gluten, œuf, lait",
+      "prep": "PT15M", "cook": "PT12M", "total": "PT27M",
+      "recipeCategory": "Dessert",
+      "keywords": ["pancakes moelleux", "recette pancakes", "pancakes fluffy", "pancakes facile", "pancakes rapide", "pancakes banane", "petit-déjeuner enfant", "brunch en famille"],
+      "photo": "pancakes", "alt": "Une pile de pancakes garnie de rondelles de banane et de myrtilles",
+      "app": {"slug": "pancakes", "titre": "Pancakes banane-avoine", "minutes": 20},
+      "ingredients": ["250 g de farine", "1 sachet de levure chimique", "2 cuillères à soupe de sucre", "1 pincée de sel", "2 œufs", "30 cl de lait", "40 g de beurre", "Pour servir : 200 g de fraises, sirop d'érable ou miel"],
+      "etapes": [
+        {"titre": "Mélanger les poudres", "role": "kid", "kid": "Verse la farine, la levure, le sucre et le sel dans le saladier.", "adult": "Pesez la farine et mesurez la levure avant.", "geste": "Verser"},
+        {"titre": "Casser les œufs", "role": "kid", "kid": "Casse les 2 œufs dans un bol.", "adult": "Tenez le bol et retirez les morceaux de coquille.", "geste": "Casser un œuf"},
+        {"titre": "Mesurer le lait", "role": "kid", "kid": "Remplis le verre doseur de lait jusqu'à 30 cl.", "adult": "Faites fondre le beurre au micro-ondes pendant ce temps.", "geste": "Mesurer"},
+        {"titre": "Fouetter la pâte", "role": "together", "kid": "Verse les œufs, le lait et le beurre. Fouette jusqu'à ne plus voir de grumeaux.", "adult": "Ajoutez le beurre fondu tiède, pas brûlant.", "geste": "Battre au fouet"},
+        {"titre": "Laver les fraises", "role": "kid", "kid": "Lave les fraises sous l'eau froide, puis sèche-les doucement.", "adult": "Retirez les queues des fraises.", "geste": "Laver"},
+        {"titre": "Couper les fraises", "role": "together", "kid": "Coupe les fraises en morceaux avec ton couteau à bout rond.", "adult": "Restez à côté et montrez-lui comment tenir la fraise à plat.", "geste": "Couper"},
+        {"titre": "Cuire les pancakes", "role": "adult", "kid": "Prépare les assiettes et le sirop sur la table.", "adult": "Versez une petite louche dans la poêle chaude. Retournez quand des bulles apparaissent, environ 2 minutes par face.", "minuteur": "2 min"}
+      ],
+      "astuces": [
+        ["Pancakes fluffy", "séparez les blancs, montez-les en neige et incorporez-les à la fin, sans trop mélanger."],
+        ["Pancakes banane", "écrasez une banane mûre dans la pâte et réduisez le sucre de moitié."],
+        ["Ils se congèlent très bien", "réchauffez-les 1 minute au grille-pain."]
+      ],
+      "faq": [
+        ["Quelle différence entre pancake et crêpe ?", "La pâte à pancake contient de la levure et moins de lait : elle gonfle et donne des galettes épaisses et moelleuses."],
+        ["Comment savoir quand retourner un pancake ?", "Quand des bulles apparaissent à la surface et que les bords se figent, au bout de 2 minutes environ."],
+        ["Peut-on préparer la pâte la veille ?", "Oui, couverte au réfrigérateur. Mélangez-la doucement avant la cuisson."]
+      ],
+      "gouts": ["Œuf", "Fraise"]
+    },
+    {
+      "slug": "pate-a-pizza-maison",
+      "court": "Pizza maison",
+      "h1": "Pâte à pizza maison et pizza facile à faire avec les enfants",
+      "title": "Pâte à pizza maison facile, avec les enfants | Popote Duo",
+      "description": "La recette de pâte à pizza maison facile, à pétrir avec votre enfant, puis la pizza garnie et le temps de cuisson au four. Prête en 1 h 45.",
+      "chapo": "La pâte à pétrir avec les mains : le moment préféré des enfants.",
+      "intro": "Une pâte à pizza maison, c'est de la farine, de l'eau, de la levure et des mains pour pétrir : celles de votre enfant. Il verse la farine, pétrit la pâte, l'étale au rouleau, met la sauce tomate et la garniture ; vous gérez le four. Voici la recette de pizza maison facile, avec le bon temps de cuisson pour une pâte croustillante.",
+      "duree": "30 min + 1 h de pousse + 15 min de cuisson",
+      "quantite": "2 pizzas (4 personnes)",
+      "categorie": "Salé",
+      "allergenes": "gluten, lait",
+      "prep": "PT30M", "cook": "PT13M", "total": "PT1H45M",
+      "recipeCategory": "Plat principal",
+      "keywords": ["pâte à pizza maison", "recette pizza maison", "pâte à pizza", "pizza maison facile", "temps de cuisson pizza maison", "pizza avec les enfants", "repas enfant"],
+      "photo": "pizzas", "alt": "Des mini pizzas maison garnies de tomate, de mozzarella et de légumes",
+      "app": {"slug": "mini-pizzas-legumes", "titre": "Mini pizzas aux légumes", "minutes": 43},
+      "ingredients": ["250 g de farine", "1 sachet de levure de boulanger sèche (5 g)", "15 cl d'eau tiède", "1 cuillère à soupe d'huile d'olive", "½ cuillère à café de sel", "20 cl de sauce tomate", "1 boule de mozzarella (125 g)", "4 tranches de jambon ou 6 champignons", "1 pincée d'origan"],
+      "etapes": [
+        {"titre": "Préparer la pâte", "role": "together", "kid": "Verse la farine et le sel dans le saladier.", "adult": "Mélangez la levure à l'eau tiède : tiède au doigt, jamais chaude.", "geste": "Verser"},
+        {"titre": "Pétrir", "role": "kid", "kid": "Ajoute l'eau et l'huile, puis pétris la pâte avec tes mains.", "adult": "Lancez le minuteur de 5 minutes, puis couvrez la boule d'un torchon pendant 1 heure.", "geste": "Mélanger", "minuteur": "5 min"},
+        {"titre": "Étaler la pâte", "role": "kid", "kid": "Étale la pâte au rouleau, du centre vers les bords.", "adult": "Préchauffez le four à 240 °C et farinez le plan de travail.", "geste": "Étaler"},
+        {"titre": "Mettre la sauce", "role": "kid", "kid": "Étale la sauce tomate avec le dos de la cuillère.", "adult": "Laissez 1 cm de bord sans sauce.", "geste": "Étaler"},
+        {"titre": "Couper la garniture", "role": "together", "kid": "Coupe le jambon et la mozzarella avec ton couteau à bout rond.", "adult": "Coupez les champignons vous-même si vous en mettez.", "geste": "Couper"},
+        {"titre": "Garnir", "role": "kid", "kid": "Pose la garniture partout, puis une pincée d'origan.", "adult": "Glissez la pizza sur la plaque huilée."},
+        {"titre": "Cuire la pizza", "role": "adult", "kid": "Mets la table et choisis les assiettes.", "adult": "Enfournez 12 à 15 minutes, jusqu'à ce que les bords soient dorés.", "geste": "Le four", "minuteur": "13 min"}
+      ],
+      "astuces": [
+        ["Temps de cuisson de la pizza maison", "12 à 15 minutes à 240 °C, en chaleur tournante, sur la grille du milieu."],
+        ["Pâte à pizza rapide", "sans temps de pousse, étalez-la plus fine et cuisez-la 2 minutes de plus."],
+        ["Plus croustillante", "faites chauffer la plaque vide dans le four avant d'y glisser la pizza."]
+      ],
+      "faq": [
+        ["Combien de temps laisser lever la pâte à pizza ?", "1 heure dans un endroit tiède : elle doit doubler de volume. 24 heures au réfrigérateur la rendent encore meilleure."],
+        ["Quelle température pour cuire une pizza maison ?", "Le plus chaud possible : 240 à 250 °C, de préférence en chaleur tournante."],
+        ["Que mettre sur une pizza pour enfant ?", "Sauce tomate, mozzarella et jambon pour commencer ; les champignons ou le poivron se goûtent en petits morceaux."]
+      ],
+      "gouts": ["Tomate", "Fromage", "Champignons"]
+    },
+    {
+      "slug": "gateau-au-chocolat-moelleux",
+      "court": "Gâteau au chocolat",
+      "h1": "Gâteau au chocolat moelleux et facile, à faire avec son enfant",
+      "title": "Gâteau au chocolat moelleux : recette enfant | Popote Duo",
+      "description": "Le gâteau au chocolat moelleux et fondant, avec seulement 5 ingrédients. Une recette facile à préparer avec votre enfant pour un goûter ou un anniversaire.",
+      "chapo": "Le gâteau d'anniversaire qu'on fait à quatre mains.",
+      "intro": "La recette du gâteau au chocolat moelleux et fondant, avec seulement 5 ingrédients. Votre enfant casse le chocolat, pèse le sucre, casse les œufs, fouette et remplit le moule ; vous gérez le micro-ondes et le four. Un classique des anniversaires, et l'une des recettes de gâteau les plus cherchées avec « enfant ».",
+      "duree": "20 min + 25 min de cuisson",
+      "quantite": "8 parts (moule de 22 cm)",
+      "categorie": "Sucré",
+      "allergenes": "gluten, œuf, lait (et soja selon le chocolat)",
+      "prep": "PT20M", "cook": "PT22M", "total": "PT42M",
+      "recipeCategory": "Dessert",
+      "keywords": ["gâteau au chocolat moelleux", "recette gâteau au chocolat", "gâteau chocolat facile", "gâteau au chocolat fondant", "gâteau d'anniversaire enfant", "recette gâteau enfant"],
+      "photo": "fondant", "alt": "Un gâteau au chocolat fondant, une part coupée à côté",
+      "app": {"slug": "gateau-fondant-chocolat", "titre": "Gâteau fondant au chocolat", "minutes": 65},
+      "ingredients": ["200 g de chocolat noir pâtissier", "150 g de beurre", "150 g de sucre", "4 œufs", "60 g de farine", "Un peu de beurre pour le moule"],
+      "etapes": [
+        {"titre": "Faire fondre le chocolat", "role": "together", "kid": "Casse la tablette en petits carrés dans le bol.", "adult": "Faites fondre chocolat et beurre au micro-ondes, 30 secondes à la fois, en remuant.", "geste": "Micro-ondes"},
+        {"titre": "Peser le sucre", "role": "kid", "kid": "Pèse 150 g de sucre sur la balance.", "adult": "Préchauffez le four à 180 °C et beurrez le moule.", "geste": "Peser"},
+        {"titre": "Casser les œufs", "role": "kid", "kid": "Casse les 4 œufs dans le saladier, un par un.", "adult": "Retirez les morceaux de coquille s'il y en a.", "geste": "Casser un œuf"},
+        {"titre": "Fouetter", "role": "kid", "kid": "Ajoute le sucre et fouette jusqu'à ce que ce soit mousseux.", "adult": "Prenez le relais s'il fatigue.", "geste": "Battre au fouet"},
+        {"titre": "Mélanger", "role": "kid", "kid": "Verse le chocolat fondu, puis la farine. Mélange doucement.", "adult": "Vérifiez que le chocolat a tiédi avant de le lui donner.", "geste": "Mélanger"},
+        {"titre": "Remplir le moule", "role": "kid", "kid": "Verse la pâte dans le moule et lisse avec la spatule.", "adult": "Tenez le saladier avec lui.", "geste": "Verser"},
+        {"titre": "Cuire le gâteau", "role": "adult", "kid": "Range les ustensiles dans l'évier et essuie le plan de travail.", "adult": "Enfournez 20 à 25 minutes. La lame doit ressortir un peu humide.", "geste": "Le four", "minuteur": "22 min"}
+      ],
+      "astuces": [
+        ["Plus fondant", "sortez-le après 20 minutes, la lame doit ressortir humide."],
+        ["Gâteau au chocolat léger", "remplacez 50 g de beurre par un yaourt nature."],
+        ["Pour un anniversaire", "doublez les quantités dans un moule de 28 cm et ajoutez 5 minutes de cuisson."]
+      ],
+      "faq": [
+        ["Comment savoir si un gâteau au chocolat est cuit ?", "Plantez la lame d'un couteau au centre : elle doit ressortir légèrement humide pour un gâteau fondant, sèche pour un gâteau moelleux."],
+        ["Quel chocolat choisir ?", "Un chocolat noir pâtissier, autour de 50 à 60 % de cacao : il fond bien et plaît aux enfants."],
+        ["Peut-on le préparer la veille ?", "Oui, il est encore meilleur le lendemain, couvert, à température ambiante."]
+      ],
+      "gouts": ["Œuf"]
+    },
+    {
+      "slug": "pate-a-gaufre-facile",
+      "court": "Gaufres",
+      "h1": "Pâte à gaufre facile et sans repos, recette avec enfant",
+      "title": "Pâte à gaufre facile sans repos, en famille | Popote Duo",
+      "description": "La recette de pâte à gaufre facile et sans repos, croustillante dehors et moelleuse dedans. À préparer avec votre enfant, à la banane ou au sucre glace.",
+      "chapo": "Croustillantes dehors, moelleuses dedans.",
+      "intro": "Une pâte à gaufre facile, sans repos, qui se cuit tout de suite : la recette de gaufre parfaite pour un goûter improvisé avec votre enfant. Il verse, casse les œufs, mesure le lait, fouette et décore ; vous gérez le gaufrier. Des gaufres maison croustillantes dehors et moelleuses dedans, comme la recette de grand-mère.",
+      "duree": "20 min + cuisson au gaufrier",
+      "quantite": "10 gaufres",
+      "categorie": "Sucré",
+      "allergenes": "gluten, œuf, lait",
+      "prep": "PT20M", "cook": "PT30M", "total": "PT50M",
+      "recipeCategory": "Dessert",
+      "keywords": ["pâte à gaufre", "recette gaufre", "gaufre facile", "pâte à gaufre sans repos", "gaufres maison", "gaufre recette grand-mère", "goûter enfant", "gaufres à la banane"],
+      "photo": "gaufres", "alt": "Des gaufres maison saupoudrées de sucre glace, avec des rondelles de banane, à côté du gaufrier",
+      "app": null,
+      "ingredients": ["250 g de farine", "½ sachet de levure chimique", "2 cuillères à soupe de sucre", "1 sachet de sucre vanillé", "1 pincée de sel", "3 œufs", "50 cl de lait", "80 g de beurre", "Pour servir : 2 bananes, sucre glace"],
+      "etapes": [
+        {"titre": "Mélanger les poudres", "role": "kid", "kid": "Verse la farine, la levure, les sucres et le sel dans le saladier.", "adult": "Pesez la farine et mesurez la levure avant.", "geste": "Verser"},
+        {"titre": "Casser les œufs", "role": "kid", "kid": "Casse les 3 œufs au milieu de la farine.", "adult": "Faites fondre le beurre au micro-ondes.", "geste": "Casser un œuf"},
+        {"titre": "Mesurer le lait", "role": "kid", "kid": "Remplis le verre doseur de lait jusqu'au trait des 50 cl.", "adult": "Faites chauffer le gaufrier.", "geste": "Mesurer"},
+        {"titre": "Fouetter la pâte", "role": "together", "kid": "Verse le lait petit à petit en fouettant, puis le beurre.", "adult": "Versez le beurre fondu tiède pendant qu'il fouette.", "geste": "Battre au fouet"},
+        {"titre": "Cuire les gaufres", "role": "adult", "kid": "Épluche les bananes avec tes doigts.", "adult": "Remplissez le gaufrier et fermez-le. Comptez 3 à 4 minutes par gaufre. Gardez l'enfant loin des plaques.", "geste": "Éplucher à la main", "minuteur": "4 min"},
+        {"titre": "Couper la banane", "role": "together", "kid": "Coupe la banane en rondelles avec ton couteau à bout rond.", "adult": "Montrez-lui comment poser la banane à plat.", "geste": "Couper"},
+        {"titre": "Décorer", "role": "kid", "kid": "Pose les rondelles sur ta gaufre, puis saupoudre le sucre glace.", "adult": "Vérifiez que la gaufre a tiédi."}
+      ],
+      "astuces": [
+        ["Plus croustillantes", "remplacez 10 cl de lait par de l'eau gazeuse."],
+        ["Gaufre liégeoise ou bruxelloise ?", "Celle-ci est une gaufre de ménage, entre les deux : légère, sans pâte levée."],
+        ["Les gaufres se congèlent", "passez-les 2 minutes au grille-pain pour qu'elles redeviennent croustillantes."]
+      ],
+      "faq": [
+        ["Faut-il laisser reposer la pâte à gaufre ?", "Pas avec cette recette à la levure chimique : elle se cuit tout de suite."],
+        ["Combien de temps cuire une gaufre ?", "3 à 4 minutes dans un gaufrier bien chaud, jusqu'à ce qu'il ne fume plus."],
+        ["Mes gaufres collent, que faire ?", "Huilez légèrement les plaques au pinceau avant la première gaufre et attendez que le gaufrier soit très chaud."]
+      ],
+      "gouts": ["Œuf", "Banane"]
+    },
+    {
+      "slug": "madeleines-moelleuses",
+      "court": "Madeleines",
+      "h1": "Madeleines moelleuses au citron, recette facile avec enfant",
+      "title": "Madeleines moelleuses : recette avec enfant | Popote Duo",
+      "description": "La recette des madeleines moelleuses au citron, avec leur belle bosse. Facile à faire avec votre enfant : il casse, fouette, râpe et remplit les moules.",
+      "chapo": "Avec leur bosse, elles font toujours leur effet à la sortie du four.",
+      "intro": "La recette de madeleines moelleuses au citron, avec la bosse qui fait toute la fierté des petits pâtissiers. Votre enfant casse les œufs, fouette, râpe le citron et remplit les moules ; vous gérez le beurre fondu et le four. Une recette de madeleine facile, avec un secret : une heure au frais avant la cuisson.",
+      "duree": "20 min + 1 h au frais + 10 min de cuisson",
+      "quantite": "20 madeleines",
+      "categorie": "Sucré",
+      "allergenes": "gluten, œuf, lait",
+      "prep": "PT20M", "cook": "PT9M", "total": "PT1H29M",
+      "recipeCategory": "Dessert",
+      "keywords": ["madeleines moelleuses", "recette madeleine", "madeleine facile", "madeleine citron", "madeleine chocolat", "madeleines maison", "goûter enfant"],
+      "photo": "madeleines", "alt": "Des madeleines dorées avec leur bosse, à côté d'un demi-citron",
+      "app": {"slug": "madeleines-citron", "titre": "Madeleines au citron", "minutes": 102},
+      "ingredients": ["2 œufs", "100 g de sucre", "100 g de farine", "½ sachet de levure chimique", "100 g de beurre", "1 citron non traité"],
+      "etapes": [
+        {"titre": "Casser les œufs", "role": "kid", "kid": "Casse les 2 œufs dans le saladier.", "adult": "Retirez les morceaux de coquille s'il y en a.", "geste": "Casser un œuf"},
+        {"titre": "Fouetter", "role": "kid", "kid": "Ajoute le sucre et fouette jusqu'à ce que ça mousse.", "adult": "Lancez le minuteur de 3 minutes.", "geste": "Battre au fouet", "minuteur": "3 min"},
+        {"titre": "Râper le citron", "role": "together", "kid": "Râpe la peau jaune du citron au-dessus du saladier.", "adult": "Tenez la râpe et arrêtez-le avant ses doigts.", "geste": "Râper"},
+        {"titre": "Ajouter la farine", "role": "kid", "kid": "Verse la farine et la levure, puis mélange doucement.", "adult": "Faites fondre le beurre au micro-ondes et versez-le tiède.", "geste": "Mélanger"},
+        {"titre": "Laisser reposer", "role": "adult", "kid": "Lave les cuillères pendant que la pâte se repose.", "adult": "Couvrez la pâte et mettez-la 1 heure au réfrigérateur : c'est le secret de la bosse.", "minuteur": "1 h"},
+        {"titre": "Remplir les moules", "role": "kid", "kid": "Remplis chaque moule aux trois quarts avec deux cuillères.", "adult": "Beurrez les moules et préchauffez le four à 200 °C.", "geste": "Verser"},
+        {"titre": "Cuire", "role": "adult", "kid": "Regarde la bosse pousser par la vitre du four !", "adult": "Enfournez 8 à 10 minutes, jusqu'à ce que les bords soient dorés.", "geste": "Le four", "minuteur": "9 min"}
+      ],
+      "astuces": [
+        ["Le secret de la bosse", "une pâte bien froide dans un four bien chaud."],
+        ["Madeleines au chocolat", "remplacez 20 g de farine par 20 g de cacao, ou cachez une pépite au centre de chaque moule."],
+        ["Conservation", "elles se gardent 3 jours dans une boîte hermétique."]
+      ],
+      "faq": [
+        ["Comment avoir une bosse sur les madeleines ?", "Laissez la pâte au moins 1 heure au réfrigérateur et enfournez-la dans un four préchauffé à 200 °C."],
+        ["Faut-il un moule spécial ?", "Un moule à madeleines donne la forme coquillage, mais des moules à mini-muffins conviennent aussi."],
+        ["Comment les garder moelleuses ?", "Laissez-les tiédir, puis rangez-les dans une boîte fermée dès qu'elles sont froides."]
+      ],
+      "gouts": ["Œuf"]
+    },
+    {
+      "slug": "sables-de-noel-faciles",
+      "court": "Sablés de Noël",
+      "h1": "Sablés de Noël faciles, à découper avec les enfants",
+      "title": "Sablés de Noël faciles, à faire en famille | Popote Duo",
+      "description": "La recette des sablés de Noël faciles, comme ceux de grand-mère : la pâte se sable, s'étale et se découpe à l'emporte-pièce avec votre enfant.",
+      "chapo": "Étoiles, cœurs, sapins : la pâte qu'on étale et qu'on découpe soi-même.",
+      "intro": "La recette des sablés de Noël faciles, comme ceux de grand-mère. Votre enfant pèse la farine, sable la pâte du bout des doigts, l'étale au rouleau et découpe étoiles, sapins et cœurs à l'emporte-pièce ; vous gérez le four. Une activité de Noël avec les enfants qui finit en biscuits sablés à offrir.",
+      "duree": "30 min + 30 min au frais + 12 min de cuisson",
+      "quantite": "25 sablés",
+      "categorie": "Sucré",
+      "allergenes": "gluten, œuf, lait",
+      "prep": "PT30M", "cook": "PT11M", "total": "PT1H11M",
+      "recipeCategory": "Dessert",
+      "keywords": ["sablés de Noël", "recette sablés", "sablés facile", "biscuits sablés", "sablés de Noël traditionnels", "biscuits de Noël enfant", "activité Noël enfant"],
+      "photo": "sables", "alt": "Des sablés en forme d'étoiles et de cœurs sur une plaque de cuisson",
+      "app": {"slug": "sables-a-l-emporte-piece", "titre": "Sablés à l’emporte-pièce", "minutes": 50},
+      "ingredients": ["250 g de farine", "125 g de beurre mou", "100 g de sucre", "1 sachet de sucre vanillé", "1 œuf", "1 pincée de sel"],
+      "etapes": [
+        {"titre": "Peser la farine", "role": "kid", "kid": "Pèse 250 g de farine sur la balance.", "adult": "Sortez le beurre 1 heure avant pour qu'il soit mou.", "geste": "Peser"},
+        {"titre": "Sabler", "role": "kid", "kid": "Frotte le beurre et la farine entre tes doigts, comme du sable.", "adult": "Ajoutez les sucres et le sel.", "geste": "Mélanger"},
+        {"titre": "Casser l'œuf", "role": "kid", "kid": "Casse l'œuf et forme une boule de pâte avec tes mains.", "adult": "Aidez-le si la pâte colle : un peu de farine suffit.", "geste": "Casser un œuf"},
+        {"titre": "Mettre au frais", "role": "adult", "kid": "Prépare les emporte-pièces sur la table.", "adult": "Filmez la boule et mettez-la 30 minutes au réfrigérateur.", "minuteur": "30 min"},
+        {"titre": "Étaler la pâte", "role": "kid", "kid": "Étale la pâte au rouleau, épaisse comme ton petit doigt.", "adult": "Farinez le plan de travail et préchauffez le four à 180 °C.", "geste": "Étaler"},
+        {"titre": "Découper", "role": "kid", "kid": "Appuie fort avec les emporte-pièces, puis pose les formes sur la plaque.", "adult": "Rassemblez les chutes et étalez-les à nouveau."},
+        {"titre": "Cuire", "role": "adult", "kid": "Choisis la boîte où ranger les sablés.", "adult": "Enfournez 10 à 12 minutes : les bords doivent juste blondir.", "geste": "Le four", "minuteur": "11 min"}
+      ],
+      "astuces": [
+        ["Pour des sablés réguliers", "étalez la pâte entre deux feuilles de papier cuisson."],
+        ["Décoration", "un glaçage de sucre glace et de jus de citron, puis des vermicelles."],
+        ["Sablés à suspendre au sapin", "percez un petit trou avec une paille avant la cuisson."]
+      ],
+      "faq": [
+        ["Combien de temps se conservent les sablés de Noël ?", "Deux semaines dans une boîte en métal bien fermée."],
+        ["Pourquoi ma pâte à sablés colle ?", "Elle est trop chaude : remettez-la 15 minutes au réfrigérateur et farinez le rouleau."],
+        ["Peut-on congeler la pâte ?", "Oui, filmée, jusqu'à 2 mois. Laissez-la décongeler au réfrigérateur avant de l'étaler."]
+      ],
+      "gouts": ["Œuf"]
+    },
+    {
+      "slug": "gateau-au-yaourt-moelleux",
+      "court": "Gâteau au yaourt",
+      "h1": "Gâteau au yaourt moelleux, la recette de grand-mère avec enfant",
+      "title": "Gâteau au yaourt moelleux : recette enfant | Popote Duo",
+      "description": "Quelle est la recette du gâteau au yaourt ? Celle de grand-mère, moelleuse, où tout se mesure avec le pot. Le premier gâteau à faire avec votre enfant.",
+      "chapo": "Tout se mesure avec le pot de yaourt : le premier gâteau qu'un enfant peut presque faire seul.",
+      "intro": "Quelle est la recette du gâteau au yaourt ? Celle de grand-mère, où tout se mesure avec le pot de yaourt : 2 pots de sucre, 3 pots de farine, un demi-pot d'huile. C'est le premier gâteau que votre enfant peut presque faire seul : il verse, mesure, casse les œufs et mélange ; vous gérez le four. Résultat : un gâteau au yaourt moelleux en 50 minutes.",
+      "duree": "15 min + 35 min de cuisson",
+      "quantite": "8 parts (moule de 22 cm)",
+      "categorie": "Sucré",
+      "allergenes": "gluten, œuf, lait",
+      "prep": "PT15M", "cook": "PT35M", "total": "PT50M",
+      "recipeCategory": "Dessert",
+      "keywords": ["gâteau au yaourt", "recette gâteau au yaourt", "gâteau au yaourt moelleux", "gâteau au yaourt de grand-mère", "gâteau au yaourt aux pommes", "gâteau facile enfant", "premier gâteau enfant"],
+      "photo": "yaourt", "alt": "Un gâteau au yaourt doré sur une planche, à côté d'un bol de yaourt",
+      "app": {"slug": "gateau-au-yaourt-tout-simple", "titre": "Gâteau au yaourt tout simple", "minutes": 45},
+      "ingredients": ["1 yaourt nature (125 g) : son pot sert de mesure", "2 pots de sucre", "3 pots de farine", "½ pot d'huile", "3 œufs", "1 sachet de levure chimique"],
+      "etapes": [
+        {"titre": "Vider le yaourt", "role": "kid", "kid": "Verse le yaourt dans le saladier, puis racle le pot.", "adult": "Préchauffez le four à 180 °C et huilez le moule.", "geste": "Verser"},
+        {"titre": "Mesurer le sucre", "role": "kid", "kid": "Remplis 2 fois le pot de sucre et verse-le.", "adult": "Essuyez le pot pour que le sucre ne colle pas.", "geste": "Mesurer"},
+        {"titre": "Casser les œufs", "role": "kid", "kid": "Casse les 3 œufs dans le saladier, un par un.", "adult": "Retirez les morceaux de coquille s'il y en a.", "geste": "Casser un œuf"},
+        {"titre": "Mesurer la farine", "role": "kid", "kid": "Remplis 3 fois le pot de farine, puis ajoute la levure.", "adult": "Montrez-lui comment araser le pot avec le dos d'un couteau.", "geste": "Mesurer"},
+        {"titre": "Mélanger", "role": "kid", "kid": "Verse le demi-pot d'huile et mélange jusqu'à une pâte lisse.", "adult": "Versez la pâte dans le moule avec lui.", "geste": "Mélanger"},
+        {"titre": "Cuire le gâteau", "role": "adult", "kid": "Lave le pot de yaourt : il a bien travaillé !", "adult": "Enfournez 30 à 35 minutes. La lame doit ressortir sèche.", "geste": "Le four", "minuteur": "35 min"}
+      ],
+      "astuces": [
+        ["Gâteau au yaourt aux pommes", "ajoutez 2 pommes en morceaux sur le dessus avant d'enfourner."],
+        ["Gâteau au yaourt au chocolat", "ajoutez 100 g de pépites ou 2 cuillères de cacao."],
+        ["Moins sucré", "1 pot et demi de sucre suffit."]
+      ],
+      "faq": [
+        ["Quelle est la recette du gâteau au yaourt ?", "1 yaourt nature, 2 pots de sucre, 3 pots de farine, un demi-pot d'huile, 3 œufs et 1 sachet de levure, 35 minutes à 180 °C."],
+        ["Peut-on remplacer l'huile par du beurre ?", "Oui, par 80 g de beurre fondu. Le gâteau sera un peu moins moelleux."],
+        ["Quel yaourt utiliser ?", "Un yaourt nature, ou aromatisé pour changer de goût. Le grec rend le gâteau plus dense."]
+      ],
+      "gouts": ["Yaourt", "Œuf"]
+    },
+    {
+      "slug": "banana-bread-facile",
+      "court": "Banana bread",
+      "h1": "Banana bread moelleux et facile, à faire avec son enfant",
+      "title": "Banana bread moelleux : recette avec enfant | Popote Duo",
+      "description": "La recette du banana bread moelleux, pour sauver les bananes trop mûres. Facile à faire avec votre enfant : il épluche, écrase et mélange.",
+      "chapo": "Idéal pour sauver les bananes trop mûres.",
+      "intro": "La recette du banana bread moelleux, le gâteau à la banane qui sauve les bananes trop mûres. Votre enfant épluche les bananes avec ses doigts, les écrase à la fourchette, casse les œufs et mélange ; vous gérez le four. C'est la recette qui monte le plus en France parmi les recherches « recette enfant ».",
+      "duree": "15 min + 50 min de cuisson",
+      "quantite": "8 tranches (moule à cake)",
+      "categorie": "Sucré",
+      "allergenes": "gluten, œuf, lait",
+      "prep": "PT15M", "cook": "PT50M", "total": "PT1H5M",
+      "recipeCategory": "Dessert",
+      "keywords": ["banana bread", "banana bread recette", "banana bread moelleux", "banana bread chocolat", "banana bread healthy", "gâteau à la banane", "cake à la banane", "goûter enfant"],
+      "photo": "banana", "alt": "Un banana bread coupé en tranches, à côté de bananes mûres",
+      "app": {"slug": "banana-bread", "titre": "Banana bread", "minutes": 70},
+      "ingredients": ["3 bananes bien mûres", "2 œufs", "80 g de beurre", "100 g de sucre roux", "200 g de farine", "1 sachet de levure chimique", "1 pincée de sel", "1 pincée de cannelle (facultatif)"],
+      "etapes": [
+        {"titre": "Éplucher les bananes", "role": "kid", "kid": "Épluche les 3 bananes avec tes doigts.", "adult": "Préchauffez le four à 180 °C et beurrez le moule.", "geste": "Éplucher à la main"},
+        {"titre": "Écraser", "role": "kid", "kid": "Écrase les bananes à la fourchette, comme une purée.", "adult": "Faites fondre le beurre au micro-ondes.", "geste": "Mélanger"},
+        {"titre": "Casser les œufs", "role": "kid", "kid": "Casse les 2 œufs sur les bananes.", "adult": "Retirez les morceaux de coquille s'il y en a.", "geste": "Casser un œuf"},
+        {"titre": "Ajouter le reste", "role": "kid", "kid": "Verse le sucre, le beurre, puis la farine et la levure.", "adult": "Versez le beurre fondu tiède pour lui.", "geste": "Verser"},
+        {"titre": "Mélanger", "role": "kid", "kid": "Mélange juste assez pour ne plus voir de farine.", "adult": "Versez la pâte dans le moule avec lui.", "geste": "Mélanger"},
+        {"titre": "Cuire", "role": "adult", "kid": "Range les épluchures dans le compost ou la poubelle.", "adult": "Enfournez 45 à 50 minutes. Couvrez d'aluminium s'il dore trop vite.", "geste": "Le four", "minuteur": "50 min"}
+      ],
+      "astuces": [
+        ["Banana bread au chocolat", "ajoutez 100 g de pépites de chocolat à la fin."],
+        ["Banana bread healthy", "remplacez la moitié de la farine par des flocons d'avoine mixés et réduisez le sucre à 60 g."],
+        ["Des bananes bien noires", "plus elles sont mûres, plus le banana bread est sucré et parfumé."]
+      ],
+      "faq": [
+        ["Quelles bananes pour un banana bread ?", "Des bananes très mûres, tachées ou noires : elles s'écrasent facilement et sucrent le gâteau."],
+        ["Comment savoir si le banana bread est cuit ?", "La lame d'un couteau plantée au centre doit ressortir sèche. Couvrez d'aluminium s'il dore trop vite."],
+        ["Combien de temps se conserve-t-il ?", "4 jours, emballé dans du film, à température ambiante. Il se congèle aussi en tranches."]
+      ],
+      "gouts": ["Banane", "Œuf"]
+    }
+  ]
+}
