@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Les pages à référencer, en français et en anglais. À mettre à jour si le site change d'adresse. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- L'accueil du domaine : l'appli, ouverte sans compte (POP-361, POP-362). Une seule langue, sans hreflang. -->
+  <url>
+    <loc>https://popoteduo.app/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
   <url>
     <loc>https://popoteduo.app/bienvenue</loc>
     <lastmod>2026-12-08</lastmod>

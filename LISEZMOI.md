@@ -1,6 +1,6 @@
 # Popote Duo · landing page
 
-La page d'accueil de Popote Duo. Elle présente l'appli et mène à la création de compte sur https://popoteduo.app. Elle est en ligne sous https://popoteduo.app/bienvenue (POP-150).
+La page d'accueil de Popote Duo. Elle présente l'appli et mène à https://popoteduo.app/, l'appli, à la racine du domaine : elle s'ouvre sans compte, et demande le compte juste avant la dernière étape de la première recette (POP-362). Elle est en ligne sous https://popoteduo.app/bienvenue (POP-150).
 Un site statique hébergé sur Vercel (offre gratuite), sans fonction serveur.
 
 La liste d'attente de la bêta est fermée depuis le 20 novembre 2026, jour de l'ouverture de l'appli : le formulaire et la fonction `api/inscription.js` qui envoyait chaque inscription par e-mail ont été retirés (ils restent dans l'historique Git).
@@ -49,9 +49,9 @@ Le site reprend la direction artistique de l'appli, « version pop » (planche �
 - **L'icône du site** : la tête de Gari sur le soleil jaune (`favicon.svg`, dessinée par `outils/dessiner-gari.py`) ; `apple-touch-icon.png` en est la version carrée de 180 px.
 - **Les icônes** : les 21 icônes de l'appli (tuile pastel et glyphe pop), réunies en haut de `index.html` (symboles `p-…`).
 - **Gari** : la mascotte « pop » de l'appli, sans contour, devant le soleil de l'écran d'accueil. Elle a du relief : elle s'incline en 3D vers ce qu'elle regarde, et son visage, ses feuilles et ses graines se décalent chacun à leur profondeur, comme une tête qui tourne. Elle regarde la souris (sur téléphone, elle jette un coup d'œil ailleurs de temps en temps), salue quand on s'approche, respire et cligne des yeux. Quand on la touche, elle saute de joie ou part en fou rire, en alternance, avec une bulle. On peut aussi la tirer (à l'horizontale sur téléphone, pour que la page défile toujours) : elle s'étire, l'air surpris, puis revient comme un ressort. Les textes des bulles sont dans `T` (`hello`, `hop`, `giggle`, `boing`), dans `main.js`. Ailleurs, ses attitudes fixes : chef (démo), hourra (fin de la démo), réfléchit (questions, page 404), coucou (fiche « Je commence »). Pour modifier la Gari animée : `outils/dessiner-gari.py`.
-- **Le haut de page** : le soleil jaune de l'écran d'accueil de l'appli, avec Gari seule au centre, et les boutons « Créer mon compte » et « J’ai déjà un compte ».
+- **Le haut de page** : le soleil jaune de l'écran d'accueil de l'appli, avec Gari seule au centre, et les boutons « Essayer une recette sans compte » et « J’ai déjà un compte ».
 - **Les sections** : (01) le principe, (02) l'appli en trois écrans, (03) la démo, (04) la sécurité, (05) les tarifs, (06) les questions, puis la fiche « Je commence ». Sur mobile, les écrans de l'appli défilent à l'horizontale.
-- **Les boutons vers l'appli** : « Créer mon compte » dans la barre, le haut de page, les deux offres et la fiche « Je commence » ; « Tester avec mon enfant » après la démo ; « J’ai déjà un compte » dans le haut de page et la fiche. La box n'est pas encore en vente : son bouton « Nous écrire » ouvre un e-mail à l'équipe.
+- **Les boutons vers l'appli** (https://popoteduo.app/, sans compte, POP-362) : « Essayer sans compte » dans la barre et les deux offres ; « Essayer une recette sans compte » dans le haut de page, la bêta et la fiche « Je commence » ; « Tester avec mon enfant » après la démo ; « J’ai déjà un compte » dans le haut de page et la fiche. La box n'est pas encore en vente : son bouton « Nous écrire » ouvre un e-mail à l'équipe.
 
 ## Le site en ligne (Vercel)
 
@@ -94,7 +94,7 @@ Le projet Vercel est relié au dépôt GitHub PopoteDuo/PopoteDuo_Landing-page :
 
 Le projet Vercel n'a plus besoin du domaine `popoteduo.app`. Pour vérifier une préversion, ouvrir son adresse suivie de `/bienvenue`.
 
-Les boutons « Se connecter », « Créer mon compte » et « J’ai déjà un compte » mènent à l’appli, https://popoteduo.app (`/connexion` et `/compte`). Depuis la bascule de POP-148, ces adresses sont servies par l'appli : elles n'arrivent plus chez Vercel (les redirections temporaires de POP-151 ont été retirées, POP-177). Ils sont en dur dans `index.html` ; la version anglaise les reprend par `outils/version-anglaise.py`.
+Les boutons « Se connecter » et « J’ai déjà un compte » mènent à l’appli, sur `/connexion` ; les boutons pour essayer mènent à l'accueil de l'appli, `https://popoteduo.app/`, qui s'ouvre sans compte (POP-362). Plus aucun ne mène à `/compte`. Depuis la bascule de POP-148, ces adresses sont servies par l'appli : elles n'arrivent plus chez Vercel (les redirections temporaires de POP-151 ont été retirées, POP-177). Ils sont en dur dans `index.html` ; la version anglaise les reprend par `outils/version-anglaise.py`.
 
 Avant d'envoyer, augmenter le numéro de version (`?v=…`) de `style.css` et `main.js` dans `index.html` (et de `style.css` dans les pages légales et la 404), sinon les visiteurs gardent l'ancienne version en cache : ces fichiers sont gardés un an.
 
