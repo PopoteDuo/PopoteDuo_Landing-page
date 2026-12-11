@@ -303,7 +303,11 @@ def page_recette(r, toutes):
             for i, e in enumerate(r['etapes'], 1)],
     }
     if img:
-        recipe['image'] = [f'{SITE}{img}']
+        # La photo de la page, puis ses recadrages en 16:9, 4:3 et 1:1 que Google recommande (POP-375,
+        # fabriqués par outils/recadrer-photos.py).
+        recadrages = [f'{BASE}/assets/img/recettes/{r["photo"]}-{f}.webp' for f in ('16x9', '4x3', '1x1')]
+        recipe['image'] = [f'{SITE}{img}'] + [f'{SITE}{p}' for p in recadrages
+                                             if (ROOT / p.removeprefix(f'{BASE}/')).exists()]
     faq = {'@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': ap(q), 'acceptedAnswer': {'@type': 'Answer', 'text': ap(rep)}} for q, rep in r['faq']]}
     donnees = {'@context': 'https://schema.org', '@graph': [recipe, faq, fil_data]}
