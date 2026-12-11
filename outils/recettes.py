@@ -15,7 +15,7 @@ SITE = 'https://popoteduo.app'
 BASE = '/bienvenue'
 APP = 'https://popoteduo.app'
 PUBLIE = '2026-12-11'  # date de publication des recettes, pour les données structurées et le sitemap
-V_CSS, V_RCSS, V_JS = 42, 1, 38  # numéros de version des fichiers (cache d'un an) : les monter à chaque changement
+V_CSS, V_RCSS, V_JS = 42, 4, 38  # numéros de version des fichiers (cache d'un an) : les monter à chaque changement
 
 # Les 17 gestes de l'appli et l'âge où l'enfant peut les faire (apps/web, POP-264).
 AGES = {
@@ -28,7 +28,7 @@ AGES = {
 ICONES = {'Verser': 'p-verser', 'Casser un œuf': 'p-oeuf', 'Mélanger': 'p-melanger', 'Battre au fouet': 'p-melanger',
           'Étaler': 'p-etaler', 'Peser': 'p-peser', 'Mesurer': 'p-verser', 'Le four': 'p-minuteur', 'Micro-ondes': 'p-minuteur'}
 ROLES = {'kid': 'À toi', 'adult': 'Au tour de l’adulte', 'together': 'Ensemble'}
-SYMBOLES = ['i-arrow', 'i-check', 'i-flame', 'i-voice', 'p-oeuf', 'p-melanger', 'p-peser', 'p-verser', 'p-etaler',
+SYMBOLES = ['i-arrow', 'i-check', 'i-up', 'i-flame', 'i-voice', 'p-oeuf', 'p-melanger', 'p-peser', 'p-verser', 'p-etaler',
             'p-minuteur', 'p-badge', 'p-carnet', 'p-ecouter', 'p-allergies', 'p-parent', 'p-recettes']
 
 
@@ -224,11 +224,7 @@ def carte_app(r, id_):
     return f'''<div class="app-carte" id="{id_}">
         <img class="app-gari" src="{BASE}/assets/img/gari/chef.svg" alt="" width="240" height="236">
         {quoi}
-        <ul class="app-plus">
-          <li><svg aria-hidden="true"><use href="#i-voice"/></svg>Gari lit sa consigne à votre enfant, à voix haute</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Un minuteur qui sonne, un écran qui reste allumé</li>
-          <li><svg aria-hidden="true"><use href="#i-flame"/></svg>Le feu, le four et les lames restent à vous</li>
-        </ul>
+        <p class="app-plus">Gari lit sa consigne à votre enfant, à voix haute. Les gestes suivent son âge, et les ingrédients passent dans votre liste de courses.</p>
         <a class="btn btn-ink" href="{app_url(r)}" data-app>{bouton}</a>
         <p class="app-fine">Gratuit pendant la bêta, sans compte pour commencer.</p>
       </div>'''
@@ -242,7 +238,7 @@ def etape(i, e):
     age = AGES[geste] if geste else 0
     enfant = ('Pendant ce temps, l’enfant' if role == 'adult' else 'L’enfant')
     adulte = ('L’adulte' if role == 'adult' else 'L’adulte, à côté')
-    c_enfant = f'<div class="consigne c-enfant"><b>{enfant}</b><p data-texte>{t(e["kid"])}</p></div>'
+    c_enfant = f'<div class="consigne c-enfant"><b>{enfant}</b><p>{t(e["kid"])}</p></div>'
     c_adulte = f'<div class="consigne c-adulte"><b>{adulte}</b><p>{t(e["adult"])}</p></div>'
     duo = c_adulte + c_enfant if role == 'adult' else c_enfant + c_adulte
     pied = []
@@ -251,8 +247,7 @@ def etape(i, e):
     if e.get('minuteur'):
         pied.append(f'<span class="minuteur"><svg aria-hidden="true"><use href="#p-minuteur"/></svg>{t(e["minuteur"])}</span>')
     pied_html = f'<p class="etape-pied">{"".join(pied)}</p>' if pied else ''
-    attrs = f' data-geste="{a(geste)}" data-age="{age}"' if geste else ''
-    return f'''        <li class="r-etape" id="etape-{i}" data-role="{role}"{attrs}>
+    return f'''        <li class="r-etape" id="etape-{i}" data-role="{role}">
           <div class="etape-tete"><span class="etape-n" aria-hidden="true">{i}</span><h3>{t(e["titre"])}</h3><span class="role">{ROLES[role]}</span></div>
           <div class="etape-duo">{duo}</div>
           {pied_html}
@@ -268,10 +263,10 @@ def badges(r):
     out = []
     for g in gestes:
         out.append(f'<li><span class="tuile t-ble"><svg><use href="#{ICONES.get(g, "p-badge")}"/></svg></span>'
-                   f'<span><b>{t(g)}</b>badge de geste</span></li>')
+                   f'<b>{t(g)}</b></li>')
     for g in r['gouts']:
         out.append(f'<li><span class="tuile t-rose"><svg><use href="#p-badge"/></svg></span>'
-                   f'<span><b>{t(g)}</b>badge du goût</span></li>')
+                   f'<span>Goût&nbsp;:</span><b>{t(g)}</b></li>')
     return '\n'.join('          ' + x for x in out)
 
 
@@ -313,13 +308,12 @@ def page_recette(r, toutes):
         {'@type': 'Question', 'name': ap(q), 'acceptedAnswer': {'@type': 'Answer', 'text': ap(rep)}} for q, rep in r['faq']]}
     donnees = {'@context': 'https://schema.org', '@graph': [recipe, faq, fil_data]}
 
-    meta = [('Durée', r['duree']), ('Quantité', r['quantite']), ('Catégorie', r['categorie']), ('Allergènes', r['allergenes'])]
+    meta = [('Durée', r['duree']), ('Pour', r['quantite']), ('Âge', 'dès 4 ans'), ('Allergènes', r['allergenes'])]
     meta_html = ''.join(f'<div><dt>{k}</dt><dd>{t(v)}</dd></div>' for k, v in meta)
     ingr = '\n'.join(f'          <li>{t(x)}</li>' for x in r['ingredients'])
     etapes = '\n'.join(etape(i, e) for i, e in enumerate(r['etapes'], 1))
     astuces = '\n'.join(f'        <li><b>{t(k)}</b>{"\u00a0: " if not k.endswith("?") else " "}{t(v)}</li>' for k, v in r['astuces'])
     questions = '\n'.join(f'        <details><summary>{t(q)}</summary><p>{t(rep)}</p></details>' for q, rep in r['faq'])
-    ages = ''.join(f'<button type="button" data-age-choix="{n}" aria-pressed="false">{n}&nbsp;ans</button>' for n in range(4, 11))
     titre_app = r['app']['titre'] if r['app'] else None
     if titre_app:
         fin_titre = 'Cuisinez-la avec Gari'
@@ -344,7 +338,6 @@ def page_recette(r, toutes):
     {fil_html}
     <header class="r-tete">
       <div class="r-titre">
-        <p class="tag"><span class="dot"></span>Dès 4 ans · en double consigne</p>
         <h1 class="h1 r-h1">{t(r["h1"])}</h1>
         <p class="lead">{t(r["chapo"])}</p>
         <dl class="r-meta">{meta_html}</dl>
@@ -361,6 +354,7 @@ def page_recette(r, toutes):
           <ul>
 {ingr}
           </ul>
+          <p class="ingr-appli">Dans l’appli, ces ingrédients s’ajoutent à votre liste de courses en un geste.</p>
         </section>
       {carte_app(r, "appHaut")}
       </aside>
@@ -369,11 +363,7 @@ def page_recette(r, toutes):
         <section class="duo" aria-labelledby="duo-titre">
           <h2 id="duo-titre">La recette en duo, étape par étape</h2>
           <p class="duo-regle">À chaque étape, l’enfant a sa consigne et l’adulte a la sienne. Le feu, le four et les lames sont pour l’adulte ; le couteau à bout rond s’utilise avec lui.</p>
-          <div class="age" data-age>
-            <p class="age-q" id="age-q">Quel âge a votre enfant&nbsp;?</p>
-            <div class="age-choix" role="group" aria-labelledby="age-q">{ages}</div>
-            <p class="age-bilan" aria-live="polite" data-bilan>Choisissez son âge&nbsp;: les gestes qu’il ne peut pas encore faire passent en «&nbsp;Tu regardes&nbsp;», comme dans l’appli.</p>
-          </div>
+          <p class="duo-appli">Dans l’appli, les étapes suivent son âge. Vous l’indiquez une fois, et un geste trop tôt pour lui devient «&nbsp;Tu regardes&nbsp;»&nbsp;: vous le faites, il observe. Ici, chaque étape dit simplement à partir de quel âge.</p>
           <ol class="r-etapes">
 {etapes}
           </ol>
@@ -459,7 +449,6 @@ def page_liste(toutes):
   <div class="wrap">
     {fil_html}
     <header class="l-tete">
-      <p class="tag"><span class="dot"></span>Dès 4 ans · en double consigne</p>
       <h1 class="h1">Recettes faciles à faire avec son enfant</h1>
       <p class="lead">Dix recettes parmi les plus cherchées en France, écrites pour cuisiner à deux&nbsp;: à chaque étape, ce que fait l’enfant et ce que fait l’adulte. Les gestes suivent son âge, et le feu, le four et les lames restent à vous.</p>
     </header>
