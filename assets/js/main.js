@@ -27,28 +27,13 @@ const T={
     noVoice:'Voice not available here',bravo:'Well done! The giant cookie is ready.',
     hello:'Hi, I’m Gari!',hop:'Hop!',giggle:'Hee hee, that tickles!',boing:'Boing!'}
 }[LANG];
-// Sélecteur FR / EN : le choix est retenu et passe avant la langue du navigateur (voir la barre de langue plus bas).
+// Sélecteur FR / EN : on change de page en gardant l'endroit où l'on était (#ancre). Pas de barre qui propose
+// l'autre langue (POP-366), pas de redirection (POP-190).
 document.addEventListener('click',e=>{
   const a=e.target.closest('[data-lang]');if(!a)return;
-  try{localStorage.setItem('popote-lang',a.dataset.lang)}catch(_){}
   e.preventDefault();location.href=a.href+location.hash;
 });
 
-// Barre de langue (POP-190) : pas de redirection, que Google déconseille. Si la langue retenue, sinon celle du
-// navigateur, n'est pas celle de la page, on propose l'autre version. Fermer la barre retient la langue de la page.
-(()=>{
-  const bar=$('#langbar');if(!bar)return;
-  let c=null;try{c=localStorage.getItem('popote-lang')}catch(_){}
-  const b=((navigator.languages&&navigator.languages[0])||navigator.language||'fr').toLowerCase();
-  if((c||(b.indexOf('fr')===0?'fr':'en'))===LANG)return;
-  const root=document.documentElement;
-  const place=()=>root.classList.toggle('langbar-on',!bar.hidden&&scrollY<bar.offsetHeight);
-  bar.hidden=false;place();addEventListener('scroll',place,{passive:true});
-  bar.querySelector('.langbar-close').addEventListener('click',()=>{
-    try{localStorage.setItem('popote-lang',LANG)}catch(_){}
-    bar.hidden=true;place();
-  });
-})();
 
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
