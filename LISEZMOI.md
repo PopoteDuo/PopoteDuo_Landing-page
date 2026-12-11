@@ -126,9 +126,8 @@ Tous les textes sont dans `index.html`, sauf ceux qui changent pendant l'utilisa
 
 Le site existe en français (`/`) et en anglais (`/en`). Le sélecteur FR / EN est dans la barre de navigation.
 
-- **Au premier passage**, la page suit la langue du navigateur : un navigateur en français reste sur `/`, tous les autres vont sur `/en`.
-- **Ensuite, le choix fait avec le sélecteur l'emporte** : il est retenu dans le navigateur du visiteur, et la page le respecte aux visites suivantes.
-- Les robots des moteurs de recherche et des réseaux sociaux ne sont jamais redirigés : chacun voit la page demandée, et les liens `hreflang` leur indiquent l'autre langue.
+- Chacun voit la page demandée : pas de redirection selon la langue du navigateur (POP-190), et plus de barre qui propose l'autre langue en haut de la page (POP-366). Le visiteur change de langue avec le sélecteur, qui garde l'endroit de la page où il était.
+- Les liens `hreflang` indiquent l'autre langue aux moteurs de recherche.
 
 **Pour modifier un texte**, changer d'abord la version française dans `index.html`, puis sa traduction dans `outils/version-anglaise.py` (chaque paire : le français à gauche, l'anglais à droite), et relancer :
 
@@ -145,6 +144,8 @@ Les images de partage (`og-image.png`, `og-image-en.png`) reprennent le haut de 
 La démo du cookie géant vient de la fiche de l'équipe (Notion, carte « Landing page »). La section des recettes a été retirée le 20 novembre 2026 : elle pourra revenir quand les recettes auront leurs propres visuels.
 
 **Illustrations** : Gari, les icônes, la carotte et les écrans de l'appli viennent de la DA de l'appli. Les écrans (`assets/img/appli/`) sont des captures des maquettes, en français.
+
+**Favicon** : celle de l'appli (Gari), reprise de `apps/web/public` du dépôt de l'appli (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`) : la même icône partout sur popoteduo.app (POP-366). Si elle change dans l'appli, recopier les trois fichiers ici, et monter le `?v=` de leurs liens.
 
 **Photo** : la photo de la mère et sa fille en cuisine (`famille-cuisine.webp`, Vitaly Gariev, licence Unsplash), en attendant les photos des familles testeuses.
 
