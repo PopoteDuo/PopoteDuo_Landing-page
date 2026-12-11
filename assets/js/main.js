@@ -304,6 +304,8 @@ if(!RM&&'IntersectionObserver' in window){
 })();
 
 /* ---------- Démo du mode cuisine ---------- */
+// Seulement sur l'accueil : les pages recettes (POP-368) chargent ce fichier sans la démo.
+if(!$('#tabScreen'))return;
 // L'écran d'une étape, comme dans l'appli (POP-197) : les vraies étapes du « Cookie géant au chocolat »
 // publié dans Sanity, telles que l'app les montre à Léo (il sait peser, mélanger et verser) et à Maman.
 // Les dessins des étapes sont ceux de l'app (GestureIcon et StepIconArt de apps/web, rendus en SVG).
