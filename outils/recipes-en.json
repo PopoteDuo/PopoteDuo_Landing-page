@@ -1,0 +1,1027 @@
+{
+ "_readme": "Les 10 recettes en anglais (Royaume-Uni). Seulement les textes : la photo, les temps, les rôles, les gestes et le lien vers l'appli viennent de recettes.json (clé « fr » = l'adresse française). Même nombre d'étapes, d'astuces, de questions et de goûts que le français. Modifier ici, puis relancer : python3 outils/recettes.py.",
+ "recipes": [
+  {
+   "fr": "pate-a-crepe-facile",
+   "slug": "easy-crepe-recipe-for-kids",
+   "court": "Crêpes",
+   "h1": "Easy crêpe recipe to make with your child",
+   "title": "Easy crêpe recipe to make with kids | Popote Duo",
+   "description": "An easy, reliable crêpe batter to make with your child from age 4. They crack the eggs and whisk, you handle the hot pan. Ready in 20 minutes.",
+   "chapo": "A good first recipe to cook together.",
+   "intro": "Crêpes are the thin pancakes of Pancake Day, and one of the simplest recipes to make with a child. Your child pours the flour, cracks the eggs, measures the milk and whisks the batter. You stay on the pan. In 20 minutes you have around 15 homemade crêpes, sweet or savoury, for an after-school snack, Pancake Day or dinner.",
+   "alt": "A stack of folded homemade crêpes on a plate",
+   "duree": "20 min + 30 min rest (optional) + cooking",
+   "quantite": "15 crêpes",
+   "categorie": "Sweet",
+   "allergenes": "gluten, egg, milk",
+   "keywords": [
+    "easy crepe recipe",
+    "crepe batter recipe",
+    "pancake day recipes for kids",
+    "Shrove Tuesday pancakes",
+    "thin pancakes recipe",
+    "ham and cheese crepes",
+    "cooking with kids"
+   ],
+   "ingredients": [
+    "250 g plain flour",
+    "4 eggs",
+    "500 ml milk",
+    "2 tbsp sugar",
+    "1 pinch of salt",
+    "50 g butter",
+    "To fill: jam, chocolate spread or sugar"
+   ],
+   "etapes": [
+    {
+     "titre": "Get the bowl ready",
+     "kid": "Pour the flour, sugar and salt into the big bowl.",
+     "adult": "Weigh the flour and sugar, then hand the bowls to your child."
+    },
+    {
+     "titre": "Crack the eggs",
+     "kid": "Crack the 4 eggs into a bowl, one at a time.",
+     "adult": "Hold the bowl and fish out any bits of shell."
+    },
+    {
+     "titre": "Measure the milk",
+     "kid": "Fill the measuring jug with milk up to the line.",
+     "adult": "Show them the 500 ml line, or mark it with a felt-tip pen."
+    },
+    {
+     "titre": "Whisk the batter",
+     "kid": "Add the eggs, then the milk a little at a time, whisking as you go.",
+     "adult": "Melt the butter in the microwave and pour it into the batter."
+    },
+    {
+     "titre": "Cook the crêpes",
+     "kid": "Put the plates and the fillings out on the table.",
+     "adult": "Cook each crêpe in a hot, oiled frying pan, 1 minute per side.",
+     "minuteur": "1 min"
+    },
+    {
+     "titre": "Fill your crêpe",
+     "kid": "Spread the jam on your crêpe with the back of the spoon.",
+     "adult": "Check the crêpe has cooled a little before handing it over."
+    }
+   ],
+   "astuces": [
+    [
+     "No-rest crêpe batter",
+     "you can cook it straight away; 30 minutes' rest just makes it a little softer."
+    ],
+    [
+     "Lumpy batter?",
+     "Pour the milk in gradually while whisking, or blitz the batter in a blender."
+    ],
+    [
+     "Ham and cheese crêpes in the pan",
+     "fill the crêpe while it is still in the pan, fold it and let it melt for 1 minute."
+    ],
+    [
+     "Apple crêpes",
+     "fry thin apple slices in butter and sugar until golden, then use them as a filling."
+    ]
+   ],
+   "faq": [
+    [
+     "Does crêpe batter need to rest?",
+     "No, you can cook it straight away. Resting it for 30 minutes to 1 hour makes it softer and easier to spread in the pan."
+    ],
+    [
+     "How many crêpes does 250 g of flour make?",
+     "About 15 medium crêpes, enough for 4 people."
+    ],
+    [
+     "What age can children make crêpes?",
+     "From age 4 they can pour, crack the eggs and spread the filling. The cooking stays with the adult."
+    ]
+   ],
+   "gouts": [
+    "Egg"
+   ]
+  },
+  {
+   "fr": "cookies-moelleux-chocolat",
+   "slug": "chocolate-chip-cookies-with-kids",
+   "court": "Cookies",
+   "h1": "Soft chocolate chip cookies: an easy recipe to make with kids",
+   "title": "Soft chocolate chip cookies to make with kids | Popote Duo",
+   "description": "Soft chocolate chip cookies, golden outside and gooey in the middle. An easy recipe to bake with your child, ready in 30 minutes.",
+   "chapo": "Soft in the middle, golden at the edges. The after-school snack children ask for.",
+   "intro": "A soft chocolate chip cookie recipe to bake with your child. They weigh the sugar, mash the butter, crack the egg and roll the dough into balls. You look after the oven. The secret to soft cookies is to take them out while the middle is still soft. They firm up as they cool and stay soft for several days.",
+   "alt": "A giant chocolate chip cookie cut into slices",
+   "duree": "15 min + 11 min baking",
+   "quantite": "12 cookies",
+   "categorie": "Sweet",
+   "allergenes": "gluten, egg, milk (and soya, depending on the chocolate)",
+   "keywords": [
+    "soft chocolate chip cookies",
+    "chewy cookie recipe",
+    "easy cookie recipe for kids",
+    "chocolate chip cookies uk",
+    "baking with kids",
+    "easy baking for kids",
+    "after school snack ideas"
+   ],
+   "ingredients": [
+    "110 g soft butter",
+    "150 g sugar (half light brown, half white)",
+    "1 egg",
+    "200 g plain flour",
+    "½ sachet baking powder (about 5 g)",
+    "1 pinch of salt",
+    "150 g chocolate chips"
+   ],
+   "etapes": [
+    {
+     "titre": "Weigh the sugar",
+     "kid": "Weigh the sugar on the scales until it says 150 g.",
+     "adult": "Take the butter out of the fridge 1 hour before and preheat the oven to 180°C (160°C fan)."
+    },
+    {
+     "titre": "Mash the butter",
+     "kid": "Mash the soft butter and the sugar together with the wooden spoon.",
+     "adult": "Hold the bowl so it doesn't slide."
+    },
+    {
+     "titre": "Crack the egg",
+     "kid": "Crack the egg into the bowl and mix well.",
+     "adult": "Fish out any bits of shell."
+    },
+    {
+     "titre": "Add the flour and chocolate chips",
+     "kid": "Pour in the flour, the baking powder, then the chocolate chips. Mix with your clean hands.",
+     "adult": "Measure the baking powder and salt for them."
+    },
+    {
+     "titre": "Roll the balls",
+     "kid": "Make 12 balls the size of ping-pong balls on the tray.",
+     "adult": "Line the tray with baking paper and space the balls out: they spread."
+    },
+    {
+     "titre": "Into the oven",
+     "kid": "Look through the oven door: the cookies are spreading!",
+     "adult": "Bake for 10 to 12 minutes: golden edges, middle still soft. Leave them to firm up on the tray for 10 minutes.",
+     "minuteur": "11 min"
+    }
+   ],
+   "astuces": [
+    [
+     "Thick, soft cookies",
+     "chill the balls in the fridge for 30 minutes before baking, so they spread less."
+    ],
+    [
+     "Three chocolates",
+     "swap half the chips for chunks of milk or white chocolate."
+    ],
+    [
+     "Storing",
+     "4 days in a tin, with a slice of bread to keep them soft."
+    ]
+   ],
+   "faq": [
+    [
+     "How do you make cookies soft?",
+     "Take them out of the oven when the edges are golden but the middle is still pale and soft. They finish cooking on the tray."
+    ],
+    [
+     "Why do my cookies spread too much?",
+     "The butter was too warm or melted. Use soft butter, not melted, and chill the dough before baking."
+    ],
+    [
+     "Can you make cookies without egg?",
+     "Yes. Swap the egg for 50 g of apple purée. The cookies will be slightly softer."
+    ]
+   ],
+   "gouts": [
+    "Egg"
+   ]
+  },
+  {
+   "fr": "pancakes-moelleux-faciles",
+   "slug": "fluffy-american-pancakes-with-kids",
+   "court": "Pancakes",
+   "h1": "Easy fluffy pancakes with strawberries or banana",
+   "title": "Fluffy American pancakes to make with kids | Popote Duo",
+   "description": "Thick, fluffy American-style pancakes that are easy to make with your child. Serve them with strawberries or banana. Ready in 25 minutes.",
+   "chapo": "Thick and soft, made for stacking. A Sunday breakfast to cook together.",
+   "intro": "These thick, fluffy American-style pancakes take 25 minutes to make with your child. They pour the flour, crack the eggs, measure the milk, whisk the batter and wash the strawberries. You handle the frying pan. A quick, easy pancake recipe for a Sunday breakfast or a family brunch.",
+   "alt": "A stack of pancakes topped with banana slices and blueberries",
+   "duree": "15 min + cooking",
+   "quantite": "12 pancakes",
+   "categorie": "Sweet",
+   "allergenes": "gluten, egg, milk",
+   "keywords": [
+    "fluffy pancakes recipe",
+    "american pancakes recipe",
+    "easy pancake recipe for kids",
+    "banana pancakes",
+    "pancakes with strawberries",
+    "pancake day ideas",
+    "kids breakfast ideas",
+    "family brunch ideas"
+   ],
+   "ingredients": [
+    "250 g plain flour",
+    "1 sachet baking powder (about 11 g)",
+    "2 tbsp sugar",
+    "1 pinch of salt",
+    "2 eggs",
+    "300 ml milk",
+    "40 g butter",
+    "To serve: 200 g strawberries, maple syrup or honey"
+   ],
+   "etapes": [
+    {
+     "titre": "Mix the dry ingredients",
+     "kid": "Pour the flour, baking powder, sugar and salt into the bowl.",
+     "adult": "Weigh the flour and measure the baking powder beforehand."
+    },
+    {
+     "titre": "Crack the eggs",
+     "kid": "Crack the 2 eggs into a bowl.",
+     "adult": "Hold the bowl and pick out any bits of shell."
+    },
+    {
+     "titre": "Measure the milk",
+     "kid": "Fill the measuring jug with milk up to 300 ml.",
+     "adult": "Melt the butter in the microwave in the meantime."
+    },
+    {
+     "titre": "Whisk the batter",
+     "kid": "Pour in the eggs, milk and butter. Whisk until you can't see any lumps.",
+     "adult": "Add the melted butter warm, not hot."
+    },
+    {
+     "titre": "Wash the strawberries",
+     "kid": "Wash the strawberries under cold water, then pat them dry gently.",
+     "adult": "Pull the green stalks off the strawberries."
+    },
+    {
+     "titre": "Cut the strawberries",
+     "kid": "Cut the strawberries into pieces with your round-tipped knife.",
+     "adult": "Stay next to them and show them how to hold the strawberry flat."
+    },
+    {
+     "titre": "Cook the pancakes",
+     "kid": "Put the plates and the syrup out on the table.",
+     "adult": "Pour a small ladleful into the hot pan. Flip it when bubbles appear, after about 2 minutes per side.",
+     "minuteur": "2 min"
+    }
+   ],
+   "astuces": [
+    [
+     "Extra fluffy pancakes",
+     "separate the eggs, whisk the whites until stiff and fold them in at the end, without overmixing."
+    ],
+    [
+     "Banana pancakes",
+     "mash a ripe banana into the batter and halve the sugar."
+    ],
+    [
+     "They freeze well",
+     "reheat them in the toaster for 1 minute."
+    ]
+   ],
+   "faq": [
+    [
+     "What's the difference between a pancake and a crêpe?",
+     "Pancake batter has baking powder and less milk, so it rises and makes thick, soft pancakes."
+    ],
+    [
+     "How do you know when to flip a pancake?",
+     "When bubbles appear on the surface and the edges set, after about 2 minutes."
+    ],
+    [
+     "Can you make the batter the night before?",
+     "Yes, covered in the fridge. Stir it gently before cooking."
+    ]
+   ],
+   "gouts": [
+    "Egg",
+    "Strawberry"
+   ]
+  },
+  {
+   "fr": "pate-a-pizza-maison",
+   "slug": "homemade-pizza-dough-with-kids",
+   "court": "Homemade pizza",
+   "h1": "Homemade pizza dough and an easy pizza to make with kids",
+   "title": "Easy homemade pizza dough with kids | Popote Duo",
+   "description": "An easy homemade pizza dough to knead with your child, then the toppings and the right oven time for a crisp base. Ready in 1 hr 45 min.",
+   "chapo": "Kneading the dough by hand is children's favourite part.",
+   "intro": "Homemade pizza dough is flour, water, yeast and a pair of hands to knead it: your child's. They pour the flour, knead the dough, roll it out, spread the tomato sauce and add the toppings. You handle the oven. Here is an easy homemade pizza recipe, with the right baking time for a crisp base.",
+   "alt": "Mini homemade pizzas topped with tomato, mozzarella and vegetables",
+   "duree": "30 min + 1 hr rising + 15 min baking",
+   "quantite": "2 pizzas (serves 4)",
+   "categorie": "Savoury",
+   "allergenes": "gluten, milk",
+   "keywords": [
+    "homemade pizza dough",
+    "easy pizza dough recipe",
+    "homemade pizza recipe",
+    "how long to cook homemade pizza",
+    "making pizza with kids",
+    "kids dinner ideas",
+    "family dinner ideas"
+   ],
+   "ingredients": [
+    "250 g plain flour",
+    "1 sachet dried yeast (5 g)",
+    "150 ml lukewarm water",
+    "1 tbsp olive oil",
+    "½ tsp salt",
+    "200 ml tomato sauce (passata)",
+    "1 ball of mozzarella (125 g)",
+    "4 slices of ham or 6 mushrooms",
+    "1 pinch of oregano"
+   ],
+   "etapes": [
+    {
+     "titre": "Make the dough",
+     "kid": "Pour the flour and salt into the bowl.",
+     "adult": "Stir the yeast into the lukewarm water: warm to the touch, never hot."
+    },
+    {
+     "titre": "Knead",
+     "kid": "Add the water and oil, then knead the dough with your hands.",
+     "adult": "Start the 5-minute timer, then cover the ball of dough with a tea towel for 1 hour.",
+     "minuteur": "5 min"
+    },
+    {
+     "titre": "Roll out the dough",
+     "kid": "Roll out the dough with the rolling pin, from the middle to the edges.",
+     "adult": "Preheat the oven to 240°C fan and flour the worktop."
+    },
+    {
+     "titre": "Spread the sauce",
+     "kid": "Spread the tomato sauce with the back of the spoon.",
+     "adult": "Leave a 1 cm border without sauce."
+    },
+    {
+     "titre": "Cut the toppings",
+     "kid": "Cut the ham and mozzarella with your round-tipped knife.",
+     "adult": "Cut the mushrooms yourself if you are using them."
+    },
+    {
+     "titre": "Add the toppings",
+     "kid": "Spread the toppings all over, then add a pinch of oregano.",
+     "adult": "Slide the pizza onto the oiled baking tray."
+    },
+    {
+     "titre": "Bake the pizza",
+     "kid": "Lay the table and choose the plates.",
+     "adult": "Bake for 12 to 15 minutes, until the edges are golden.",
+     "minuteur": "13 min"
+    }
+   ],
+   "astuces": [
+    [
+     "Baking time for homemade pizza",
+     "12 to 15 minutes at 240°C fan, on the middle shelf."
+    ],
+    [
+     "Quick pizza dough",
+     "skip the rising time, roll it out thinner and bake it 2 minutes longer."
+    ],
+    [
+     "Crispier base",
+     "heat the empty tray in the oven before sliding the pizza onto it."
+    ]
+   ],
+   "faq": [
+    [
+     "How long should pizza dough rise?",
+     "1 hour somewhere warm: it should double in size. 24 hours in the fridge makes it even better."
+    ],
+    [
+     "What temperature should you bake homemade pizza at?",
+     "As hot as your oven goes: 240 to 250°C, ideally on the fan setting."
+    ],
+    [
+     "What toppings work on a pizza for kids?",
+     "Tomato sauce, mozzarella and ham to start with. Mushrooms or peppers are easier to try in small pieces."
+    ]
+   ],
+   "gouts": [
+    "Tomato",
+    "Cheese",
+    "Mushrooms"
+   ]
+  },
+  {
+   "fr": "gateau-au-chocolat-moelleux",
+   "slug": "easy-chocolate-cake-with-kids",
+   "court": "Chocolate cake",
+   "h1": "Easy, moist chocolate cake to make with your child",
+   "title": "Easy chocolate cake to make with kids | Popote Duo",
+   "description": "A moist, gooey chocolate cake with just 5 ingredients. An easy recipe to bake with your child for an after-school treat or a birthday.",
+   "chapo": "The birthday cake you bake together, four hands in the bowl.",
+   "intro": "This moist, gooey chocolate cake needs just 5 ingredients. Your child breaks up the chocolate, weighs the sugar, cracks the eggs, whisks and fills the tin. You handle the microwave and the oven. It's a birthday classic, and one of the easiest cakes to bake with a child.",
+   "alt": "A gooey chocolate cake with a slice cut beside it",
+   "duree": "20 min + 25 min baking",
+   "quantite": "8 slices (22 cm tin)",
+   "categorie": "Sweet",
+   "allergenes": "gluten, egg, milk (and soya, depending on the chocolate)",
+   "keywords": [
+    "easy chocolate cake recipe",
+    "moist chocolate cake",
+    "gooey chocolate cake",
+    "5 ingredient chocolate cake",
+    "kids birthday cake recipe",
+    "baking with kids",
+    "easy cake recipes for kids"
+   ],
+   "ingredients": [
+    "200 g dark cooking chocolate",
+    "150 g butter",
+    "150 g sugar",
+    "4 eggs",
+    "60 g plain flour",
+    "A little butter for the tin"
+   ],
+   "etapes": [
+    {
+     "titre": "Melt the chocolate",
+     "kid": "Break the bar into small squares into the bowl.",
+     "adult": "Melt the chocolate and butter in the microwave, 30 seconds at a time, stirring in between."
+    },
+    {
+     "titre": "Weigh the sugar",
+     "kid": "Weigh 150 g of sugar on the scales.",
+     "adult": "Preheat the oven to 180°C (160°C fan) and butter the tin."
+    },
+    {
+     "titre": "Crack the eggs",
+     "kid": "Crack the 4 eggs into the big bowl, one at a time.",
+     "adult": "Pick out any bits of shell."
+    },
+    {
+     "titre": "Whisk",
+     "kid": "Add the sugar and whisk until it is frothy.",
+     "adult": "Take over if their arm gets tired."
+    },
+    {
+     "titre": "Mix",
+     "kid": "Pour in the melted chocolate, then the flour. Mix gently.",
+     "adult": "Check the chocolate has cooled a little before handing it over."
+    },
+    {
+     "titre": "Fill the tin",
+     "kid": "Pour the mixture into the tin and smooth it with the spatula.",
+     "adult": "Hold the bowl with them."
+    },
+    {
+     "titre": "Bake the cake",
+     "kid": "Put the utensils in the sink and wipe the worktop.",
+     "adult": "Bake for 20 to 25 minutes. A knife should come out slightly moist.",
+     "minuteur": "22 min"
+    }
+   ],
+   "astuces": [
+    [
+     "Gooier",
+     "take it out after 20 minutes; the knife should come out moist."
+    ],
+    [
+     "Lighter chocolate cake",
+     "swap 50 g of the butter for a pot of plain yoghurt."
+    ],
+    [
+     "For a birthday",
+     "double the quantities in a 28 cm tin and add 5 minutes to the baking time."
+    ]
+   ],
+   "faq": [
+    [
+     "How do you know when a chocolate cake is done?",
+     "Push a knife into the centre. It should come out slightly moist for a gooey cake, and dry for a firmer, springy one."
+    ],
+    [
+     "Which chocolate should you use?",
+     "Dark cooking chocolate with around 50 to 60% cocoa. It melts well and children like it."
+    ],
+    [
+     "Can you make it the day before?",
+     "Yes, it's even better the next day, covered, at room temperature."
+    ]
+   ],
+   "gouts": [
+    "Egg"
+   ]
+  },
+  {
+   "fr": "pate-a-gaufre-facile",
+   "slug": "easy-waffle-recipe-for-kids",
+   "court": "Waffles",
+   "h1": "Easy waffle recipe for kids, with no resting time",
+   "title": "Easy waffle recipe with kids, no resting | Popote Duo",
+   "description": "An easy waffle recipe with no resting time: crisp outside, fluffy inside. Make it with your child and top with banana or icing sugar.",
+   "chapo": "Crisp on the outside, fluffy on the inside.",
+   "intro": "An easy waffle batter with no resting time, so it goes straight into the waffle maker. Handy for a last-minute after-school snack with your child. They pour, crack the eggs, measure the milk, whisk and decorate; you look after the waffle maker. Homemade waffles, crisp outside and fluffy inside, just like grandma used to make.",
+   "alt": "Homemade waffles dusted with icing sugar and topped with banana slices, next to the waffle maker",
+   "duree": "20 min + cooking in the waffle maker",
+   "quantite": "10 waffles",
+   "categorie": "Sweet",
+   "allergenes": "gluten, egg, milk",
+   "keywords": [
+    "easy waffle recipe",
+    "waffle recipe for kids",
+    "homemade waffles",
+    "waffle batter no resting",
+    "waffle recipe with baking powder",
+    "banana waffles",
+    "making waffles with kids",
+    "after school snack ideas for kids"
+   ],
+   "ingredients": [
+    "250 g plain flour",
+    "½ sachet of baking powder (about 5 g)",
+    "2 tablespoons of sugar",
+    "1 sachet of vanilla sugar",
+    "1 pinch of salt",
+    "3 eggs",
+    "500 ml milk",
+    "80 g butter",
+    "To serve: 2 bananas, icing sugar"
+   ],
+   "etapes": [
+    {
+     "titre": "Mix the dry ingredients",
+     "kid": "Pour the flour, baking powder, sugars and salt into the bowl.",
+     "adult": "Weigh the flour and measure the baking powder beforehand."
+    },
+    {
+     "titre": "Crack the eggs",
+     "kid": "Crack the 3 eggs into the middle of the flour.",
+     "adult": "Melt the butter in the microwave."
+    },
+    {
+     "titre": "Measure the milk",
+     "kid": "Fill the measuring jug with milk up to the 500 ml line.",
+     "adult": "Heat up the waffle maker."
+    },
+    {
+     "titre": "Whisk the batter",
+     "kid": "Pour in the milk a little at a time while you whisk, then the butter.",
+     "adult": "Pour in the melted butter, once lukewarm, while they whisk."
+    },
+    {
+     "titre": "Cook the waffles",
+     "kid": "Peel the bananas with your fingers.",
+     "adult": "Fill the waffle maker and close it. Allow 3 to 4 minutes per waffle. Keep your child away from the hot plates.",
+     "minuteur": "4 min"
+    },
+    {
+     "titre": "Slice the banana",
+     "kid": "Cut the banana into rounds with your round-ended knife.",
+     "adult": "Show them how to lay the banana flat."
+    },
+    {
+     "titre": "Decorate",
+     "kid": "Put the banana slices on your waffle, then dust it with icing sugar.",
+     "adult": "Check the waffle has cooled a little."
+    }
+   ],
+   "astuces": [
+    [
+     "Crispier waffles",
+     "swap 100 ml of the milk for sparkling water."
+    ],
+    [
+     "Liège or Brussels waffle?",
+     "This is a simple homemade waffle, somewhere between the two: light, with no yeasted dough."
+    ],
+    [
+     "Waffles freeze well",
+     "pop them in the toaster for 2 minutes to make them crisp again."
+    ]
+   ],
+   "faq": [
+    [
+     "Does waffle batter need to rest?",
+     "Not this one. It uses baking powder, so you can cook it straight away."
+    ],
+    [
+     "How long do you cook a waffle for?",
+     "3 to 4 minutes in a very hot waffle maker, until it stops steaming."
+    ],
+    [
+     "My waffles stick. What can I do?",
+     "Lightly brush the plates with oil before the first waffle, and wait until the waffle maker is very hot."
+    ]
+   ],
+   "gouts": [
+    "Egg",
+    "Banana"
+   ]
+  },
+  {
+   "fr": "madeleines-moelleuses",
+   "slug": "easy-madeleine-recipe-for-kids",
+   "court": "Madeleines",
+   "h1": "Soft lemon madeleines, an easy recipe to make with kids",
+   "title": "Soft lemon madeleines to make with kids | Popote Duo",
+   "description": "Soft lemon madeleines with their little hump. Easy to make with your child: they crack the eggs, whisk, zest the lemon and fill the tin.",
+   "chapo": "With their hump, they always get a reaction when they come out of the oven.",
+   "intro": "A recipe for soft lemon madeleines, with the hump that little bakers are so proud of. Your child cracks the eggs, whisks, zests the lemon and fills the tin; you handle the melted butter and the oven. An easy madeleine recipe with one secret: an hour in the fridge before baking.",
+   "alt": "Golden madeleines with their hump, next to half a lemon",
+   "duree": "20 min + 1 hr in the fridge + 10 min baking",
+   "quantite": "20 madeleines",
+   "categorie": "Sweet",
+   "allergenes": "gluten, egg, milk",
+   "keywords": [
+    "madeleine recipe",
+    "easy madeleines",
+    "lemon madeleines",
+    "chocolate madeleines",
+    "how to get a hump on madeleines",
+    "homemade madeleines",
+    "baking with kids",
+    "french cakes to make with kids"
+   ],
+   "ingredients": [
+    "2 eggs",
+    "100 g caster sugar",
+    "100 g plain flour",
+    "½ sachet of baking powder (about 5 g)",
+    "100 g butter",
+    "1 unwaxed lemon"
+   ],
+   "etapes": [
+    {
+     "titre": "Crack the eggs",
+     "kid": "Crack the 2 eggs into the bowl.",
+     "adult": "Pick out any bits of shell."
+    },
+    {
+     "titre": "Whisk",
+     "kid": "Add the sugar and whisk until it goes foamy.",
+     "adult": "Start a 3-minute timer.",
+     "minuteur": "3 min"
+    },
+    {
+     "titre": "Zest the lemon",
+     "kid": "Grate the yellow skin of the lemon over the bowl.",
+     "adult": "Hold the grater and stop them before they get near their fingers."
+    },
+    {
+     "titre": "Add the flour",
+     "kid": "Tip in the flour and baking powder, then stir gently.",
+     "adult": "Melt the butter in the microwave and pour it in once lukewarm."
+    },
+    {
+     "titre": "Let it rest",
+     "kid": "Wash the spoons while the batter rests.",
+     "adult": "Cover the batter and put it in the fridge for 1 hour: that's the secret to the hump.",
+     "minuteur": "1 hr"
+    },
+    {
+     "titre": "Fill the tin",
+     "kid": "Fill each mould three-quarters full using two spoons.",
+     "adult": "Butter the moulds and preheat the oven to 200 °C."
+    },
+    {
+     "titre": "Bake",
+     "kid": "Watch the humps rise through the oven door!",
+     "adult": "Bake for 8 to 10 minutes, until the edges are golden.",
+     "minuteur": "9 min"
+    }
+   ],
+   "astuces": [
+    [
+     "The secret to the hump",
+     "very cold batter in a very hot oven."
+    ],
+    [
+     "Chocolate madeleines",
+     "swap 20 g of the flour for 20 g of cocoa, or hide a chocolate chip in the middle of each mould."
+    ],
+    [
+     "Storing",
+     "they keep for 3 days in an airtight tin."
+    ]
+   ],
+   "faq": [
+    [
+     "How do you get a hump on madeleines?",
+     "Leave the batter in the fridge for at least 1 hour, then bake it in an oven preheated to 200 °C."
+    ],
+    [
+     "Do I need a special tin?",
+     "A madeleine tin gives them their shell shape, but a mini muffin tin works too."
+    ],
+    [
+     "How do I keep them soft?",
+     "Let them cool, then put them in a closed tin as soon as they are cold."
+    ]
+   ],
+   "gouts": [
+    "Egg"
+   ]
+  },
+  {
+   "fr": "sables-de-noel-faciles",
+   "slug": "christmas-biscuits-with-kids",
+   "court": "Christmas biscuits",
+   "h1": "Easy Christmas biscuits to cut out with kids",
+   "title": "Easy Christmas biscuits to make with kids | Popote Duo",
+   "description": "Easy Christmas shortbread biscuits, like grandma used to make. Your child rubs in the butter, rolls out the dough and cuts out the shapes.",
+   "chapo": "Stars, hearts, Christmas trees: a dough you roll out and cut yourself.",
+   "intro": "An easy recipe for Christmas shortbread biscuits, like the ones grandma used to make. Your child weighs the flour, rubs in the butter with their fingertips, rolls out the dough and cuts out stars, trees and hearts; you handle the oven. A Christmas activity with the kids that ends in biscuits to give as presents.",
+   "alt": "Star and heart shaped biscuits on a baking tray",
+   "duree": "30 min + 30 min in the fridge + 12 min baking",
+   "quantite": "25 biscuits",
+   "categorie": "Sweet",
+   "allergenes": "gluten, egg, milk",
+   "keywords": [
+    "christmas biscuits to make with kids",
+    "easy christmas biscuits",
+    "christmas cut out biscuits",
+    "christmas shortbread biscuits",
+    "french christmas biscuits",
+    "christmas baking with kids",
+    "christmas activities for kids",
+    "biscuits to hang on the christmas tree"
+   ],
+   "ingredients": [
+    "250 g plain flour",
+    "125 g soft butter",
+    "100 g caster sugar",
+    "1 sachet of vanilla sugar",
+    "1 egg",
+    "1 pinch of salt"
+   ],
+   "etapes": [
+    {
+     "titre": "Weigh the flour",
+     "kid": "Weigh 250 g of flour on the scales.",
+     "adult": "Take the butter out 1 hour before so it's soft."
+    },
+    {
+     "titre": "Rub in the butter",
+     "kid": "Rub the butter and flour between your fingers until it looks like sand.",
+     "adult": "Add the sugars and the salt."
+    },
+    {
+     "titre": "Crack the egg",
+     "kid": "Crack the egg and shape the dough into a ball with your hands.",
+     "adult": "Help them if the dough sticks: a little flour is enough."
+    },
+    {
+     "titre": "Chill the dough",
+     "kid": "Get the cutters ready on the table.",
+     "adult": "Wrap the ball in cling film and put it in the fridge for 30 minutes.",
+     "minuteur": "30 min"
+    },
+    {
+     "titre": "Roll out the dough",
+     "kid": "Roll out the dough with the rolling pin, as thick as your little finger.",
+     "adult": "Flour the worktop and preheat the oven to 180 °C."
+    },
+    {
+     "titre": "Cut out the shapes",
+     "kid": "Press hard with the cutters, then put the shapes on the tray.",
+     "adult": "Gather up the scraps and roll them out again."
+    },
+    {
+     "titre": "Bake",
+     "kid": "Choose the tin to keep the biscuits in.",
+     "adult": "Bake for 10 to 12 minutes: the edges should only just turn golden.",
+     "minuteur": "11 min"
+    }
+   ],
+   "astuces": [
+    [
+     "For even biscuits",
+     "roll out the dough between two sheets of baking paper."
+    ],
+    [
+     "Decorating",
+     "a simple icing of icing sugar and lemon juice, then sprinkles."
+    ],
+    [
+     "Biscuits to hang on the tree",
+     "make a small hole with a straw before baking."
+    ]
+   ],
+   "faq": [
+    [
+     "How long do Christmas biscuits keep?",
+     "Two weeks in a metal tin with a tight lid."
+    ],
+    [
+     "Why is my biscuit dough sticky?",
+     "It's too warm. Put it back in the fridge for 15 minutes and flour the rolling pin."
+    ],
+    [
+     "Can you freeze the dough?",
+     "Yes, wrapped in cling film, for up to 2 months. Let it thaw in the fridge before rolling it out."
+    ]
+   ],
+   "gouts": [
+    "Egg"
+   ]
+  },
+  {
+   "fr": "gateau-au-yaourt-moelleux",
+   "slug": "french-yoghurt-cake-recipe-for-kids",
+   "court": "Yoghurt cake",
+   "h1": "Soft French yoghurt cake, grandma's recipe to make with kids",
+   "title": "French yoghurt cake, a first cake for kids | Popote Duo",
+   "description": "How do you make French yoghurt cake? The classic way, soft and light, with everything measured in the yoghurt pot. A first cake to bake with your child.",
+   "chapo": "Everything is measured with the yoghurt pot: the first cake a child can almost make on their own.",
+   "intro": "How do you make French yoghurt cake? The classic grandma recipe, where everything is measured with the yoghurt pot: 2 pots of sugar, 3 pots of flour, half a pot of oil. It's the first cake your child can almost make on their own: they pour, measure, crack the eggs and stir; you handle the oven. The result is a soft yoghurt cake in 50 minutes.",
+   "alt": "A golden yoghurt cake on a board, next to a bowl of yoghurt",
+   "duree": "15 min + 35 min baking",
+   "quantite": "8 slices (22 cm tin)",
+   "categorie": "Sweet",
+   "allergenes": "gluten, egg, milk",
+   "keywords": [
+    "french yoghurt cake",
+    "yoghurt pot cake",
+    "yoghurt cake recipe",
+    "easy yoghurt cake",
+    "yoghurt pot cake for kids",
+    "apple yoghurt cake",
+    "easy cake to make with kids",
+    "first cake for kids to bake"
+   ],
+   "ingredients": [
+    "1 pot of plain yoghurt (125 g): the empty pot is your measure",
+    "2 pots of caster sugar",
+    "3 pots of plain flour",
+    "½ pot of vegetable oil",
+    "3 eggs",
+    "1 sachet of baking powder (11 g)"
+   ],
+   "etapes": [
+    {
+     "titre": "Empty the yoghurt",
+     "kid": "Pour the yoghurt into the bowl, then scrape out the pot.",
+     "adult": "Preheat the oven to 180 °C and oil the tin."
+    },
+    {
+     "titre": "Measure the sugar",
+     "kid": "Fill the pot with sugar 2 times and tip it in.",
+     "adult": "Wipe the pot so the sugar doesn't stick."
+    },
+    {
+     "titre": "Crack the eggs",
+     "kid": "Crack the 3 eggs into the bowl, one at a time.",
+     "adult": "Pick out any bits of shell."
+    },
+    {
+     "titre": "Measure the flour",
+     "kid": "Fill the pot with flour 3 times, then add the baking powder.",
+     "adult": "Show them how to level the pot with the back of a knife."
+    },
+    {
+     "titre": "Mix",
+     "kid": "Pour in half a pot of oil and stir until the batter is smooth.",
+     "adult": "Pour the batter into the tin with them."
+    },
+    {
+     "titre": "Bake the cake",
+     "kid": "Wash the yoghurt pot: it worked hard!",
+     "adult": "Bake for 30 to 35 minutes. A knife pushed into the middle should come out dry.",
+     "minuteur": "35 min"
+    }
+   ],
+   "astuces": [
+    [
+     "Apple yoghurt cake",
+     "add 2 chopped apples on top before baking."
+    ],
+    [
+     "Chocolate yoghurt cake",
+     "add 100 g of chocolate chips or 2 spoonfuls of cocoa."
+    ],
+    [
+     "Less sugar",
+     "one and a half pots of sugar is enough."
+    ]
+   ],
+   "faq": [
+    [
+     "What is the recipe for French yoghurt cake?",
+     "1 plain yoghurt, 2 pots of sugar, 3 pots of flour, half a pot of oil, 3 eggs and 1 sachet of baking powder, baked for 35 minutes at 180 °C."
+    ],
+    [
+     "Can I use butter instead of oil?",
+     "Yes, use 80 g of melted butter. The cake will be a little less soft."
+    ],
+    [
+     "Which yoghurt should I use?",
+     "Plain yoghurt, or a flavoured one for a change. Greek yoghurt makes a denser cake."
+    ]
+   ],
+   "gouts": [
+    "Yoghurt",
+    "Egg"
+   ]
+  },
+  {
+   "fr": "banana-bread-facile",
+   "slug": "easy-banana-bread-recipe-for-kids",
+   "court": "Banana bread",
+   "h1": "Easy, moist banana bread to make with your child",
+   "title": "Easy banana bread recipe to make with kids | Popote Duo",
+   "description": "A moist banana bread recipe to use up overripe bananas. Easy to make with your child: they peel, mash and mix while you handle the oven.",
+   "chapo": "A good way to use up overripe bananas.",
+   "intro": "A recipe for moist banana bread, the banana cake that rescues overripe bananas. Your child peels the bananas with their fingers, mashes them with a fork, cracks the eggs and stirs; you handle the oven. It's an easy first bake: one bowl, no mixer, and the loaf keeps for days.",
+   "alt": "Banana bread cut into slices, next to ripe bananas",
+   "duree": "15 min + 50 min baking",
+   "quantite": "8 slices (loaf tin)",
+   "categorie": "Sweet",
+   "allergenes": "gluten, egg, milk",
+   "keywords": [
+    "easy banana bread recipe",
+    "banana bread recipe for kids",
+    "moist banana bread",
+    "chocolate chip banana bread",
+    "healthy banana bread",
+    "what to do with overripe bananas",
+    "baking with kids",
+    "easy bakes for kids"
+   ],
+   "ingredients": [
+    "3 very ripe bananas",
+    "2 eggs",
+    "80 g butter",
+    "100 g light brown sugar",
+    "200 g plain flour",
+    "1 sachet of baking powder (11 g)",
+    "1 pinch of salt",
+    "1 pinch of cinnamon (optional)"
+   ],
+   "etapes": [
+    {
+     "titre": "Peel the bananas",
+     "kid": "Peel the 3 bananas with your fingers.",
+     "adult": "Preheat the oven to 180 °C and butter the tin."
+    },
+    {
+     "titre": "Mash",
+     "kid": "Mash the bananas with a fork until they look like a purée.",
+     "adult": "Melt the butter in the microwave."
+    },
+    {
+     "titre": "Crack the eggs",
+     "kid": "Crack the 2 eggs onto the bananas.",
+     "adult": "Pick out any bits of shell."
+    },
+    {
+     "titre": "Add the rest",
+     "kid": "Tip in the sugar, the butter, then the flour and baking powder.",
+     "adult": "Pour in the lukewarm melted butter for them."
+    },
+    {
+     "titre": "Mix",
+     "kid": "Stir just until you can't see any flour.",
+     "adult": "Pour the batter into the tin with them."
+    },
+    {
+     "titre": "Bake",
+     "kid": "Put the peels in the compost or the bin.",
+     "adult": "Bake for 45 to 50 minutes. Cover with foil if it browns too quickly.",
+     "minuteur": "50 min"
+    }
+   ],
+   "astuces": [
+    [
+     "Chocolate chip banana bread",
+     "add 100 g of chocolate chips at the end."
+    ],
+    [
+     "Healthier banana bread",
+     "swap half the flour for blitzed oats and cut the sugar to 60 g."
+    ],
+    [
+     "Really black bananas",
+     "the riper they are, the sweeter and more flavourful the banana bread."
+    ]
+   ],
+   "faq": [
+    [
+     "Which bananas should I use for banana bread?",
+     "Very ripe ones, spotty or black: they mash easily and sweeten the cake."
+    ],
+    [
+     "How do I know when banana bread is cooked?",
+     "A knife pushed into the middle should come out dry. Cover with foil if it browns too quickly."
+    ],
+    [
+     "How long does it keep?",
+     "4 days wrapped in cling film at room temperature. You can also freeze it in slices."
+    ]
+   ],
+   "gouts": [
+    "Banana",
+    "Egg"
+   ]
+  }
+ ]
+}

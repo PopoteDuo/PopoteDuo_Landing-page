@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Fabriqué par outils/recettes.py : l'accueil (FR et EN), la page des recettes et une page par recette. -->
+<!-- Fabriqué par outils/recettes.py : l'accueil, la page des recettes et une page par recette, en français et en anglais. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <!-- L'accueil du domaine : l'appli, ouverte sans compte (POP-361, POP-362). Une seule langue, sans hreflang. -->
   <url>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/en</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue"/>
@@ -23,45 +23,155 @@
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes"/>
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes/pate-a-crepe-facile</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/pate-a-crepe-facile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/easy-crepe-recipe-for-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/pate-a-crepe-facile"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes/easy-crepe-recipe-for-kids</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/pate-a-crepe-facile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/easy-crepe-recipe-for-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/pate-a-crepe-facile"/>
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes/cookies-moelleux-chocolat</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/cookies-moelleux-chocolat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/chocolate-chip-cookies-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/cookies-moelleux-chocolat"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes/chocolate-chip-cookies-with-kids</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/cookies-moelleux-chocolat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/chocolate-chip-cookies-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/cookies-moelleux-chocolat"/>
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes/pancakes-moelleux-faciles</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/pancakes-moelleux-faciles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/fluffy-american-pancakes-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/pancakes-moelleux-faciles"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes/fluffy-american-pancakes-with-kids</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/pancakes-moelleux-faciles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/fluffy-american-pancakes-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/pancakes-moelleux-faciles"/>
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes/pate-a-pizza-maison</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/pate-a-pizza-maison"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/homemade-pizza-dough-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/pate-a-pizza-maison"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes/homemade-pizza-dough-with-kids</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/pate-a-pizza-maison"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/homemade-pizza-dough-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/pate-a-pizza-maison"/>
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes/gateau-au-chocolat-moelleux</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/gateau-au-chocolat-moelleux"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/easy-chocolate-cake-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/gateau-au-chocolat-moelleux"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes/easy-chocolate-cake-with-kids</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/gateau-au-chocolat-moelleux"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/easy-chocolate-cake-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/gateau-au-chocolat-moelleux"/>
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes/pate-a-gaufre-facile</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/pate-a-gaufre-facile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/easy-waffle-recipe-for-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/pate-a-gaufre-facile"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes/easy-waffle-recipe-for-kids</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/pate-a-gaufre-facile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/easy-waffle-recipe-for-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/pate-a-gaufre-facile"/>
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes/madeleines-moelleuses</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/madeleines-moelleuses"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/easy-madeleine-recipe-for-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/madeleines-moelleuses"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes/easy-madeleine-recipe-for-kids</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/madeleines-moelleuses"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/easy-madeleine-recipe-for-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/madeleines-moelleuses"/>
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes/sables-de-noel-faciles</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/sables-de-noel-faciles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/christmas-biscuits-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/sables-de-noel-faciles"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes/christmas-biscuits-with-kids</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/sables-de-noel-faciles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/christmas-biscuits-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/sables-de-noel-faciles"/>
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes/gateau-au-yaourt-moelleux</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/gateau-au-yaourt-moelleux"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/french-yoghurt-cake-recipe-for-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/gateau-au-yaourt-moelleux"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes/french-yoghurt-cake-recipe-for-kids</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/gateau-au-yaourt-moelleux"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/french-yoghurt-cake-recipe-for-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/gateau-au-yaourt-moelleux"/>
   </url>
   <url>
     <loc>https://popoteduo.app/bienvenue/recettes/banana-bread-facile</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/banana-bread-facile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/easy-banana-bread-recipe-for-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/banana-bread-facile"/>
+  </url>
+  <url>
+    <loc>https://popoteduo.app/bienvenue/en/recipes/easy-banana-bread-recipe-for-kids</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://popoteduo.app/bienvenue/recettes/banana-bread-facile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://popoteduo.app/bienvenue/en/recipes/easy-banana-bread-recipe-for-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://popoteduo.app/bienvenue/recettes/banana-bread-facile"/>
   </url>
 </urlset>
