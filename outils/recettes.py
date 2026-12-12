@@ -48,7 +48,7 @@ UI = {
         'accueil': BASE, 'liste': f'{BASE}/recettes', 'dossier': 'recettes',
         'skip': 'Aller au contenu', 'logo': 'Popote Duo, retour à l’accueil', 'langue': 'Langue',
         'nav': ['L’appli', 'Démo', 'Recettes', 'Tarifs', 'FAQ'],
-        'connexion': 'Se connecter', 'compte_long': 'Créer mon compte', 'compte_court': 'S’inscrire',
+        'connexion': 'Se connecter', 'compte_long': 'Essayer sans compte', 'compte_court': 'Essayer',
         'pied_aria': 'Pied de page', 'confidentialite': ('Confidentialité', f'{BASE}/politique-de-confidentialite'),
         'mentions': ('Mentions légales', f'{BASE}/mentions-legales'), 'audience': 'Mesure d’audience',
         'copyright': '© 2026 Popote Duo · Photos des recettes&nbsp;: Popote Duo.',
@@ -94,7 +94,7 @@ UI = {
         'accueil': f'{BASE}/en', 'liste': f'{BASE}/en/recipes', 'dossier': 'en/recipes',
         'skip': 'Skip to content', 'logo': 'Popote Duo, back to home', 'langue': 'Language',
         'nav': ['The app', 'Demo', 'Recipes', 'Pricing', 'FAQ'],
-        'connexion': 'Log in', 'compte_long': 'Create my account', 'compte_court': 'Sign up',
+        'connexion': 'Log in', 'compte_long': 'Try without an account', 'compte_court': 'Try it',
         'pied_aria': 'Footer', 'confidentialite': ('Privacy', f'{BASE}/en/privacy'),
         'mentions': ('Legal notice', f'{BASE}/en/legal-notice'), 'audience': 'Visitor stats',
         'copyright': '© 2026 Popote Duo · Recipe photos: Popote Duo.',
@@ -275,7 +275,7 @@ def nav(paires):
     <div class="nav-end">
       {selecteur(paires)}
       <a class="btn btn-line btn-s nav-app" href="{APP}/connexion">{u("connexion")}</a>
-      <a class="btn btn-ink btn-s nav-signup" href="{APP}/compte"><span class="nav-long">{u("compte_long")}</span><span class="nav-short">{u("compte_court")}</span></a>
+      <a class="btn btn-ink btn-s nav-signup" href="{APP}/"><span class="nav-long">{u("compte_long")}</span><span class="nav-short">{u("compte_court")}</span></a>
     </div>
   </div>
 </header>
