@@ -41,10 +41,10 @@ TEXT = [
     ('<li><a href="#appli">L’appli</a></li>', '<li><a href="#appli">The app</a></li>'),
     ('<li><a href="#mode-cuisine">Démo</a></li>', '<li><a href="#mode-cuisine">Demo</a></li>'),
     ('<li><a href="#tarifs">Tarifs</a></li>', '<li><a href="#tarifs">Pricing</a></li>'),
-    # Les recettes (POP-368) n'existent qu'en français : pas de lien sur la page anglaise.
-    ('\n      <li><a href="/bienvenue/recettes">Recettes</a></li>', ''),
-    ('<a class="nav-rec" href="/bienvenue/recettes">Recettes</a>\n      ', ''),
-    ('\n        <a class="link hero-rec" href="/bienvenue/recettes">Voir des recettes à faire avec son enfant<svg><use href="#i-arrow"/></svg></a>', ''),
+    # Les recettes (POP-368) ont leur version anglaise (POP-379), sous /bienvenue/en/recipes (outils/recettes.py).
+    ('<li><a href="/bienvenue/recettes">Recettes</a></li>', '<li><a href="/bienvenue/en/recipes">Recipes</a></li>'),
+    ('<a class="nav-rec" href="/bienvenue/recettes">Recettes</a>', '<a class="nav-rec" href="/bienvenue/en/recipes">Recipes</a>'),
+    ('<a class="link hero-rec" href="/bienvenue/recettes">Voir des recettes à faire avec son enfant<svg>', '<a class="link hero-rec" href="/bienvenue/en/recipes">See recipes to make with your child<svg>'),
     ('>Se connecter</a>', '>Log in</a>'),
     # POP-362 : les boutons mènent à l'appli, qui s'ouvre sans compte.
     ('>Essayer une recette sans compte<', '>Try a recipe, no account needed<'),
@@ -206,7 +206,7 @@ TEXT = [
     ('<h3>Je commence</h3>', '<h3>Let’s start</h3>'),
     ('Sans compte pour commencer. Ensuite, un compte pour le parent et un profil par enfant.', 'No account to start. Then one account for the parent and a profile for each child.'),
     ('<p class="fine">Gratuit. <a href="https://popoteduo.app/confidentialite">Politique de confidentialité de l’appli</a></p>', '<p class="fine">Free. <a href="https://popoteduo.app/confidentialite">The app’s privacy policy (in French)</a></p>'),
-    ('<a href="#appli">L’appli</a><a href="#mode-cuisine">Démo</a><a href="/bienvenue/recettes">Recettes</a><a href="#tarifs">Tarifs</a><a href="#faq">FAQ</a><a href="#liste">Commencer</a><a href="/bienvenue/en/privacy">Confidentialité</a><a href="/bienvenue/en/legal-notice">Mentions légales</a><a href="#mesure" data-mesure-ouvrir>Mesure d’audience</a>', '<a href="#appli">The app</a><a href="#mode-cuisine">Demo</a><a href="#tarifs">Pricing</a><a href="#faq">FAQ</a><a href="#liste">Get started</a><a href="/bienvenue/en/privacy">Privacy</a><a href="/bienvenue/en/legal-notice">Legal notice</a><a href="#mesure" data-mesure-ouvrir>Visitor stats</a>'),
+    ('<a href="#appli">L’appli</a><a href="#mode-cuisine">Démo</a><a href="/bienvenue/recettes">Recettes</a><a href="#tarifs">Tarifs</a><a href="#faq">FAQ</a><a href="#liste">Commencer</a><a href="/bienvenue/en/privacy">Confidentialité</a><a href="/bienvenue/en/legal-notice">Mentions légales</a><a href="#mesure" data-mesure-ouvrir>Mesure d’audience</a>', '<a href="#appli">The app</a><a href="#mode-cuisine">Demo</a><a href="/bienvenue/en/recipes">Recipes</a><a href="#tarifs">Pricing</a><a href="#faq">FAQ</a><a href="#liste">Get started</a><a href="/bienvenue/en/privacy">Privacy</a><a href="/bienvenue/en/legal-notice">Legal notice</a><a href="#mesure" data-mesure-ouvrir>Visitor stats</a>'),
     ('<h2 id="mesure-titre">Ici, pas de cookie… sauf celui de Gari&nbsp;!</h2>', '<h2 id="mesure-titre">No cookies here… except Gari’s!</h2>'),
     ('<p>On compte seulement les visites, sans cookie et sans savoir qui vous êtes. <a href="/bienvenue/politique-de-confidentialite#audience">En savoir plus</a></p>', '<p>We only count visits, without cookies and without knowing who you are. <a href="/bienvenue/en/privacy#audience">Learn more</a></p>'),
     ('data-mesure="oui">Accepter</button>', 'data-mesure="oui">Accept</button>'),
