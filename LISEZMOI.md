@@ -17,6 +17,9 @@ mentions-legales.html              les mentions légales (éditeur, hébergeur, 
 recettes/                          les pages recettes (POP-368), fabriquées par outils/recettes.py (ne pas les modifier à la main) :
   index.html                       la page qui les réunit, sous /bienvenue/recettes
   <slug>.html                      une page par recette, sous /bienvenue/recettes/<slug>
+en/recipes/                        les mêmes pages en anglais, fabriquées aussi par outils/recettes.py :
+  index.html                       la page qui les réunit, sous /bienvenue/en/recipes
+  <slug>.html                      une page par recette, sous /bienvenue/en/recipes/<slug anglais>
 package.json                       nom du projet et version de Node pour Vercel (aucune dépendance)
 vercel.json                        réglages Vercel : cache, sécurité, adresses sans .html, région Paris
 .vercelignore                      ce qui n'est pas publié (cette documentation, outils/)
@@ -40,7 +43,8 @@ outils/
   generer-voix.py                  régénère la voix de Gari quand les textes changent
   version-anglaise.py              refait en/index.html à partir de index.html et des traductions
   recettes.json                    le contenu des pages recettes (textes, étapes, gestes, questions)
-  recettes.py                      refait recettes/ et sitemap.xml à partir de recettes.json
+  recipes-en.json                  la traduction anglaise des recettes (textes seulement)
+  recettes.py                      refait recettes/, en/recipes/ et sitemap.xml à partir des deux fichiers JSON
 ```
 
 Tout est hébergé dans le dossier : la page n'appelle ni Google Fonts ni un CDN.
@@ -180,9 +184,9 @@ Pour l'appli, une voix encore plus expressive est possible avec un service payan
 
 ## Les pages recettes (POP-368)
 
-Dix recettes parmi les plus cherchées en France, réécrites en double consigne (l'enfant, l'adulte), pour amener des visiteurs depuis Google vers l'appli. Elles sont en français seulement : la version anglaise n'a pas de lien vers elles.
+Dix recettes parmi les plus cherchées en France, réécrites en double consigne (l'enfant, l'adulte), pour amener des visiteurs depuis Google vers l'appli. Elles existent aussi en anglais (Royaume-Uni), sous `/bienvenue/en/recipes`, avec un lien « Recipes » dans le menu de l'accueil anglais. Chaque page renvoie à sa jumelle dans l'autre langue (sélecteur FR / EN et liens `hreflang`). Le bouton de l'appli y mène à la même recette de l'appli, qui est en français.
 
-- **Modifier une recette** : changer `outils/recettes.json`, puis lancer `python3 outils/recettes.py`. Le script refait toutes les pages, la page qui les réunit et `sitemap.xml`. Chaque étape a un geste (`geste`) pris dans le tableau `AGES` du script, le même que dans l'appli (POP-264) : c'est lui qui donne l'âge à partir duquel l'enfant le fait seul.
+- **Modifier une recette** : changer `outils/recettes.json` (et sa traduction dans `outils/recipes-en.json`, rangée par adresse française, clé `fr`), puis lancer `python3 outils/recettes.py`. Le script s'arrête si une traduction manque ou n'a pas le même nombre d'étapes, d'astuces, de questions ou de goûts. Les photos, les temps, les rôles, les gestes et le lien vers l'appli ne se règlent qu'en français. Les textes de l'interface (titres, boutons) sont dans le dictionnaire `UI` du script, en français et en anglais. Le script refait toutes les pages, la page qui les réunit et `sitemap.xml`. Chaque étape a un geste (`geste`) pris dans le tableau `AGES` du script, le même que dans l'appli (POP-264) : c'est lui qui donne l'âge à partir duquel l'enfant le fait seul.
 - **Ce qui pousse vers l'appli** : le bouton « Cuisiner avec Gari » ouvre la recette correspondante dans l'appli (`popoteduo.app/recettes/<slug Sanity>`), qu'on peut commencer sans compte (POP-364) ; deux encadrés disent ce que l'appli fait de plus que la page (les étapes suivent l'âge de l'enfant, les ingrédients s'ajoutent à la liste de courses) ; une barre en bas de l'écran reprend le bouton sur téléphone et tablette. La page n'a pas de choix de l'âge : chaque étape indique seulement l'âge de son geste.
 - **Les recettes de l'appli ne sont pas les mêmes** : quantités et étapes diffèrent. Le bouton nomme donc la recette de l'appli. La pâte à gaufre n'existe pas dans l'appli : son bouton mène à la liste des recettes.
 - **Les photos** viennent de Sanity (projet `jx368h7k`) et sont copiées dans `assets/img/recettes/` ; celle des gaufres est un visuel fourni par l'équipe. Une recette sans photo n'a pas droit à l'aperçu enrichi de Google.
